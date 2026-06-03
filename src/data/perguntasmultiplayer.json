@@ -1,0 +1,866 @@
+[
+    {
+        "texto": "Qual seleção tem mais títulos mundiais?",
+        "opcoes": [
+            "Alemanha",
+            "Itália",
+            "Argentina",
+            "Brasil"
+        ],
+        "respostaCorreta": 3,
+        "tempo": 15,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Quantas seleções participam da Copa 2026?",
+        "opcoes": [
+            "32",
+            "36",
+            "48",
+            "64"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 15,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Qual país sediará a Copa 2026 junto com EUA e México?",
+        "opcoes": [
+            "Brasil",
+            "Canadá",
+            "Argentina",
+            "Inglaterra"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 15,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Qual seleção ganhou a Copa de 2018?",
+        "opcoes": [
+            "França",
+            "Croácia",
+            "Bélgica",
+            "Inglaterra"
+        ],
+        "respostaCorreta": 0,
+        "tempo": 15,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Qual é a raiz quadrada de 64?",
+        "opcoes": [
+            "6",
+            "7",
+            "8",
+            "9"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 10,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Quanto é 25% de 400?",
+        "opcoes": [
+            "50",
+            "75",
+            "100",
+            "125"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 10,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Qual seleção é conhecida como 'La Furia Roja'?",
+        "opcoes": [
+            "Argentina",
+            "Espanha",
+            "Itália",
+            "França"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 12,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Quanto é 15 + 27?",
+        "opcoes": [
+            "40",
+            "41",
+            "42",
+            "43"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 10,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Qual destes é um jogador brasileiro?",
+        "opcoes": [
+            "Messi",
+            "Cristiano Ronaldo",
+            "Neymar",
+            "Mbappé"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 10,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Quantos minutos tem 2 horas?",
+        "opcoes": [
+            "90",
+            "100",
+            "110",
+            "120"
+        ],
+        "respostaCorreta": 3,
+        "tempo": 10,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Qual é o maior estádio do Brasil?",
+        "opcoes": [
+            "Morumbi",
+            "Maracanã",
+            "Mineirão",
+            "Arena Corinthians"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 12,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Quem é conhecido como 'Rei do Futebol'?",
+        "opcoes": [
+            "Maradona",
+            "Pelé",
+            "Messi",
+            "Cristiano Ronaldo"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 10,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Quanto é 8 × 7?",
+        "opcoes": [
+            "48",
+            "54",
+            "56",
+            "58"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 10,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Qual a capital do Canadá?",
+        "opcoes": [
+            "Toronto",
+            "Vancouver",
+            "Montreal",
+            "Ottawa"
+        ],
+        "respostaCorreta": 3,
+        "tempo": 12,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Quantas Copas o Brasil ganhou?",
+        "opcoes": [
+            "3",
+            "4",
+            "5",
+            "6"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 10,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Quanto é 100 ÷ 4?",
+        "opcoes": [
+            "20",
+            "25",
+            "30",
+            "35"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 10,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Qual seleção tem 4 estrelas na camisa?",
+        "opcoes": [
+            "Brasil",
+            "Alemanha",
+            "Itália",
+            "Argentina"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 12,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Qual é a raiz quadrada de 81?",
+        "opcoes": [
+            "7",
+            "8",
+            "9",
+            "10"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 10,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Quem foi o artilheiro da Copa 2014?",
+        "opcoes": [
+            "Messi",
+            "Müller",
+            "James Rodríguez",
+            "Neymar"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 12,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Quanto é 3²?",
+        "opcoes": [
+            "6",
+            "8",
+            "9",
+            "12"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 10,
+        "nivel": "facil"
+    },
+    {
+        "texto": "Quem é o maior artilheiro da história das Copas?",
+        "opcoes": [
+            "Pelé",
+            "Ronaldo",
+            "Miroslav Klose",
+            "Marta"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 15,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Quanto é 15% de 200?",
+        "opcoes": [
+            "20",
+            "25",
+            "30",
+            "35"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Quem é o jogador com mais Bolas de Ouro?",
+        "opcoes": [
+            "Cristiano Ronaldo",
+            "Lionel Messi",
+            "Pelé",
+            "Maradona"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Qual seleção é conhecida como 'Laranja Mecânica'?",
+        "opcoes": [
+            "Espanha",
+            "Holanda",
+            "Portugal",
+            "Bélgica"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Quantos gols Pelé fez em Copas?",
+        "opcoes": [
+            "10",
+            "11",
+            "12",
+            "13"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Quanto é (8 + 4) × 3?",
+        "opcoes": [
+            "24",
+            "30",
+            "36",
+            "42"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Qual jogador tem mais Copas disputadas?",
+        "opcoes": [
+            "Cafu",
+            "Messi",
+            "Maradona",
+            "Pelé"
+        ],
+        "respostaCorreta": 0,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Qual é a raiz quadrada de 144?",
+        "opcoes": [
+            "10",
+            "11",
+            "12",
+            "13"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Qual seleção ganhou a Copa de 1998?",
+        "opcoes": [
+            "Brasil",
+            "França",
+            "Itália",
+            "Alemanha"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Quanto é 18 × 5?",
+        "opcoes": [
+            "80",
+            "85",
+            "90",
+            "95"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Qual estádio é conhecido como 'Maracanã'?",
+        "opcoes": [
+            "Rio",
+            "São Paulo",
+            "Belo Horizonte",
+            "Porto Alegre"
+        ],
+        "respostaCorreta": 0,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Qual é 30% de 150?",
+        "opcoes": [
+            "35",
+            "40",
+            "45",
+            "50"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Quem foi o campeão da Copa de 2002?",
+        "opcoes": [
+            "Alemanha",
+            "França",
+            "Brasil",
+            "Itália"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Qual é 12²?",
+        "opcoes": [
+            "121",
+            "132",
+            "144",
+            "156"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Qual seleção tem 3 títulos mundiais?",
+        "opcoes": [
+            "Alemanha",
+            "Itália",
+            "Argentina",
+            "França"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Quanto é 240 ÷ 12?",
+        "opcoes": [
+            "18",
+            "19",
+            "20",
+            "21"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Qual jogador fez o gol de mão em 1986?",
+        "opcoes": [
+            "Messi",
+            "Maradona",
+            "Pelé",
+            "Ronaldo"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Qual é 40% de 200?",
+        "opcoes": [
+            "60",
+            "70",
+            "80",
+            "90"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Qual seleção venceu a Copa de 2010?",
+        "opcoes": [
+            "Holanda",
+            "Espanha",
+            "Alemanha",
+            "Uruguai"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 12,
+        "nivel": "medio"
+    },
+    {
+        "texto": "Qual jogador tem mais partidas em Copas?",
+        "opcoes": [
+            "Cafu",
+            "Messi",
+            "Lothar Matthäus",
+            "Klose"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Qual é a raiz quadrada de 1024?",
+        "opcoes": [
+            "30",
+            "31",
+            "32",
+            "33"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Quem foi o artilheiro da Copa de 1970?",
+        "opcoes": [
+            "Pelé",
+            "Jairzinho",
+            "Gerd Müller",
+            "Rivelino"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Qual estádio recebeu a final de 1950?",
+        "opcoes": [
+            "Pacaembu",
+            "Maracanã",
+            "Mineirão",
+            "Beira-Rio"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Quem tem mais gols na história da Seleção Brasileira?",
+        "opcoes": [
+            "Pelé",
+            "Neymar",
+            "Ronaldo",
+            "Romário"
+        ],
+        "respostaCorreta": 0,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Qual é a raiz cúbica de 512?",
+        "opcoes": [
+            "6",
+            "7",
+            "8",
+            "9"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Qual seleção ficou conhecida como 'Furia Roja'?",
+        "opcoes": [
+            "Argentina",
+            "Espanha",
+            "Chile",
+            "Uruguai"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Quanto é 7!",
+        "opcoes": [
+            "720",
+            "840",
+            "960",
+            "1080"
+        ],
+        "respostaCorreta": 0,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Qual foi o placar do Maracanazo?",
+        "opcoes": [
+            "1x0",
+            "2x1",
+            "3x2",
+            "2x0"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Qual é a probabilidade de um time vencer 3 jogos seguidos?",
+        "opcoes": [
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Qual seleção nunca foi rebaixada no Brasileirão?",
+        "opcoes": [
+            "Flamengo",
+            "São Paulo",
+            "Santos",
+            "Palmeiras"
+        ],
+        "respostaCorreta": 0,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Qual é 20% de 15% de 200?",
+        "opcoes": [
+            "4",
+            "6",
+            "8",
+            "10"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Quem foi o técnico do Brasil em 2002?",
+        "opcoes": [
+            "Zagallo",
+            "Felipão",
+            "Parreira",
+            "Dunga"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Qual é o valor de π (pi) aproximado?",
+        "opcoes": [
+            "3,12",
+            "3,14",
+            "3,16",
+            "3,18"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Qual seleção tem a maior goleada em Copas?",
+        "opcoes": [
+            "Brasil",
+            "Alemanha",
+            "Hungria",
+            "Iugoslávia"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 10,
+        "nivel": "dificil"
+    },
+    {
+        "texto": "Quem foi o artilheiro da Copa de 1930?",
+        "opcoes": [
+            "Guillermo Stábile",
+            "Pelé",
+            "Fontana",
+            "Preguinho"
+        ],
+        "respostaCorreta": 0,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Qual é a raiz quadrada de 1681?",
+        "opcoes": [
+            "39",
+            "40",
+            "41",
+            "42"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Quem foi o capitão da França em 1998?",
+        "opcoes": [
+            "Zidane",
+            "Deschamps",
+            "Thuram",
+            "Blanc"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Qual é 9!",
+        "opcoes": [
+            "362880",
+            "40320",
+            "5040",
+            "720"
+        ],
+        "respostaCorreta": 0,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Qual seleção teve 3 técnicos na mesma Copa?",
+        "opcoes": [
+            "Brasil",
+            "Argentina",
+            "França",
+            "Espanha"
+        ],
+        "respostaCorreta": 0,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Qual é a raiz cúbica de 1331?",
+        "opcoes": [
+            "9",
+            "10",
+            "11",
+            "12"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Qual jogador é conhecido como 'El Pibe de Oro'?",
+        "opcoes": [
+            "Messi",
+            "Maradona",
+            "Ortega",
+            "Riquelme"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Quanto é 1/2 + 1/3 + 1/6?",
+        "opcoes": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "respostaCorreta": 0,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Qual seleção nunca perdeu uma final de Copa?",
+        "opcoes": [
+            "Brasil",
+            "Uruguai",
+            "Argentina",
+            "Inglaterra"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Qual é a raiz quadrada de 2209?",
+        "opcoes": [
+            "45",
+            "46",
+            "47",
+            "48"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Quem foi o técnico do Brasil em 1994?",
+        "opcoes": [
+            "Zagallo",
+            "Parreira",
+            "Felipão",
+            "Telê"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Qual é 12% de 1250?",
+        "opcoes": [
+            "140",
+            "145",
+            "150",
+            "155"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Qual jogador tem o recorde de gols em uma Copa?",
+        "opcoes": [
+            "Just Fontaine",
+            "Pelé",
+            "Müller",
+            "Ronaldo"
+        ],
+        "respostaCorreta": 0,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Qual é a raiz cúbica de 729?",
+        "opcoes": [
+            "7",
+            "8",
+            "9",
+            "10"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Qual seleção venceu a Copa de 1950?",
+        "opcoes": [
+            "Brasil",
+            "Uruguai",
+            "Suécia",
+            "Espanha"
+        ],
+        "respostaCorreta": 1,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Qual é 8! + 6!?",
+        "opcoes": [
+            "40320",
+            "43200",
+            "45360",
+            "50400"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Qual jogador é conhecido como 'O Mago'?",
+        "opcoes": [
+            "Ronaldinho",
+            "Rivaldo",
+            "Zidane",
+            "Iniesta"
+        ],
+        "respostaCorreta": 0,
+        "tempo": 8,
+        "nivel": "impossivel"
+    },
+    {
+        "texto": "Qual é a raiz quadrada de 2809?",
+        "opcoes": [
+            "51",
+            "52",
+            "53",
+            "54"
+        ],
+        "respostaCorreta": 2,
+        "tempo": 8,
+        "nivel": "impossivel"
+    }
+]

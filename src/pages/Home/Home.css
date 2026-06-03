@@ -1,0 +1,473 @@
+@keyframes flutuar {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes rotacao {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body {
+    color: black;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #0a1628 0%, #1a2a4a 100%);
+    margin-top: -16px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 215, 0, 0.08) 0%, transparent 70%);
+    animation: rotacao 20s linear infinite;
+}
+
+.trofeu {
+    font-size: 70px;
+    display: inline-block;
+    animation: flutuar 3s ease-in-out infinite;
+    position: relative;
+    z-index: 1;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+}
+
+.titulo {
+    font-size: 42px;
+    font-weight: 300;
+    color: white;
+    margin: 15px 0 10px;
+    position: relative;
+    z-index: 1;
+    letter-spacing: 3px;
+}
+
+.destaque {
+    font-weight: 800;
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.bandeiras {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px 0 15px;
+    position: relative;
+    z-index: 1;
+}
+
+.flag {
+    font-size: 42px;
+    transition: transform 0.3s;
+    display: inline-block;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+    cursor: pointer;
+}
+
+.flag:hover {
+    transform: scale(1.2);
+}
+
+.flag:active {
+    transform: scale(0.95);
+}
+
+.sedes {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0;
+    position: relative;
+    z-index: 1;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: -30px 20px 30px;
+    position: relative;
+    z-index: 2;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 20px;
+    padding: 20px 35px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+    min-width: 120px;
+    animation: fadeInUp 0.5s ease-out;
+    cursor: pointer;
+}
+
+.stat-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.stat-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.stat-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.stat-card:active {
+    transform: scale(0.98);
+}
+
+.stat-number {
+    font-size: 38px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #0a1628, #1a2a4a);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 12px;
+    color: #888;
+    margin-top: 8px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+/* Nickname Card */
+.nickname-card {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 20px;
+    padding: 24px;
+    border-radius: 24px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.nickname-icon {
+    font-size: 56px;
+    margin-bottom: 12px;
+}
+
+.nickname-card h3 {
+    margin: 0 0 16px;
+    font-size: 18px;
+}
+
+.nickname-input {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50px;
+    margin: 16px 0;
+    padding: 15px 20px;
+    width: 100%;
+    border: none;
+    color: white;
+    font-size: 16px;
+}
+
+.nickname-input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.btn-primary {
+    background: white;
+    color: #667eea;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: transform 0.3s;
+}
+
+.btn-primary:hover {
+    transform: scale(1.02);
+}
+
+.nickname-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 12px 20px;
+    padding: 8px 16px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 60px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.nickname-badge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    color: #667eea;
+}
+
+.btn-link {
+    background: none;
+    border: none;
+    color: #667eea;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Cards Section */
+.cards-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px 20px 50px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card {
+    flex: 1;
+    min-width: 280px;
+    background: white;
+    border-radius: 24px;
+    padding: 35px 25px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.15), transparent);
+    transition: left 0.5s;
+}
+
+.card:hover::before {
+    left: 100%;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+    display: inline-block;
+    transition: transform 0.3s;
+}
+
+.card:hover .card-icon {
+    transform: scale(1.1);
+}
+
+.card-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 12px;
+    color: #0a1628;
+}
+
+.card-desc {
+    font-size: 14px;
+    color: #666;
+    margin: 0 0 25px;
+    line-height: 1.5;
+}
+
+.card-arrow {
+    font-size: 28px;
+    color: #FFD700;
+    display: inline-block;
+    transition: transform 0.3s;
+    font-weight: bold;
+}
+
+.card:hover .card-arrow {
+    transform: translateX(8px);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #0a1628 0%, #0f1a2e 100%);
+    margin-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 12px;
+    color: #aaa;
+}
+
+.direitos {
+    font-size: 11px;
+    color: #777;
+}
+
+.flag-img {
+    width: 60px;
+    height: 40px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.flag-img:hover {
+    transform: scale(1.1);
+}
+
+/* COR DOS TEXTOS DOS CARDS - FIX */
+.card .card-title,
+.card .card-desc,
+.card .card-icon {
+    color: #0a1628 !important;
+}
+
+.card .card-desc {
+    color: #666 !important;
+}
+
+.card-arrow {
+    color: #FFD700 !important;
+}
+
+/* Garantir que textos dentro dos cards fiquem escuros */
+.card * {
+    color: #1a2a4a !important;
+}
+
+.card .badge,
+.card .card-arrow,
+.card .btn-primary {
+    color: white !important;
+}
+
+.card .badge {
+    background: #667eea !important;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .trofeu {
+        font-size: 50px;
+    }
+
+    .titulo {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    .flag {
+        font-size: 32px;
+    }
+
+    .sedes {
+        font-size: 12px;
+    }
+
+    .stats {
+        gap: 15px;
+        margin: -20px 15px 25px;
+    }
+
+    .stat-card {
+        padding: 15px 20px;
+        min-width: 90px;
+    }
+
+    .stat-number {
+        font-size: 28px;
+    }
+
+    .stat-label {
+        font-size: 10px;
+    }
+
+    .cards-section {
+        gap: 20px;
+        padding: 15px 15px 40px;
+    }
+
+    .card {
+        min-width: 280px;
+        padding: 25px 20px;
+    }
+
+    .card-icon {
+        font-size: 45px;
+    }
+
+    .card-title {
+        font-size: 20px;
+    }
+
+    .card-desc {
+        font-size: 13px;
+    }
+
+    .footer {
+        padding: 20px;
+    }
+}

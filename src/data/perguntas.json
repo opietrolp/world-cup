@@ -1,0 +1,302 @@
+[
+    {
+        "id": 1,
+        "texto": "Qual seleção tem mais títulos mundiais?",
+        "opcoes": [
+            "Alemanha",
+            "Itália",
+            "Argentina",
+            "Brasil"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "⚽ Futebol",
+        "nivel": "facil",
+        "explicacao": "O Brasil tem 5 títulos mundiais (1958, 1962, 1970, 1994, 2002)!",
+        "tempo": 15
+    },
+    {
+        "id": 2,
+        "texto": "Quantas seleções participam da Copa do Mundo de 2026?",
+        "opcoes": [
+            "32",
+            "36",
+            "48",
+            "64"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "A partir de 2026, a Copa terá 48 seleções (antes eram 32).",
+        "tempo": 15
+    },
+    {
+        "id": 3,
+        "texto": "Quem é o maior artilheiro da história das Copas do Mundo?",
+        "opcoes": [
+            "Pelé",
+            "Ronaldo",
+            "Miroslav Klose",
+            "Marta"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "⚽ Futebol",
+        "nivel": "facil",
+        "explicacao": "Miroslav Klose tem 16 gols em Copas (2002-2014). Pelé tem 12, Ronaldo 15.",
+        "tempo": 15
+    },
+    {
+        "id": 4,
+        "texto": "Qual destes é um jogador brasileiro?",
+        "opcoes": [
+            "Messi",
+            "Cristiano Ronaldo",
+            "Neymar",
+            "Mbappé"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "⚽ Futebol",
+        "nivel": "facil",
+        "explicacao": "Neymar é brasileiro, os outros são argentino, português e francês.",
+        "tempo": 15
+    },
+    {
+        "id": 5,
+        "texto": "Qual país sediará a Copa 2026 junto com EUA e México?",
+        "opcoes": [
+            "Brasil",
+            "Canadá",
+            "Argentina",
+            "Inglaterra"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "⚽ Futebol",
+        "nivel": "facil",
+        "explicacao": "Canadá, Estados Unidos e México sediarão a Copa do Mundo de 2026.",
+        "tempo": 15
+    },
+    {
+        "id": 6,
+        "texto": "Em uma Copa com 48 seleções divididas em 16 grupos de 3, quantas seleções passam para o mata-mata?",
+        "opcoes": [
+            "16",
+            "24",
+            "32",
+            "48"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "Os 2 primeiros de cada grupo avançam: 16 grupos × 2 = 32 seleções.",
+        "tempo": 15
+    },
+    {
+        "id": 7,
+        "texto": "Qual seleção ganhou a Copa do Mundo de 2018?",
+        "opcoes": [
+            "França",
+            "Croácia",
+            "Bélgica",
+            "Inglaterra"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "⚽ Futebol",
+        "nivel": "facil",
+        "explicacao": "A França venceu a Croácia na final de 2018 por 4x2.",
+        "tempo": 15
+    },
+    {
+        "id": 8,
+        "texto": "Quanto é 15% de 200?",
+        "opcoes": [
+            "20",
+            "25",
+            "30",
+            "35"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "15% de 200 = 30 (200 × 0,15)",
+        "tempo": 12
+    },
+    {
+        "id": 9,
+        "texto": "Quem foi o artilheiro da Copa do Mundo de 2014?",
+        "opcoes": [
+            "Messi",
+            "Müller",
+            "James Rodríguez",
+            "Neymar"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "⚽ Futebol",
+        "nivel": "medio",
+        "explicacao": "James Rodríguez fez 6 gols na Copa de 2014.",
+        "tempo": 12
+    },
+    {
+        "id": 10,
+        "texto": "Qual é a raiz quadrada de 144?",
+        "opcoes": [
+            "10",
+            "11",
+            "12",
+            "13"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "√144 = 12, pois 12 × 12 = 144.",
+        "tempo": 12
+    },
+    {
+        "id": 11,
+        "texto": "Qual seleção é conhecida como 'Laranja Mecânica'?",
+        "opcoes": [
+            "Espanha",
+            "Holanda",
+            "Portugal",
+            "Bélgica"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "⚽ Futebol",
+        "nivel": "medio",
+        "explicacao": "A Holanda ficou conhecida pelo futebol ofensivo nos anos 70.",
+        "tempo": 12
+    },
+    {
+        "id": 12,
+        "texto": "Quantos minutos tem 2 horas e 30 minutos?",
+        "opcoes": [
+            "120",
+            "130",
+            "140",
+            "150"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "2 horas = 120 minutos + 30 minutos = 150 minutos.",
+        "tempo": 12
+    },
+    {
+        "id": 13,
+        "texto": "Qual jogador tem mais Copas do Mundo disputadas?",
+        "opcoes": [
+            "Cafu",
+            "Messi",
+            "Maradona",
+            "Pelé"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "⚽ Futebol",
+        "nivel": "dificil",
+        "explicacao": "Cafu disputou 4 Copas (1994,1998,2002,2006).",
+        "tempo": 10
+    },
+    {
+        "id": 14,
+        "texto": "Qual é a raiz quadrada de 1024?",
+        "opcoes": [
+            "30",
+            "31",
+            "32",
+            "33"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "32² = 1024.",
+        "tempo": 10
+    },
+    {
+        "id": 15,
+        "texto": "Quem foi o artilheiro da Copa de 1970?",
+        "opcoes": [
+            "Pelé",
+            "Jairzinho",
+            "Gerd Müller",
+            "Rivelino"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "⚽ Futebol",
+        "nivel": "dificil",
+        "explicacao": "Gerd Müller fez 10 gols na Copa de 1970.",
+        "tempo": 10
+    },
+    {
+        "id": 16,
+        "texto": "Quanto é (8 + 4) × 3?",
+        "opcoes": [
+            "24",
+            "30",
+            "36",
+            "42"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "(8+4)=12, 12×3=36.",
+        "tempo": 10
+    },
+    {
+        "id": 17,
+        "texto": "Quem foi o capitão da França na final de 1998?",
+        "opcoes": [
+            "Zidane",
+            "Deschamps",
+            "Thuram",
+            "Blanc"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "⚽ Futebol",
+        "nivel": "impossivel",
+        "explicacao": "Didier Deschamps foi capitão da França em 1998.",
+        "tempo": 8
+    },
+    {
+        "id": 18,
+        "texto": "Qual é 7! (fatorial de 7)?",
+        "opcoes": [
+            "5040",
+            "720",
+            "40320",
+            "362880"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "7! = 7×6×5×4×3×2×1 = 5040.",
+        "tempo": 8
+    },
+    {
+        "id": 19,
+        "texto": "Qual foi o placar do Maracanazo (final de 1950)?",
+        "opcoes": [
+            "1x0",
+            "2x1",
+            "3x2",
+            "2x0"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "⚽ Futebol",
+        "nivel": "impossivel",
+        "explicacao": "Uruguai 2 x 1 Brasil - uma das maiores zebras da história!",
+        "tempo": 8
+    },
+    {
+        "id": 20,
+        "texto": "Qual é a raiz cúbica de 512?",
+        "opcoes": [
+            "6",
+            "7",
+            "8",
+            "9"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "8³ = 8×8×8 = 512.",
+        "tempo": 8
+    }
+]

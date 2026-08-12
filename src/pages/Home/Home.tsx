@@ -1,191 +1,315 @@
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { signOut } from 'firebase/auth';
+import { doc, getDoc } from 'firebase/firestore';
+import { auth, db } from '../../services/firebase';
 import { EstadiosModal } from '../../components/EstadiosModal/EstadiosModal';
-import { getEstadiosByPais, getAllEstadios } from '../../services/estadiosService';
+import { getEstadiosByPais, getAllEstadios, type Estadio } from '../../services/estadiosService';
 import '../../styles/global.css';
 import './Home.css';
 
+interface ModalState {
+    isOpen: boolean;
+    titulo: string;
+    estadios: Estadio[];
+}
+
+const PAISES = {
+    EUA: 'EUA',
+    CANADA: 'Canadá',
+    MEXICO: 'México'
+} as const;
+
+const PAISES_FLAGS = {
+    [PAISES.EUA]: {
+        titulo: 'Estádios dos EUA 🇺🇸',
+        flag: 'https://flagcdn.com/w320/us.png'
+    },
+    [PAISES.CANADA]: {
+        titulo: 'Estádios do Canadá 🇨🇦',
+        flag: 'https://flagcdn.com/w320/ca.png'
+    },
+    [PAISES.MEXICO]: {
+        titulo: 'Estádios do México 🇲🇽',
+        flag: 'https://flagcdn.com/w320/mx.png'
+    }
+} as const;
+
 export function Home() {
     const navigate = useNavigate();
-    const [nickname, setNickname] = useState('');
-    const [nicknameSalvo, setNicknameSalvo] = useState(false);
-    const [modalEstado, setModalEstado] = useState<{ visivel: boolean; titulo: string; estadios: any[] }>({
-        visivel: false,
-        titulo: '',
-        estadios: []
+    const [nickname, setNickname] = useState<string>('');
+    const [isLoading, setIsLoading] = useState(true);
+    const [modalState, setModalState] = useState<ModalState | null>(null);
+    const [isDark, setIsDark] = useState(() => {
+        const saved = localStorage.getItem('theme');
+        return saved ? saved === 'dark' : true;
     });
 
     useEffect(() => {
-        const saved = localStorage.getItem('nickname');
-        if (saved) {
-            setNickname(saved);
-            setNicknameSalvo(true);
-        }
+        const carregarUsuario = async () => {
+            try {
+                setIsLoading(true);
+                const user = auth.currentUser;
+
+                if (user) {
+                    const userDoc = await getDoc(doc(db, 'usuarios', user.uid));
+                    if (userDoc.exists()) {
+                        const nome = userDoc.data().nickname;
+                        setNickname(nome);
+                        return;
+                    }
+                }
+
+                const savedNickname = localStorage.getItem('nickname');
+                if (savedNickname) {
+                    setNickname(savedNickname);
+                }
+            } catch (error) {
+                console.error('Erro ao carregar usuário:', error);
+                const savedNickname = localStorage.getItem('nickname');
+                if (savedNickname) {
+                    setNickname(savedNickname);
+                }
+            } finally {
+                setIsLoading(false);
+            }
+        };
+
+        carregarUsuario();
     }, []);
 
-    const salvarNickname = () => {
-        if (nickname.trim()) {
-            localStorage.setItem('nickname', nickname);
-            setNicknameSalvo(true);
+    useEffect(() => {
+        localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+    }, [isDark]);
+
+    const toggleTheme = () => {
+        setIsDark(!isDark);
+    };
+
+    const fazerLogout = async () => {
+        try {
+            await signOut(auth);
+            localStorage.removeItem('nickname');
+            localStorage.removeItem('userId');
+            navigate('/login');
+        } catch (error) {
+            console.error('Erro ao fazer logout:', error);
+            localStorage.removeItem('nickname');
+            localStorage.removeItem('userId');
+            navigate('/login');
         }
     };
 
-    const trocarNickname = () => {
-        localStorage.removeItem('nickname');
-        setNicknameSalvo(false);
-        setNickname('');
-    };
+    const mostrarEstadios = (pais: string | null = null) => {
+        let estadios: Estadio[];
+        let titulo: string;
 
-    const mostrarEstadiosPorPais = (pais: string) => {
-        let estadios;
-        let titulo = '';
-
-        switch (pais) {
-            case 'EUA':
-                estadios = getEstadiosByPais('EUA');
-                titulo = 'Estádios dos EUA 🇺🇸';
-                break;
-            case 'Canadá':
-                estadios = getEstadiosByPais('Canadá');
-                titulo = 'Estádios do Canadá 🇨🇦';
-                break;
-            case 'México':
-                estadios = getEstadiosByPais('México');
-                titulo = 'Estádios do México 🇲🇽';
-                break;
-            default:
-                return;
+        if (pais && pais in PAISES_FLAGS) {
+            estadios = getEstadiosByPais(pais);
+            titulo = PAISES_FLAGS[pais as keyof typeof PAISES_FLAGS].titulo;
+        } else {
+            estadios = getAllEstadios();
+            titulo = 'Todas as Cidades Sede 2026';
         }
 
-        setModalEstado({
-            visivel: true,
+        setModalState({
+            isOpen: true,
             titulo: titulo,
-            estadios: estadios
-        });
-    };
-
-    const mostrarTodasCidades = () => {
-        const estadios = getAllEstadios();
-        setModalEstado({
-            visivel: true,
-            titulo: 'Todas as Cidades Sede 🏟️',
-            estadios: estadios
+            estadios
         });
     };
 
     const fecharModal = () => {
-        setModalEstado({ ...modalEstado, visivel: false });
+        setModalState(null);
     };
 
+    const verificarAutenticacao = () => {
+        if (!auth.currentUser) {
+            navigate('/login');
+            return false;
+        }
+        return true;
+    };
+
+    const navegarPara = (rota: string) => {
+        if (rota !== '/' && !verificarAutenticacao()) return;
+        navigate(rota);
+    };
+
+    if (isLoading) {
+        return (
+            <div className={`loading-wrapper ${isDark ? 'dark' : 'light'}`}>
+                <div className="loading-ring"></div>
+                <p className="loading-text">Carregando...</p>
+            </div>
+        );
+    }
+
     return (
-        <div className="app">
-            {/* Hero Section */}
-            <div className="hero">
-                <div className="trofeu">🏆</div>
-                <h1 className="titulo">COPA <span className="destaque">2026</span></h1>
-                <div className="bandeiras">
-                    <img
-                        src="https://flagcdn.com/w320/us.png"
-                        alt="EUA"
-                        className="flag-img"
-                        onClick={() => mostrarEstadiosPorPais('EUA')} />
-                    <img
-                        src="https://flagcdn.com/w320/ca.png"
-                        alt="Canadá"
-                        className="flag-img"
-                        onClick={() => mostrarEstadiosPorPais('Canadá')} />
-                    <img
-                        src="https://flagcdn.com/w320/mx.png"
-                        alt="México"
-                        className="flag-img"
-                        onClick={() => mostrarEstadiosPorPais('México')} />
-                </div>
-                <p className="sedes">Estados Unidos • Canadá • México</p>
-            </div>
-
-            {/* Stats */}
-            <div className="stats">
-                <div className="stat-card">
-                    <div className="stat-number">48</div>
-                    <div className="stat-label">Seleções</div>
-                </div>
-                <div className="stat-card">
-                    <div className="stat-number">104</div>
-                    <div className="stat-label">Jogos</div>
-                </div>
-
-                <div className="stat-card" onClick={mostrarTodasCidades}>
-                    <div className="stat-number">16</div>
-                    <div className="stat-label">Cidades</div>
-                </div>
-            </div>
-
-            {/* Nickname Section */}
-            {!nicknameSalvo ? (
-                <div className="nickname-card">
-                    <div className="nickname-icon">👤</div>
-                    <h3>Como você quer ser chamado?</h3>
-                    <input
-                        type="text"
-                        value={nickname}
-                        onChange={(e) => setNickname(e.target.value)}
-                        placeholder="Digite seu nickname..."
-                        className="nickname-input"
-                        onKeyUp={(e) => e.key === 'Enter' && salvarNickname()}
-                    />
-                    <button onClick={salvarNickname} className="btn-primary">Começar</button>
-                </div>
-            ) : (
-                <div className="nickname-info">
-                    <div className="nickname-badge">
-                        <span>👤</span>
-                        <span>{nickname}</span>
+        <div className={`app ${isDark ? 'theme-dark' : 'theme-light'}`}>
+            <nav className="nav">
+                <div className="nav-container">
+                    <div className="nav-brand">
+                        <span className="brand-mark">✦</span>
+                        <span className="brand-name">WORLD CUP 26</span>
                     </div>
-                    <button onClick={trocarNickname} className="btn-link">Trocar</button>
-                </div>
-            )}
 
-            {/* Cards Section */}
-            <div className="cards-section">
-                <div className="card" onClick={() => navigate('/selecoes')}>
-                    <div className="card-icon">🌍</div>
-                    <h3 className="card-title">Seleções</h3>
-                    <p className="card-desc">Conheça as 48 seleções participantes da Copa 2026</p>
-                    <div className="card-arrow">→</div>
-                </div>
-                <div className="card" onClick={() => navigate('/ranking')}>
-                    <div className="card-icon">🏆</div>
-                    <h3 className="card-title">Ranking</h3>
-                    <p className="card-desc">Veja os melhores jogadores do mundo</p>
-                    <div className="card-arrow">→</div>
-                </div>
-                <div className="card" onClick={() => navigate('/quiz')}>
-                    <div className="card-icon">🧠</div>
-                    <h3 className="card-title">Quiz Solo</h3>
-                    <p className="card-desc">Teste seus conhecimentos de matemática com perguntas sobre a Copa</p>
-                    <div className="card-arrow">→</div>
-                </div>
+                    <div className="nav-actions">
+                        <button className="theme-toggle" onClick={toggleTheme} aria-label="Alternar tema">
+                            {isDark ? (
+                                <span className="theme-icon">☀️</span>
+                            ) : (
+                                <span className="theme-icon">🌙</span>
+                            )}
+                        </button>
 
-                <div className="card" onClick={() => navigate('/multiplayer')}>
-                    <div className="card-icon">👥</div>
-                    <h3 className="card-title">Multiplayer</h3>
-                    <p className="card-desc">Desafie seus amigos em tempo real e veja quem sabe mais</p>
-                    <div className="card-arrow">→</div>
+                        <div className="user-pill">
+                            <span className="pill-icon">◈</span>
+                            <span className="pill-name">{nickname || 'Visitante'}</span>
+                        </div>
+                        <button className="nav-exit" onClick={fazerLogout}>
+                            <span className="exit-icon">⤊</span>
+                            <span className="exit-label">Sair</span>
+                        </button>
+                    </div>
                 </div>
-            </div>
+            </nav>
+            <section className="hero-section">
+                <div className="hero-grid">
+                    <div className="hero-left">
+                        <div className="hero-badge">⚡ EDIÇÃO HISTÓRICA</div>
+                        <h1 className="hero-main-title">
+                            <span className="title-line1">48 NAÇÕES</span>
+                            <span className="title-line2">UM SÓ CAMPEÃO!</span>
+                        </h1>
+                        <p className="hero-description">
+                            Estados Unidos • Canadá • México se unem para celebrar o maior evento do futebol mundial
+                        </p>
 
-            {/* Footer */}
-            <div className="footer">
-                <p>© 2026 Copa do Mundo - Trabalho de Matemática</p>
-                <p className="direitos">Todos os direitos reservados</p>
-            </div>
+                        <div className="hero-flags-row">
+                            <button className="flag-pill" onClick={() => mostrarEstadios('EUA')}>
+                                <img src="https://flagcdn.com/w320/us.png" alt="EUA" />
+                                <span>USA</span>
+                            </button>
+                            <button className="flag-pill" onClick={() => mostrarEstadios('Canadá')}>
+                                <img src="https://flagcdn.com/w320/ca.png" alt="Canadá" />
+                                <span>CAN</span>
+                            </button>
+                            <button className="flag-pill" onClick={() => mostrarEstadios('México')}>
+                                <img src="https://flagcdn.com/w320/mx.png" alt="México" />
+                                <span>MEX</span>
+                            </button>
+                        </div>
+                    </div>
 
-            {/* Modal de Estádios */}
-            {modalEstado.visivel && (
+                    <div className="hero-right">
+                        <div className="hero-trophy-display">
+                            <div className="trophy-ring"></div>
+                            <div className="trophy-ring ring-2"></div>
+                            <span className="trophy-icon">🏆</span>
+                            <div className="trophy-shine"></div>
+                        </div>
+
+                        <div className="hero-stats-panel">
+                            <div className="stat-block">
+                                <span className="stat-value">48</span>
+                                <span className="stat-label">Seleções</span>
+                            </div>
+                            <div className="stat-divider-line"></div>
+                            <div className="stat-block clickable" onClick={() => mostrarEstadios(null)}>
+                                <span className="stat-value">16</span>
+                                <span className="stat-label">Cidades</span>
+                            </div>
+                            <div className="stat-divider-line"></div>
+                            <div className="stat-block">
+                                <span className="stat-value">104</span>
+                                <span className="stat-label">Jogos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section className="cards-spiral">
+                <div className="spiral-container">
+                    <div className="card-spiral" onClick={() => navegarPara('/selecoes')}>
+                        <div className="card-spiral-inner">
+                            <div className="card-spiral-front">
+                                <span className="spiral-icon">🌍</span>
+                                <h3>Seleções</h3>
+                                <p>48 times em busca da glória</p>
+                            </div>
+                            <div className="card-spiral-back">
+                                <span className="spiral-arrow">⟳</span>
+                                <span>Explorar</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className="card-spiral" onClick={() => navegarPara('/quiz')}>
+                        <div className="card-spiral-inner">
+                            <div className="card-spiral-front">
+                                <span className="spiral-icon">🧠</span>
+                                <h3>Quiz</h3>
+                                <p>Teste seu conhecimento</p>
+                            </div>
+                            <div className="card-spiral-back">
+                                <span className="spiral-arrow">⟳</span>
+                                <span>Jogar</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className="card-spiral" onClick={() => navegarPara('/ranking')}>
+                        <div className="card-spiral-inner">
+                            <div className="card-spiral-front">
+                                <span className="spiral-icon">🏆</span>
+                                <h3>Ranking</h3>
+                                <p>Os melhores do mundo</p>
+                            </div>
+                            <div className="card-spiral-back">
+                                <span className="spiral-arrow">⟳</span>
+                                <span>Ver</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className="card-spiral" onClick={() => navegarPara('/multiplayer')}>
+                        <div className="card-spiral-inner">
+                            <div className="card-spiral-front">
+                                <span className="spiral-icon">👥</span>
+                                <h3>Multiplayer</h3>
+                                <p>Desafie seus amigos</p>
+                            </div>
+                            <div className="card-spiral-back">
+                                <span className="spiral-arrow">⟳</span>
+                                <span>Competir</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <footer className="footer">
+                <div className="footer-content">
+                    <div className="footer-left">
+                        <span className="footer-symbol">◈</span>
+                        <span>2026 • Copa do Mundo</span>
+                    </div>
+                    <div className="footer-right">
+                        <span>Trabalho de Matemática</span>
+                        <span className="footer-dot">•</span>
+                        <span>Turma INF31I</span>
+                    </div>
+                </div>
+            </footer>
+
+            {modalState && (
                 <EstadiosModal
-                    titulo={modalEstado.titulo}
-                    estadios={modalEstado.estadios}
+                    isOpen={modalState.isOpen}
+                    titulo={modalState.titulo}
+                    estadios={modalState.estadios}
                     onClose={fecharModal}
+                    isDark={isDark}
                 />
             )}
         </div>

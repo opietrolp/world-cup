@@ -1,15 +1,18 @@
 import { initializeApp } from 'firebase/app';
 import { getFirestore } from 'firebase/firestore';
 import { getDatabase } from 'firebase/database';
+import { getAuth } from 'firebase/auth';
+// aqui vai as coisa q o firebase da 
 const firebaseConfig = {
-  apiKey: "AIzaSyCSuzTIoi0Q4X1YReV-fUqjJqsh-Qf0bGs",
-  authDomain: "cupworld2-8a41b.firebaseapp.com",
-  projectId: "cupworld2-8a41b",
-  storageBucket: "cupworld2-8a41b.firebasestorage.app",
-  messagingSenderId: "781200899296",
-  appId: "1:781200899296:web:ed3163bb2a4e998fce6485"
+  apiKey: "",
+  authDomain: "",
+  projectId: "",
+  storageBucket: "",
+  messagingSenderId: "",
+  appId: ""
 };
 
 const app = initializeApp(firebaseConfig);
 export const db = getFirestore(app);
-export const rtdb = getDatabase(app); 
+export const rtdb = getDatabase(app);
+export const auth = getAuth(app);

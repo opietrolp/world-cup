@@ -1,18 +1,7 @@
 [
     {
-        "texto": "Qual seleção tem mais títulos mundiais?",
-        "opcoes": [
-            "Alemanha",
-            "Itália",
-            "Argentina",
-            "Brasil"
-        ],
-        "respostaCorreta": 3,
-        "tempo": 15,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Quantas seleções participam da Copa 2026?",
+        "id": 1,
+        "texto": "Quantas seleções participam da Copa do Mundo de 2026?",
         "opcoes": [
             "32",
             "36",
@@ -20,335 +9,29 @@
             "64"
         ],
         "respostaCorreta": 2,
-        "tempo": 15,
-        "nivel": "facil"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "A partir de 2026, a Copa terá 48 seleções.",
+        "tempo": 15
     },
     {
-        "texto": "Qual país sediará a Copa 2026 junto com EUA e México?",
+        "id": 2,
+        "texto": "O Brasil tem 5 títulos mundiais e a Argentina tem 3. Quantos títulos o Brasil tem a mais que a Argentina?",
         "opcoes": [
-            "Brasil",
-            "Canadá",
-            "Argentina",
-            "Inglaterra"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 15,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Qual seleção ganhou a Copa de 2018?",
-        "opcoes": [
-            "França",
-            "Croácia",
-            "Bélgica",
-            "Inglaterra"
-        ],
-        "respostaCorreta": 0,
-        "tempo": 15,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Qual é a raiz quadrada de 64?",
-        "opcoes": [
-            "6",
-            "7",
-            "8",
-            "9"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 10,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Quanto é 25% de 400?",
-        "opcoes": [
-            "50",
-            "75",
-            "100",
-            "125"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 10,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Qual seleção é conhecida como 'La Furia Roja'?",
-        "opcoes": [
-            "Argentina",
-            "Espanha",
-            "Itália",
-            "França"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 12,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Quanto é 15 + 27?",
-        "opcoes": [
-            "40",
-            "41",
-            "42",
-            "43"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 10,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Qual destes é um jogador brasileiro?",
-        "opcoes": [
-            "Messi",
-            "Cristiano Ronaldo",
-            "Neymar",
-            "Mbappé"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 10,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Quantos minutos tem 2 horas?",
-        "opcoes": [
-            "90",
-            "100",
-            "110",
-            "120"
-        ],
-        "respostaCorreta": 3,
-        "tempo": 10,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Qual é o maior estádio do Brasil?",
-        "opcoes": [
-            "Morumbi",
-            "Maracanã",
-            "Mineirão",
-            "Arena Corinthians"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 12,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Quem é conhecido como 'Rei do Futebol'?",
-        "opcoes": [
-            "Maradona",
-            "Pelé",
-            "Messi",
-            "Cristiano Ronaldo"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 10,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Quanto é 8 × 7?",
-        "opcoes": [
-            "48",
-            "54",
-            "56",
-            "58"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 10,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Qual a capital do Canadá?",
-        "opcoes": [
-            "Toronto",
-            "Vancouver",
-            "Montreal",
-            "Ottawa"
-        ],
-        "respostaCorreta": 3,
-        "tempo": 12,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Quantas Copas o Brasil ganhou?",
-        "opcoes": [
+            "1",
+            "2",
             "3",
-            "4",
-            "5",
-            "6"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 10,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Quanto é 100 ÷ 4?",
-        "opcoes": [
-            "20",
-            "25",
-            "30",
-            "35"
+            "4"
         ],
         "respostaCorreta": 1,
-        "tempo": 10,
-        "nivel": "facil"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "5 - 3 = 2",
+        "tempo": 10
     },
     {
-        "texto": "Qual seleção tem 4 estrelas na camisa?",
-        "opcoes": [
-            "Brasil",
-            "Alemanha",
-            "Itália",
-            "Argentina"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 12,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Qual é a raiz quadrada de 81?",
-        "opcoes": [
-            "7",
-            "8",
-            "9",
-            "10"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 10,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Quem foi o artilheiro da Copa 2014?",
-        "opcoes": [
-            "Messi",
-            "Müller",
-            "James Rodríguez",
-            "Neymar"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 12,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Quanto é 3²?",
-        "opcoes": [
-            "6",
-            "8",
-            "9",
-            "12"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 10,
-        "nivel": "facil"
-    },
-    {
-        "texto": "Quem é o maior artilheiro da história das Copas?",
-        "opcoes": [
-            "Pelé",
-            "Ronaldo",
-            "Miroslav Klose",
-            "Marta"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 15,
-        "nivel": "medio"
-    },
-    {
-        "texto": "Quanto é 15% de 200?",
-        "opcoes": [
-            "20",
-            "25",
-            "30",
-            "35"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 12,
-        "nivel": "medio"
-    },
-    {
-        "texto": "Quem é o jogador com mais Bolas de Ouro?",
-        "opcoes": [
-            "Cristiano Ronaldo",
-            "Lionel Messi",
-            "Pelé",
-            "Maradona"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 12,
-        "nivel": "medio"
-    },
-    {
-        "texto": "Qual seleção é conhecida como 'Laranja Mecânica'?",
-        "opcoes": [
-            "Espanha",
-            "Holanda",
-            "Portugal",
-            "Bélgica"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 12,
-        "nivel": "medio"
-    },
-    {
-        "texto": "Quantos gols Pelé fez em Copas?",
-        "opcoes": [
-            "10",
-            "11",
-            "12",
-            "13"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 12,
-        "nivel": "medio"
-    },
-    {
-        "texto": "Quanto é (8 + 4) × 3?",
-        "opcoes": [
-            "24",
-            "30",
-            "36",
-            "42"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 12,
-        "nivel": "medio"
-    },
-    {
-        "texto": "Qual jogador tem mais Copas disputadas?",
-        "opcoes": [
-            "Cafu",
-            "Messi",
-            "Maradona",
-            "Pelé"
-        ],
-        "respostaCorreta": 0,
-        "tempo": 12,
-        "nivel": "medio"
-    },
-    {
-        "texto": "Qual é a raiz quadrada de 144?",
-        "opcoes": [
-            "10",
-            "11",
-            "12",
-            "13"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 12,
-        "nivel": "medio"
-    },
-    {
-        "texto": "Qual seleção ganhou a Copa de 1998?",
-        "opcoes": [
-            "Brasil",
-            "França",
-            "Itália",
-            "Alemanha"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 12,
-        "nivel": "medio"
-    },
-    {
-        "texto": "Quanto é 18 × 5?",
+        "id": 3,
+        "texto": "Uma partida de futebol tem dois tempos de 45 minutos. Quantos minutos dura a partida sem acréscimos?",
         "opcoes": [
             "80",
             "85",
@@ -356,179 +39,119 @@
             "95"
         ],
         "respostaCorreta": 2,
-        "tempo": 12,
-        "nivel": "medio"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "45 + 45 = 90",
+        "tempo": 10
     },
     {
-        "texto": "Qual estádio é conhecido como 'Maracanã'?",
+        "id": 4,
+        "texto": "Neymar fez 2 gols contra a Croácia e 1 gol contra a Coreia. Quantos gols ele fez nesses dois jogos?",
         "opcoes": [
-            "Rio",
-            "São Paulo",
-            "Belo Horizonte",
-            "Porto Alegre"
+            "2",
+            "3",
+            "4",
+            "5"
         ],
-        "respostaCorreta": 0,
-        "tempo": 12,
-        "nivel": "medio"
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "2 + 1 = 3",
+        "tempo": 10
     },
     {
-        "texto": "Qual é 30% de 150?",
+        "id": 5,
+        "texto": "Em uma Copa com 32 seleções, 16 são eliminadas na fase de grupos. Quantas avançam?",
         "opcoes": [
-            "35",
-            "40",
-            "45",
-            "50"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 12,
-        "nivel": "medio"
-    },
-    {
-        "texto": "Quem foi o campeão da Copa de 2002?",
-        "opcoes": [
-            "Alemanha",
-            "França",
-            "Brasil",
-            "Itália"
+            "14",
+            "15",
+            "16",
+            "17"
         ],
         "respostaCorreta": 2,
-        "tempo": 12,
-        "nivel": "medio"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "32 - 16 = 16",
+        "tempo": 10
     },
     {
-        "texto": "Qual é 12²?",
+        "id": 6,
+        "texto": "O Maracanã tem 78.000 lugares. Se 50.000 estão ocupados, quantos estão vazios?",
         "opcoes": [
-            "121",
-            "132",
-            "144",
-            "156"
+            "26.000",
+            "27.000",
+            "28.000",
+            "29.000"
         ],
         "respostaCorreta": 2,
-        "tempo": 12,
-        "nivel": "medio"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "78.000 - 50.000 = 28.000",
+        "tempo": 12
     },
     {
-        "texto": "Qual seleção tem 3 títulos mundiais?",
+        "id": 7,
+        "texto": "Ronaldo fez 15 gols em Copas e Pelé fez 12. Quantos gols Ronaldo fez a mais?",
         "opcoes": [
-            "Alemanha",
-            "Itália",
-            "Argentina",
-            "França"
+            "2",
+            "3",
+            "4",
+            "5"
         ],
-        "respostaCorreta": 2,
-        "tempo": 12,
-        "nivel": "medio"
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "15 - 12 = 3",
+        "tempo": 10
     },
     {
-        "texto": "Quanto é 240 ÷ 12?",
+        "id": 8,
+        "texto": "Cada time tem 11 jogadores em campo. Quantos jogadores estão em campo no total?",
         "opcoes": [
-            "18",
-            "19",
             "20",
-            "21"
+            "21",
+            "22",
+            "23"
         ],
         "respostaCorreta": 2,
-        "tempo": 12,
-        "nivel": "medio"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "11 + 11 = 22",
+        "tempo": 8
     },
     {
-        "texto": "Qual jogador fez o gol de mão em 1986?",
+        "id": 9,
+        "texto": "Um ingresso para a final custa R$ 200. Se comprar 3 ingressos, quanto vai pagar?",
         "opcoes": [
-            "Messi",
-            "Maradona",
-            "Pelé",
-            "Ronaldo"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 12,
-        "nivel": "medio"
-    },
-    {
-        "texto": "Qual é 40% de 200?",
-        "opcoes": [
-            "60",
-            "70",
-            "80",
-            "90"
+            "R$ 400",
+            "R$ 500",
+            "R$ 600",
+            "R$ 700"
         ],
         "respostaCorreta": 2,
-        "tempo": 12,
-        "nivel": "medio"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "200 × 3 = 600",
+        "tempo": 10
     },
     {
-        "texto": "Qual seleção venceu a Copa de 2010?",
+        "id": 10,
+        "texto": "Messi tem 8 Bolas de Ouro e Cristiano Ronaldo tem 5. Quantas Bolas de Ouro eles têm juntos?",
         "opcoes": [
-            "Holanda",
-            "Espanha",
-            "Alemanha",
-            "Uruguai"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 12,
-        "nivel": "medio"
-    },
-    {
-        "texto": "Qual jogador tem mais partidas em Copas?",
-        "opcoes": [
-            "Cafu",
-            "Messi",
-            "Lothar Matthäus",
-            "Klose"
+            "11",
+            "12",
+            "13",
+            "14"
         ],
         "respostaCorreta": 2,
-        "tempo": 10,
-        "nivel": "dificil"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "8 + 5 = 13",
+        "tempo": 10
     },
     {
-        "texto": "Qual é a raiz quadrada de 1024?",
-        "opcoes": [
-            "30",
-            "31",
-            "32",
-            "33"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 10,
-        "nivel": "dificil"
-    },
-    {
-        "texto": "Quem foi o artilheiro da Copa de 1970?",
-        "opcoes": [
-            "Pelé",
-            "Jairzinho",
-            "Gerd Müller",
-            "Rivelino"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 10,
-        "nivel": "dificil"
-    },
-    {
-        "texto": "Qual estádio recebeu a final de 1950?",
-        "opcoes": [
-            "Pacaembu",
-            "Maracanã",
-            "Mineirão",
-            "Beira-Rio"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 10,
-        "nivel": "dificil"
-    },
-    {
-        "texto": "Quem tem mais gols na história da Seleção Brasileira?",
-        "opcoes": [
-            "Pelé",
-            "Neymar",
-            "Ronaldo",
-            "Romário"
-        ],
-        "respostaCorreta": 0,
-        "tempo": 10,
-        "nivel": "dificil"
-    },
-    {
-        "texto": "Qual é a raiz cúbica de 512?",
+        "id": 11,
+        "texto": "O Brasil foi campeão em 1994 e 2002. Quantos anos se passaram entre essas conquistas?",
         "opcoes": [
             "6",
             "7",
@@ -536,275 +159,299 @@
             "9"
         ],
         "respostaCorreta": 2,
-        "tempo": 10,
-        "nivel": "dificil"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "2002 - 1994 = 8",
+        "tempo": 12
     },
     {
-        "texto": "Qual seleção ficou conhecida como 'Furia Roja'?",
+        "id": 12,
+        "texto": "Em um estádio com 60.000 pessoas, 30% torcem para o Brasil. Quantos torcedores brasileiros há?",
         "opcoes": [
-            "Argentina",
-            "Espanha",
-            "Chile",
-            "Uruguai"
+            "15.000",
+            "16.000",
+            "17.000",
+            "18.000"
         ],
-        "respostaCorreta": 1,
-        "tempo": 10,
-        "nivel": "dificil"
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "60.000 × 0,30 = 18.000",
+        "tempo": 12
     },
     {
-        "texto": "Quanto é 7!",
+        "id": 13,
+        "texto": "O goleiro defendeu 2 pênaltis contra a Croácia e 2 contra a Coreia. Quantos pênaltis ele defendeu no total?",
         "opcoes": [
-            "720",
-            "840",
-            "960",
-            "1080"
-        ],
-        "respostaCorreta": 0,
-        "tempo": 10,
-        "nivel": "dificil"
-    },
-    {
-        "texto": "Qual foi o placar do Maracanazo?",
-        "opcoes": [
-            "1x0",
-            "2x1",
-            "3x2",
-            "2x0"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 10,
-        "nivel": "dificil"
-    },
-    {
-        "texto": "Qual é a probabilidade de um time vencer 3 jogos seguidos?",
-        "opcoes": [
-            "1/2",
-            "1/4",
-            "1/8",
-            "1/16"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 10,
-        "nivel": "dificil"
-    },
-    {
-        "texto": "Qual seleção nunca foi rebaixada no Brasileirão?",
-        "opcoes": [
-            "Flamengo",
-            "São Paulo",
-            "Santos",
-            "Palmeiras"
-        ],
-        "respostaCorreta": 0,
-        "tempo": 10,
-        "nivel": "dificil"
-    },
-    {
-        "texto": "Qual é 20% de 15% de 200?",
-        "opcoes": [
+            "3",
             "4",
+            "5",
+            "6"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "2 + 2 = 4",
+        "tempo": 10
+    },
+    {
+        "id": 14,
+        "texto": "Uma bola oficial custa R$ 80. Com R$ 500, quantas bolas é possível comprar?",
+        "opcoes": [
+            "5",
             "6",
-            "8",
-            "10"
+            "7",
+            "8"
         ],
         "respostaCorreta": 1,
-        "tempo": 10,
-        "nivel": "dificil"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "500 ÷ 80 = 6,25 → 6 bolas",
+        "tempo": 12
     },
     {
-        "texto": "Quem foi o técnico do Brasil em 2002?",
+        "id": 15,
+        "texto": "A primeira Copa foi em 1930. Quantos anos se passaram até 2022?",
         "opcoes": [
-            "Zagallo",
-            "Felipão",
-            "Parreira",
-            "Dunga"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 10,
-        "nivel": "dificil"
-    },
-    {
-        "texto": "Qual é o valor de π (pi) aproximado?",
-        "opcoes": [
-            "3,12",
-            "3,14",
-            "3,16",
-            "3,18"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 10,
-        "nivel": "dificil"
-    },
-    {
-        "texto": "Qual seleção tem a maior goleada em Copas?",
-        "opcoes": [
-            "Brasil",
-            "Alemanha",
-            "Hungria",
-            "Iugoslávia"
+            "90",
+            "91",
+            "92",
+            "93"
         ],
         "respostaCorreta": 2,
-        "tempo": 10,
-        "nivel": "dificil"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "2022 - 1930 = 92",
+        "tempo": 15
     },
     {
-        "texto": "Quem foi o artilheiro da Copa de 1930?",
+        "id": 16,
+        "texto": "Na final de 2022, a Argentina fez 3 gols no 1º tempo e 1 no 2º. Quantos gols no total?",
         "opcoes": [
-            "Guillermo Stábile",
-            "Pelé",
-            "Fontana",
-            "Preguinho"
-        ],
-        "respostaCorreta": 0,
-        "tempo": 8,
-        "nivel": "impossivel"
-    },
-    {
-        "texto": "Qual é a raiz quadrada de 1681?",
-        "opcoes": [
-            "39",
-            "40",
-            "41",
-            "42"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 8,
-        "nivel": "impossivel"
-    },
-    {
-        "texto": "Quem foi o capitão da França em 1998?",
-        "opcoes": [
-            "Zidane",
-            "Deschamps",
-            "Thuram",
-            "Blanc"
+            "3",
+            "4",
+            "5",
+            "6"
         ],
         "respostaCorreta": 1,
-        "tempo": 8,
-        "nivel": "impossivel"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "3 + 1 = 4",
+        "tempo": 8
     },
     {
-        "texto": "Qual é 9!",
+        "id": 17,
+        "texto": "Alemanha tem 4 títulos, Itália 4 e Argentina 3. Quantos títulos juntos?",
         "opcoes": [
-            "362880",
-            "40320",
-            "5040",
-            "720"
-        ],
-        "respostaCorreta": 0,
-        "tempo": 8,
-        "nivel": "impossivel"
-    },
-    {
-        "texto": "Qual seleção teve 3 técnicos na mesma Copa?",
-        "opcoes": [
-            "Brasil",
-            "Argentina",
-            "França",
-            "Espanha"
-        ],
-        "respostaCorreta": 0,
-        "tempo": 8,
-        "nivel": "impossivel"
-    },
-    {
-        "texto": "Qual é a raiz cúbica de 1331?",
-        "opcoes": [
-            "9",
             "10",
             "11",
-            "12"
-        ],
-        "respostaCorreta": 2,
-        "tempo": 8,
-        "nivel": "impossivel"
-    },
-    {
-        "texto": "Qual jogador é conhecido como 'El Pibe de Oro'?",
-        "opcoes": [
-            "Messi",
-            "Maradona",
-            "Ortega",
-            "Riquelme"
+            "12",
+            "13"
         ],
         "respostaCorreta": 1,
-        "tempo": 8,
-        "nivel": "impossivel"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "4 + 4 + 3 = 11",
+        "tempo": 10
     },
     {
-        "texto": "Quanto é 1/2 + 1/3 + 1/6?",
+        "id": 18,
+        "texto": "Um jogador corre 10 km por jogo. Em 3 jogos, quantos km ele corre?",
         "opcoes": [
-            "1",
+            "20 km",
+            "25 km",
+            "30 km",
+            "35 km"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "10 × 3 = 30",
+        "tempo": 10
+    },
+    {
+        "id": 19,
+        "texto": "O intervalo dura 15 minutos. Em 3 partidas, quantos minutos de intervalo?",
+        "opcoes": [
+            "35",
+            "40",
+            "45",
+            "50"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "15 × 3 = 45",
+        "tempo": 10
+    },
+    {
+        "id": 20,
+        "texto": "Em um time de 20 jogadores, 80% são destros. Quantos destros há?",
+        "opcoes": [
+            "14",
+            "15",
+            "16",
+            "17"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "20 × 0,80 = 16",
+        "tempo": 12
+    },
+    {
+        "id": 21,
+        "texto": "Na Copa, cada grupo tem 4 times. Com 8 grupos, quantos times participam?",
+        "opcoes": [
+            "28",
+            "30",
+            "32",
+            "34"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "4 × 8 = 32",
+        "tempo": 10
+    },
+    {
+        "id": 22,
+        "texto": "O pênalti é cobrado a 11 metros. Se a distância aumentasse 2 metros, qual seria a nova distância?",
+        "opcoes": [
+            "12 m",
+            "13 m",
+            "14 m",
+            "15 m"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "11 + 2 = 13",
+        "tempo": 8
+    },
+    {
+        "id": 23,
+        "texto": "O Brasil jogou 7 jogos em 2002 e venceu todos. Se tivesse perdido 2, quantas vitórias teria?",
+        "opcoes": [
+            "3",
+            "4",
+            "5",
+            "6"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "7 - 2 = 5",
+        "tempo": 10
+    },
+    {
+        "id": 24,
+        "texto": "Uma camisa custa R$ 350 com 20% de desconto. Qual o valor do desconto?",
+        "opcoes": [
+            "R$ 50",
+            "R$ 60",
+            "R$ 70",
+            "R$ 80"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "350 × 0,20 = 70",
+        "tempo": 12
+    },
+    {
+        "id": 25,
+        "texto": "Zidane marcou 1 gol em 1998 e 2 em 2006. Quantos gols em finais?",
+        "opcoes": [
             "2",
             "3",
-            "4"
-        ],
-        "respostaCorreta": 0,
-        "tempo": 8,
-        "nivel": "impossivel"
-    },
-    {
-        "texto": "Qual seleção nunca perdeu uma final de Copa?",
-        "opcoes": [
-            "Brasil",
-            "Uruguai",
-            "Argentina",
-            "Inglaterra"
+            "4",
+            "5"
         ],
         "respostaCorreta": 1,
-        "tempo": 8,
-        "nivel": "impossivel"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "1 + 2 = 3",
+        "tempo": 10
     },
     {
-        "texto": "Qual é a raiz quadrada de 2209?",
+        "id": 26,
+        "texto": "A bola tem 32 gomos. Se 20 são brancos, quantos são pretos?",
         "opcoes": [
-            "45",
-            "46",
-            "47",
-            "48"
+            "10",
+            "11",
+            "12",
+            "13"
         ],
         "respostaCorreta": 2,
-        "tempo": 8,
-        "nivel": "impossivel"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "32 - 20 = 12",
+        "tempo": 10
     },
     {
-        "texto": "Quem foi o técnico do Brasil em 1994?",
+        "id": 27,
+        "texto": "Um estádio tem 4 setores de 12.000 lugares cada. Qual a capacidade total?",
         "opcoes": [
-            "Zagallo",
-            "Parreira",
-            "Felipão",
-            "Telê"
-        ],
-        "respostaCorreta": 1,
-        "tempo": 8,
-        "nivel": "impossivel"
-    },
-    {
-        "texto": "Qual é 12% de 1250?",
-        "opcoes": [
-            "140",
-            "145",
-            "150",
-            "155"
+            "44.000",
+            "46.000",
+            "48.000",
+            "50.000"
         ],
         "respostaCorreta": 2,
-        "tempo": 8,
-        "nivel": "impossivel"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "12.000 × 4 = 48.000",
+        "tempo": 10
     },
     {
-        "texto": "Qual jogador tem o recorde de gols em uma Copa?",
+        "id": 28,
+        "texto": "Pelé disputou 4 Copas. Quantas Copas ele jogou?",
         "opcoes": [
-            "Just Fontaine",
-            "Pelé",
-            "Müller",
-            "Ronaldo"
+            "2",
+            "3",
+            "4",
+            "5"
         ],
-        "respostaCorreta": 0,
-        "tempo": 8,
-        "nivel": "impossivel"
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "Pelé jogou 4 Copas",
+        "tempo": 8
     },
     {
-        "texto": "Qual é a raiz cúbica de 729?",
+        "id": 29,
+        "texto": "5 jogadores representam 25% do time. Quantos jogadores tem o time?",
+        "opcoes": [
+            "18",
+            "19",
+            "20",
+            "21"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "5 ÷ 0,25 = 20",
+        "tempo": 12
+    },
+    {
+        "id": 30,
+        "texto": "A Copa de 2026 terá 48 seleções. Se 16 já estão classificadas, quantas vagas restam?",
+        "opcoes": [
+            "30",
+            "31",
+            "32",
+            "33"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "48 - 16 = 32",
+        "tempo": 10
+    },
+    {
+        "id": 31,
+        "texto": "Marta fez 17 gols em Copas. Se fez 8 em uma edição, quantos nas outras?",
         "opcoes": [
             "7",
             "8",
@@ -812,55 +459,1344 @@
             "10"
         ],
         "respostaCorreta": 2,
-        "tempo": 8,
-        "nivel": "impossivel"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "17 - 8 = 9",
+        "tempo": 10
     },
     {
-        "texto": "Qual seleção venceu a Copa de 1950?",
+        "id": 32,
+        "texto": "Um ingresso custa R$ 100. 4 ingressos saem por R$ 350. Qual o desconto total?",
         "opcoes": [
-            "Brasil",
-            "Uruguai",
-            "Suécia",
-            "Espanha"
+            "R$ 30",
+            "R$ 40",
+            "R$ 50",
+            "R$ 60"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "4 × 100 - 350 = 50",
+        "tempo": 15
+    },
+    {
+        "id": 33,
+        "texto": "Em uma partida, foram 22 faltas. Se 12 foram do time A, quantas do time B?",
+        "opcoes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "22 - 12 = 10",
+        "tempo": 8
+    },
+    {
+        "id": 34,
+        "texto": "O árbitro deu 5 min no 1º tempo e 6 no 2º. Quantos minutos de acréscimo no total?",
+        "opcoes": [
+            "9",
+            "10",
+            "11",
+            "12"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "5 + 6 = 11",
+        "tempo": 8
+    },
+    {
+        "id": 35,
+        "texto": "A seleção convocou 26 jogadores. Se 10 são atacantes, quantos não são atacantes?",
+        "opcoes": [
+            "14",
+            "15",
+            "16",
+            "17"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "26 - 10 = 16",
+        "tempo": 10
+    },
+    {
+        "id": 36,
+        "texto": "Um uniforme de goleiro custa R$ 250 com 10% de desconto à vista. Qual o valor do desconto?",
+        "opcoes": [
+            "R$ 20",
+            "R$ 25",
+            "R$ 30",
+            "R$ 35"
         ],
         "respostaCorreta": 1,
-        "tempo": 8,
-        "nivel": "impossivel"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "250 × 0,10 = 25",
+        "tempo": 10
     },
     {
-        "texto": "Qual é 8! + 6!?",
+        "id": 37,
+        "texto": "O Mineirão tem 62.000 lugares. Se 70% estão ocupados, quantos estão ocupados?",
         "opcoes": [
-            "40320",
-            "43200",
-            "45360",
-            "50400"
+            "40.400",
+            "41.400",
+            "42.400",
+            "43.400"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "62.000 × 0,70 = 43.400",
+        "tempo": 12
+    },
+    {
+        "id": 38,
+        "texto": "Um jogador treina 3 horas por dia. Em 5 dias, quantas horas ele treina?",
+        "opcoes": [
+            "12",
+            "13",
+            "14",
+            "15"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "3 × 5 = 15",
+        "tempo": 10
+    },
+    {
+        "id": 39,
+        "texto": "Cada bola pesa 430 gramas. Qual o peso de 4 bolas?",
+        "opcoes": [
+            "1,61 kg",
+            "1,71 kg",
+            "1,72 kg",
+            "1,82 kg"
         ],
         "respostaCorreta": 2,
-        "tempo": 8,
-        "nivel": "impossivel"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "430 × 4 = 1720g = 1,72kg",
+        "tempo": 12
     },
     {
-        "texto": "Qual jogador é conhecido como 'O Mago'?",
+        "id": 40,
+        "texto": "Alemanha venceu o Brasil por 7 a 1. Qual a diferença de gols?",
         "opcoes": [
-            "Ronaldinho",
-            "Rivaldo",
-            "Zidane",
-            "Iniesta"
+            "4",
+            "5",
+            "6",
+            "7"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "7 - 1 = 6",
+        "tempo": 8
+    },
+    {
+        "id": 41,
+        "texto": "Cada time faz 3 substituições por jogo. Em 4 jogos, quantas substituições?",
+        "opcoes": [
+            "8",
+            "10",
+            "11",
+            "12"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "3 × 4 = 12",
+        "tempo": 10
+    },
+    {
+        "id": 42,
+        "texto": "Um jogador ganha R$ 15.000 por mês. Quanto ganha em 6 meses?",
+        "opcoes": [
+            "R$ 75.000",
+            "R$ 80.000",
+            "R$ 85.000",
+            "R$ 90.000"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "15.000 × 6 = 90.000",
+        "tempo": 10
+    },
+    {
+        "id": 43,
+        "texto": "A Copa de 2022 teve 64 jogos. Se 40 já foram jogados, quantos faltam?",
+        "opcoes": [
+            "22",
+            "23",
+            "24",
+            "25"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "64 - 40 = 24",
+        "tempo": 10
+    },
+    {
+        "id": 44,
+        "texto": "A bola atinge 100 km/h. Qual a velocidade se o chute for o dobro?",
+        "opcoes": [
+            "150 km/h",
+            "200 km/h",
+            "250 km/h",
+            "300 km/h"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "100 × 2 = 200",
+        "tempo": 8
+    },
+    {
+        "id": 45,
+        "texto": "Um estádio tem 3 andares: 20.000, 18.000 e 15.000 lugares. Qual a capacidade total?",
+        "opcoes": [
+            "51.000",
+            "52.000",
+            "53.000",
+            "54.000"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "20.000 + 18.000 + 15.000 = 53.000",
+        "tempo": 12
+    },
+    {
+        "id": 46,
+        "texto": "Um time tem 35% de aproveitamento em 20 jogos. Quantas vitórias?",
+        "opcoes": [
+            "5",
+            "6",
+            "7",
+            "8"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "20 × 0,35 = 7",
+        "tempo": 12
+    },
+    {
+        "id": 47,
+        "texto": "A taça pesa 6,175 kg. Quanto pesam 3 taças?",
+        "opcoes": [
+            "16,525 kg",
+            "17,525 kg",
+            "18,525 kg",
+            "19,525 kg"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "6,175 × 3 = 18,525",
+        "tempo": 12
+    },
+    {
+        "id": 48,
+        "texto": "O campo tem 105m x 68m. Qual o perímetro?",
+        "opcoes": [
+            "336 m",
+            "346 m",
+            "356 m",
+            "366 m"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "2 × (105 + 68) = 346",
+        "tempo": 15
+    },
+    {
+        "id": 49,
+        "texto": "12 jogadores marcaram 1 gol e 5 marcaram 2 gols. Total de gols?",
+        "opcoes": [
+            "20",
+            "21",
+            "22",
+            "23"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "12×1 + 5×2 = 22",
+        "tempo": 12
+    },
+    {
+        "id": 50,
+        "texto": "Uma transmissão dura 2h15. Quantos minutos?",
+        "opcoes": [
+            "125",
+            "130",
+            "135",
+            "140"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "2×60 + 15 = 135",
+        "tempo": 10
+    },
+    {
+        "id": 51,
+        "texto": "O jogador mais velho tinha 45 anos e o mais novo 18. Qual a diferença?",
+        "opcoes": [
+            "25",
+            "26",
+            "27",
+            "28"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "45 - 18 = 27",
+        "tempo": 10
+    },
+    {
+        "id": 52,
+        "texto": "Um lanche custa R$ 15 e o refrigerante R$ 8. Quanto custam 2 lanches e 3 refrigerantes?",
+        "opcoes": [
+            "R$ 50",
+            "R$ 52",
+            "R$ 54",
+            "R$ 56"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "2×15 + 3×8 = 54",
+        "tempo": 12
+    },
+    {
+        "id": 53,
+        "texto": "6 seleções sul-americanas em 32. Qual a fração?",
+        "opcoes": [
+            "3/16",
+            "4/16",
+            "5/16",
+            "6/16"
         ],
         "respostaCorreta": 0,
-        "tempo": 8,
-        "nivel": "impossivel"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "6/32 = 3/16",
+        "tempo": 12
     },
     {
-        "texto": "Qual é a raiz quadrada de 2809?",
+        "id": 54,
+        "texto": "Uma camisa de R$ 300 com 20% de desconto. Qual o preço final?",
         "opcoes": [
-            "51",
-            "52",
-            "53",
-            "54"
+            "R$ 220",
+            "R$ 230",
+            "R$ 240",
+            "R$ 250"
         ],
         "respostaCorreta": 2,
-        "tempo": 8,
-        "nivel": "impossivel"
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "300 × 0,80 = 240",
+        "tempo": 12
+    },
+    {
+        "id": 55,
+        "texto": "Neymar tem 79 gols e Pelé 77. Neymar fez quantos gols a mais?",
+        "opcoes": [
+            "-2",
+            "-1",
+            "0",
+            "2"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "79 - 77 = 2",
+        "tempo": 10
+    },
+    {
+        "id": 56,
+        "texto": "Itália 4 títulos, França 2. Quantos títulos a Itália tem a mais?",
+        "opcoes": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "4 - 2 = 2",
+        "tempo": 8
+    },
+    {
+        "id": 57,
+        "texto": "7.500 torcedores do time A e 5.500 do time B. Total?",
+        "opcoes": [
+            "12.000",
+            "13.000",
+            "14.000",
+            "15.000"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "7.500 + 5.500 = 13.000",
+        "tempo": 10
+    },
+    {
+        "id": 58,
+        "texto": "Um jogador ganha R$ 1 milhão por mês. Quanto ganha em 2,5 meses?",
+        "opcoes": [
+            "R$ 2,2 mi",
+            "R$ 2,4 mi",
+            "R$ 2,5 mi",
+            "R$ 2,6 mi"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "1.000.000 × 2,5 = 2.500.000",
+        "tempo": 10
+    },
+    {
+        "id": 59,
+        "texto": "35% de 700 pessoas torcem para o Brasil. Quantas torcem?",
+        "opcoes": [
+            "235",
+            "240",
+            "245",
+            "250"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "700 × 0,35 = 245",
+        "tempo": 12
+    },
+    {
+        "id": 60,
+        "texto": "Uma bola custa R$ 120. Quanto custam 6 bolas?",
+        "opcoes": [
+            "R$ 600",
+            "R$ 660",
+            "R$ 720",
+            "R$ 780"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "120 × 6 = 720",
+        "tempo": 10
+    },
+    {
+        "id": 61,
+        "texto": "O Brasil jogou 114 partidas em Copas e venceu 76. Quantas não venceu?",
+        "opcoes": [
+            "36",
+            "37",
+            "38",
+            "39"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "114 - 76 = 38",
+        "tempo": 12
+    },
+    {
+        "id": 62,
+        "texto": "O bandeirinha corre 12 km por jogo. Em 3 jogos, quantos km?",
+        "opcoes": [
+            "24 km",
+            "30 km",
+            "36 km",
+            "42 km"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "12 × 3 = 36",
+        "tempo": 10
+    },
+    {
+        "id": 63,
+        "texto": "O escudo da CBF tem 5 estrelas. Se ganhar +2, quantas estrelas?",
+        "opcoes": [
+            "5",
+            "6",
+            "7",
+            "8"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "5 + 2 = 7",
+        "tempo": 8
+    },
+    {
+        "id": 64,
+        "texto": "Ingresso de R$ 500 com 30% de desconto para idosos. Qual o preço?",
+        "opcoes": [
+            "R$ 300",
+            "R$ 320",
+            "R$ 340",
+            "R$ 350"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "500 × 0,70 = 350",
+        "tempo": 12
+    },
+    {
+        "id": 65,
+        "texto": "171 gols em 64 jogos. Qual a média aproximada?",
+        "opcoes": [
+            "2,4",
+            "2,5",
+            "2,6",
+            "2,7"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "171 ÷ 64 ≈ 2,67 → 2,7",
+        "tempo": 12
+    },
+    {
+        "id": 66,
+        "texto": "3 cartões amarelos por jogo. Em 10 jogos, quantos cartões?",
+        "opcoes": [
+            "20",
+            "25",
+            "30",
+            "35"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "3 × 10 = 30",
+        "tempo": 10
+    },
+    {
+        "id": 67,
+        "texto": "8 portões com 400 pessoas/minuto cada. Quantas entram por minuto?",
+        "opcoes": [
+            "2.800",
+            "3.000",
+            "3.200",
+            "3.400"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "8 × 400 = 3.200",
+        "tempo": 12
+    },
+    {
+        "id": 68,
+        "texto": "Falta a 25m com barreira a 9m. Distância da barreira ao gol?",
+        "opcoes": [
+            "14 m",
+            "15 m",
+            "16 m",
+            "17 m"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "25 - 9 = 16",
+        "tempo": 12
+    },
+    {
+        "id": 69,
+        "texto": "50.000 lugares com 82% ocupados. Quantos vazios?",
+        "opcoes": [
+            "8.000",
+            "9.000",
+            "10.000",
+            "11.000"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "50.000 × 0,18 = 9.000",
+        "tempo": 12
+    },
+    {
+        "id": 70,
+        "texto": "Cada comemoração de gol dura 2 min. 3 gols gastam quantos minutos?",
+        "opcoes": [
+            "4 min",
+            "5 min",
+            "6 min",
+            "7 min"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "3 × 2 = 6",
+        "tempo": 8
+    },
+    {
+        "id": 71,
+        "texto": "11 metros equivalem a quantos centímetros?",
+        "opcoes": [
+            "1.000 cm",
+            "1.050 cm",
+            "1.100 cm",
+            "1.150 cm"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "11 × 100 = 1.100",
+        "tempo": 10
+    },
+    {
+        "id": 72,
+        "texto": "7.000m² com 40% plantado. Quantos m² serão plantados?",
+        "opcoes": [
+            "2.600 m²",
+            "2.700 m²",
+            "2.800 m²",
+            "2.900 m²"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "7.000 × 0,40 = 2.800",
+        "tempo": 12
+    },
+    {
+        "id": 73,
+        "texto": "22 jogadores em campo, 40% são estrangeiros. Quantos estrangeiros?",
+        "opcoes": [
+            "7",
+            "8",
+            "9",
+            "10"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "22 × 0,40 = 8,8 → 9",
+        "tempo": 10
+    },
+    {
+        "id": 74,
+        "texto": "Uma braçadeira custa R$ 30. Quanto custam 5 braçadeiras?",
+        "opcoes": [
+            "R$ 120",
+            "R$ 130",
+            "R$ 140",
+            "R$ 150"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "30 × 5 = 150",
+        "tempo": 10
+    },
+    {
+        "id": 75,
+        "texto": "12 lanchonetes vendem 500 salgados cada. Total de salgados?",
+        "opcoes": [
+            "5.000",
+            "6.000",
+            "7.000",
+            "8.000"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "12 × 500 = 6.000",
+        "tempo": 12
+    },
+    {
+        "id": 76,
+        "texto": "Goleiro 1,93m e atacante 1,75m. Diferença em cm?",
+        "opcoes": [
+            "16 cm",
+            "17 cm",
+            "18 cm",
+            "19 cm"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "1,93 - 1,75 = 0,18m = 18cm",
+        "tempo": 10
+    },
+    {
+        "id": 77,
+        "texto": "5.000 cadeiras, 70% vendidas. Quantas não vendidas?",
+        "opcoes": [
+            "1.500",
+            "1.600",
+            "1.700",
+            "1.800"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "5.000 × 0,30 = 1.500",
+        "tempo": 10
+    },
+    {
+        "id": 78,
+        "texto": "O Brasil participou de todas as 21 Copas. Quantas não jogou?",
+        "opcoes": [
+            "0",
+            "1",
+            "2",
+            "3"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "Participou de todas as 21",
+        "tempo": 10
+    },
+    {
+        "id": 79,
+        "texto": "4 min no 1º tempo e 5 min no 2º. Total de acréscimos?",
+        "opcoes": [
+            "7",
+            "8",
+            "9",
+            "10"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "4 + 5 = 9",
+        "tempo": 8
+    },
+    {
+        "id": 80,
+        "texto": "Ingresso R$ 120. 4 ingressos por R$ 400. Desconto unitário?",
+        "opcoes": [
+            "R$ 15",
+            "R$ 20",
+            "R$ 25",
+            "R$ 30"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "(120×4 - 400) ÷ 4 = 20",
+        "tempo": 15
+    },
+    {
+        "id": 81,
+        "texto": "Argentina 4x2 França nos pênaltis. Diferença de pênaltis?",
+        "opcoes": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "4 - 2 = 2",
+        "tempo": 8
+    },
+    {
+        "id": 82,
+        "texto": "Camisa de R$ 180 com 15% de desconto. Preço final?",
+        "opcoes": [
+            "R$ 147",
+            "R$ 150",
+            "R$ 153",
+            "R$ 156"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "180 × 0,85 = 153",
+        "tempo": 12
+    },
+    {
+        "id": 83,
+        "texto": "US$ 100 a R$ 5 cada. Quantos reais?",
+        "opcoes": [
+            "R$ 400",
+            "R$ 450",
+            "R$ 500",
+            "R$ 550"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "100 × 5 = 500",
+        "tempo": 10
+    },
+    {
+        "id": 84,
+        "texto": "8 grupos de 4 times. Quantos jogos na fase de grupos?",
+        "opcoes": [
+            "44",
+            "46",
+            "48",
+            "50"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "8 × 6 = 48",
+        "tempo": 15
+    },
+    {
+        "id": 85,
+        "texto": "Messi 8, CR7 5. Messi tem quantos % a mais?",
+        "opcoes": [
+            "40%",
+            "50%",
+            "60%",
+            "70%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "(8-5)÷5 = 60%",
+        "tempo": 15
+    },
+    {
+        "id": 86,
+        "texto": "Renda R$ 5.000.000 com ingresso de R$ 250. Quantos torcedores?",
+        "opcoes": [
+            "18.000",
+            "19.000",
+            "20.000",
+            "21.000"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "5.000.000 ÷ 250 = 20.000",
+        "tempo": 15
+    },
+    {
+        "id": 87,
+        "texto": "80% de chance de acertar pênalti. Acertar 2 consecutivos?",
+        "opcoes": [
+            "60%",
+            "64%",
+            "68%",
+            "72%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "0,80 × 0,80 = 64%",
+        "tempo": 15
+    },
+    {
+        "id": 88,
+        "texto": "25% dos 120 gols são de cabeça. Quantos são de cabeça?",
+        "opcoes": [
+            "25",
+            "28",
+            "30",
+            "32"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "120 × 0,25 = 30",
+        "tempo": 12
+    },
+    {
+        "id": 89,
+        "texto": "26 jogadores com média 26 anos. Soma das idades?",
+        "opcoes": [
+            "656",
+            "666",
+            "676",
+            "686"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "26 × 26 = 676",
+        "tempo": 15
+    },
+    {
+        "id": 90,
+        "texto": "Aumento de 15% + 10%. Aumento acumulado?",
+        "opcoes": [
+            "25,5%",
+            "26,5%",
+            "27,5%",
+            "28,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "1,15 × 1,10 = 1,265 → 26,5%",
+        "tempo": 15
+    },
+    {
+        "id": 91,
+        "texto": "50.000 lugares com 42.500 ocupados. Qual o % de ocupação?",
+        "opcoes": [
+            "83%",
+            "84%",
+            "85%",
+            "86%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "42.500 ÷ 50.000 = 85%",
+        "tempo": 12
+    },
+    {
+        "id": 92,
+        "texto": "Travessão 2,44m. Jogador 1,85m. Faltam quantos cm?",
+        "opcoes": [
+            "55 cm",
+            "56 cm",
+            "58 cm",
+            "59 cm"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "2,44 - 1,85 = 0,59m = 59cm",
+        "tempo": 12
+    },
+    {
+        "id": 93,
+        "texto": "55% de posse em 90 min. Quantos minutos com a bola?",
+        "opcoes": [
+            "47,5",
+            "48,5",
+            "49,5",
+            "50,5"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "90 × 0,55 = 49,5",
+        "tempo": 12
+    },
+    {
+        "id": 94,
+        "texto": "11 km em 90 min. Quantos metros por minuto?",
+        "opcoes": [
+            "112",
+            "122",
+            "132",
+            "142"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "11.000 ÷ 90 ≈ 122,2",
+        "tempo": 15
+    },
+    {
+        "id": 95,
+        "texto": "Brasil 5 títulos em 21 Copas. Probabilidade de sortear um título?",
+        "opcoes": [
+            "23,8%",
+            "24,8%",
+            "25,8%",
+            "26,8%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "5 ÷ 21 = 23,8%",
+        "tempo": 15
+    },
+    {
+        "id": 96,
+        "texto": "Argentina 3 títulos, Uruguai 2. % a mais da Argentina?",
+        "opcoes": [
+            "40%",
+            "45%",
+            "50%",
+            "55%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "(3-2)÷2 = 50%",
+        "tempo": 15
+    },
+    {
+        "id": 97,
+        "texto": "Setores: 15k, 12k, 18k, 10k. Qual a média?",
+        "opcoes": [
+            "13.750",
+            "13.850",
+            "13.950",
+            "14.050"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "(15+12+18+10)÷4 = 13,75 mil",
+        "tempo": 15
+    },
+    {
+        "id": 98,
+        "texto": "2,44m é quantos % de 1,83m?",
+        "opcoes": [
+            "128%",
+            "130%",
+            "132%",
+            "133,3%"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "2,44 ÷ 1,83 = 133,3%",
+        "tempo": 15
+    },
+    {
+        "id": 99,
+        "texto": "Vencer 0,6, empatar 0,3. Chance de vencer ou empatar?",
+        "opcoes": [
+            "0,7",
+            "0,8",
+            "0,9",
+            "1,0"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "0,6 + 0,3 = 0,9",
+        "tempo": 10
+    },
+    {
+        "id": 100,
+        "texto": "Bola 430g + 2 chuteiras de 250g cada. Peso total?",
+        "opcoes": [
+            "830 g",
+            "850 g",
+            "880 g",
+            "930 g"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "430 + 2×250 = 930",
+        "tempo": 12
+    },
+    {
+        "id": 101,
+        "texto": "20 gols em 35 jogos. Média de gols por jogo?",
+        "opcoes": [
+            "0,55",
+            "0,57",
+            "0,59",
+            "0,61"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "20÷35 = 0,571",
+        "tempo": 12
+    },
+    {
+        "id": 102,
+        "texto": "10 lanchonetes × 200 hot-dogs × R$ 12. Receita total?",
+        "opcoes": [
+            "R$ 20.000",
+            "R$ 22.000",
+            "R$ 24.000",
+            "R$ 26.000"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "10×200×12 = 24.000",
+        "tempo": 15
+    },
+    {
+        "id": 103,
+        "texto": "50% de aproveitamento em 30 jogos. Quantas vitórias?",
+        "opcoes": [
+            "10",
+            "12",
+            "13",
+            "15"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "30 × 50% = 15",
+        "tempo": 15
+    },
+    {
+        "id": 104,
+        "texto": "18 jogadores = 60% do time. Quantos jogadores?",
+        "opcoes": [
+            "28",
+            "29",
+            "30",
+            "31"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "18 ÷ 0,60 = 30",
+        "tempo": 15
+    },
+    {
+        "id": 105,
+        "texto": "15 gols sofridos em 20 jogos. Média?",
+        "opcoes": [
+            "0,65",
+            "0,70",
+            "0,75",
+            "0,80"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "15 ÷ 20 = 0,75",
+        "tempo": 12
+    },
+    {
+        "id": 106,
+        "texto": "100m em 11s. Velocidade em km/h?",
+        "opcoes": [
+            "31,7",
+            "32,7",
+            "33,7",
+            "34,7"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "100÷11 = 9,09 × 3,6 = 32,7",
+        "tempo": 15
+    },
+    {
+        "id": 107,
+        "texto": "Salário R$ 1.300. Ingresso 20%. Valor do ingresso?",
+        "opcoes": [
+            "R$ 240",
+            "R$ 250",
+            "R$ 260",
+            "R$ 270"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "1.300 × 0,20 = 260",
+        "tempo": 12
+    },
+    {
+        "id": 108,
+        "texto": "Chance de chover 30%, atraso 40% se chover. Chance de atraso?",
+        "opcoes": [
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "0,30 × 0,40 = 12%",
+        "tempo": 15
+    },
+    {
+        "id": 109,
+        "texto": "40.000 lugares, 85% ocupados. Vazios?",
+        "opcoes": [
+            "4.000",
+            "5.000",
+            "6.000",
+            "7.000"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "40.000 × 0,15 = 6.000",
+        "tempo": 12
+    },
+    {
+        "id": 110,
+        "texto": "79 gols em 128 jogos. Média?",
+        "opcoes": [
+            "0,59",
+            "0,60",
+            "0,61",
+            "0,62"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "79÷128 = 0,617",
+        "tempo": 12
+    },
+    {
+        "id": 111,
+        "texto": "1,5 gol/jogo. Em 10 jogos?",
+        "opcoes": [
+            "13",
+            "14",
+            "15",
+            "16"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "1,5 × 10 = 15",
+        "tempo": 10
+    },
+    {
+        "id": 112,
+        "texto": "68m em passos de 0,8m. Quantos passos?",
+        "opcoes": [
+            "80",
+            "82",
+            "85",
+            "88"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "68 ÷ 0,8 = 85",
+        "tempo": 12
+    },
+    {
+        "id": 113,
+        "texto": "12 km em 90 min. Velocidade em m/s?",
+        "opcoes": [
+            "2,0",
+            "2,2",
+            "2,4",
+            "2,6"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "12.000 ÷ 5.400 = 2,22",
+        "tempo": 15
+    },
+    {
+        "id": 114,
+        "texto": "35% camisa, 45% boné, 15% ambos. Pelo menos um?",
+        "opcoes": [
+            "55%",
+            "60%",
+            "65%",
+            "70%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "35+45-15 = 65%",
+        "tempo": 15
+    },
+    {
+        "id": 115,
+        "texto": "Renda R$ 1.200.000 com ingresso de R$ 150. Público?",
+        "opcoes": [
+            "7.000",
+            "8.000",
+            "9.000",
+            "10.000"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "1.200.000 ÷ 150 = 8.000",
+        "tempo": 15
+    },
+    {
+        "id": 116,
+        "texto": "7.140m² × R$ 15/m². Custo total?",
+        "opcoes": [
+            "R$ 97.100",
+            "R$ 107.100",
+            "R$ 117.100",
+            "R$ 127.100"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "7.140 × 15 = 107.100",
+        "tempo": 15
+    },
+    {
+        "id": 117,
+        "texto": "Argentina 15, Brasil 9. % a mais?",
+        "opcoes": [
+            "55,5%",
+            "60,5%",
+            "65,5%",
+            "66,7%"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "(15-9)÷9 = 66,7%",
+        "tempo": 15
+    },
+    {
+        "id": 118,
+        "texto": "16h + 2h15 = ?",
+        "opcoes": [
+            "18h15",
+            "18h30",
+            "18h45",
+            "19h00"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "16:00 + 2:15 = 18:15",
+        "tempo": 10
+    },
+    {
+        "id": 119,
+        "texto": "Razão 3:2, time A 30.000. Time B?",
+        "opcoes": [
+            "18.000",
+            "19.000",
+            "20.000",
+            "21.000"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "30.000÷3 = 10.000 × 2 = 20.000",
+        "tempo": 12
+    },
+    {
+        "id": 120,
+        "texto": "5 jogadores = 40% dos 60 gols. Quantos gols?",
+        "opcoes": [
+            "20",
+            "22",
+            "24",
+            "26"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "60 × 0,40 = 24",
+        "tempo": 12
     }
 ]

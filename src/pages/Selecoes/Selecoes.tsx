@@ -13,6 +13,19 @@ export function Selecoes() {
     const [filtroTitulos, setFiltroTitulos] = useState('todos');
     const [mostrarFiltro, setMostrarFiltro] = useState(false);
     const [carregando, setCarregando] = useState(true);
+    const [isDark, setIsDark] = useState(() => {
+        const saved = localStorage.getItem('theme');
+        return saved ? saved === 'dark' : true;
+    });
+
+    useEffect(() => {
+        localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+    }, [isDark]);
+
+    const toggleTheme = () => {
+        setIsDark(!isDark);
+    };
 
     useEffect(() => {
         const dados = getTodasSelecoes();
@@ -56,82 +69,175 @@ export function Selecoes() {
         return cores[confederacao] || '#6b7280';
     };
 
+    const isEspanha = (nome: string) => nome === 'Espanha';
+    const isItalia = (nome: string) => nome === 'Itália';
+
+    const voltarHome = () => {
+        navigate('/');
+    };
+
     return (
-        <div className="selecoes-container">
-            <div className="selecoes-header">
-                <button className="btn-back" onClick={() => navigate('/')}>← Voltar</button>
-                <h1>🌍 Seleções 2026</h1>
-                <button className="btn-filter" onClick={() => setMostrarFiltro(!mostrarFiltro)}>
-                    {mostrarFiltro ? '✕' : '🔍'}
-                </button>
+        <div className={`selecoes-app ${isDark ? 'theme-dark' : 'theme-light'}`}>
+            <header className="selecoes-header">
+                <div className="selecoes-header-content">
+                    <div className="selecoes-header-left">
+                        <button className="selecoes-btn-back" onClick={voltarHome}>
+                            <span className="btn-back-icon">←</span>
+                            <span>Voltar</span>
+                        </button>
+                        <h1 className="selecoes-title">
+                            <span className="title-icon">🌍</span>
+                            <span>Seleções 2026</span>
+                        </h1>
+                    </div>
+
+                    <div className="selecoes-header-right">
+                        <button className="selecoes-theme-toggle" onClick={toggleTheme}>
+                            {isDark ? '☀️' : '🌙'}
+                        </button>
+                        <button className="selecoes-btn-filter" onClick={() => setMostrarFiltro(!mostrarFiltro)}>
+                            {mostrarFiltro ? '✕' : '🔍'}
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <div className="espanha-banner">
+                <div className="espanha-banner-content">
+                    <div className="espanha-banner-left">
+                        <span className="espanha-banner-icon">🏆</span>
+                        <div className="espanha-banner-text">
+                            <span className="espanha-banner-title">🇪🇸 ESPANHA CAMPEÃ 2026!</span>
+                            <span className="espanha-banner-subtitle">2º título mundial • Geração de Ouro</span>
+                        </div>
+                    </div>
+                    <div className="espanha-banner-right">
+                        <span className="espanha-banner-stars">⭐ ⭐</span>
+                    </div>
+                </div>
             </div>
 
             {mostrarFiltro && (
-                <div className="filtros-area">
-                    <input
-                        type="text"
-                        placeholder="🔍 Buscar por nome ou confederação..."
-                        value={busca}
-                        onChange={(e) => setBusca(e.target.value)}
-                        className="search-input"
-                    />
-
-                    <div className="filtro-grupo">
-                        <label className="filtro-label">Confederação:</label>
-                        <div className="confederacoes">
-                            <button className={`conf-btn ${filtroConfederacao === 'todas' ? 'active' : ''}`} onClick={() => setFiltroConfederacao('todas')}>Todas</button>
-                            <button className={`conf-btn ${filtroConfederacao === 'CONMEBOL' ? 'active' : ''}`} onClick={() => setFiltroConfederacao('CONMEBOL')}>CONMEBOL</button>
-                            <button className={`conf-btn ${filtroConfederacao === 'UEFA' ? 'active' : ''}`} onClick={() => setFiltroConfederacao('UEFA')}>UEFA</button>
-                            <button className={`conf-btn ${filtroConfederacao === 'CONCACAF' ? 'active' : ''}`} onClick={() => setFiltroConfederacao('CONCACAF')}>CONCACAF</button>
-                            <button className={`conf-btn ${filtroConfederacao === 'CAF' ? 'active' : ''}`} onClick={() => setFiltroConfederacao('CAF')}>CAF</button>
-                            <button className={`conf-btn ${filtroConfederacao === 'AFC' ? 'active' : ''}`} onClick={() => setFiltroConfederacao('AFC')}>AFC</button>
-                            <button className={`conf-btn ${filtroConfederacao === 'OFC' ? 'active' : ''}`} onClick={() => setFiltroConfederacao('OFC')}>OFC</button>
+                <div className="selecoes-filtros">
+                    <div className="selecoes-filtros-content">
+                        <div className="filtro-busca">
+                            <span className="filtro-busca-icon">🔍</span>
+                            <input
+                                type="text"
+                                placeholder="Buscar por nome ou confederação..."
+                                value={busca}
+                                onChange={(e) => setBusca(e.target.value)}
+                                className="filtro-busca-input"
+                            />
                         </div>
-                    </div>
 
-                    <div className="filtro-grupo">
-                        <label className="filtro-label">Títulos Mundiais:</label>
-                        <div className="confederacoes">
-                            <button className={`conf-btn ${filtroTitulos === 'todos' ? 'active' : ''}`} onClick={() => setFiltroTitulos('todos')}>Todos</button>
-                            <button className={`conf-btn ${filtroTitulos === '0' ? 'active' : ''}`} onClick={() => setFiltroTitulos('0')}>0 títulos</button>
-                            <button className={`conf-btn ${filtroTitulos === '1' ? 'active' : ''}`} onClick={() => setFiltroTitulos('1')}>1 título</button>
-                            <button className={`conf-btn ${filtroTitulos === '2' ? 'active' : ''}`} onClick={() => setFiltroTitulos('2')}>2 títulos</button>
-                            <button className={`conf-btn ${filtroTitulos === '3' ? 'active' : ''}`} onClick={() => setFiltroTitulos('3')}>3 títulos</button>
-                            <button className={`conf-btn ${filtroTitulos === '4' ? 'active' : ''}`} onClick={() => setFiltroTitulos('4')}>4 títulos</button>
-                            <button className={`conf-btn ${filtroTitulos === '5' ? 'active' : ''}`} onClick={() => setFiltroTitulos('5')}>5 títulos</button>
+                        <div className="filtro-grupo">
+                            <label className="filtro-label">Confederação</label>
+                            <div className="filtro-botoes">
+                                <button
+                                    className={`filtro-btn ${filtroConfederacao === 'todas' ? 'active' : ''}`}
+                                    onClick={() => setFiltroConfederacao('todas')}
+                                >
+                                    Todas
+                                </button>
+                                {['CONMEBOL', 'UEFA', 'CONCACAF', 'CAF', 'AFC', 'OFC'].map(conf => (
+                                    <button
+                                        key={conf}
+                                        className={`filtro-btn ${filtroConfederacao === conf ? 'active' : ''}`}
+                                        onClick={() => setFiltroConfederacao(conf)}
+                                        style={{
+                                            borderColor: filtroConfederacao === conf ? getCorConfederacao(conf) : 'transparent',
+                                            background: filtroConfederacao === conf ? getCorConfederacao(conf) : 'transparent'
+                                        }}
+                                    >
+                                        {conf}
+                                    </button>
+                                ))}
+                            </div>
+                        </div>
+
+                        <div className="filtro-grupo">
+                            <label className="filtro-label">Títulos Mundiais</label>
+                            <div className="filtro-botoes">
+                                <button
+                                    className={`filtro-btn ${filtroTitulos === 'todos' ? 'active' : ''}`}
+                                    onClick={() => setFiltroTitulos('todos')}
+                                >
+                                    Todos
+                                </button>
+                                {['0', '1', '2', '3', '4', '5'].map(num => (
+                                    <button
+                                        key={num}
+                                        className={`filtro-btn ${filtroTitulos === num ? 'active' : ''}`}
+                                        onClick={() => setFiltroTitulos(num)}
+                                    >
+                                        {num === '0' ? '0' : `${num} 🏆`}
+                                    </button>
+                                ))}
+                            </div>
                         </div>
                     </div>
                 </div>
             )}
 
-            <div className="contador-card">
-                <span className="contador-numero">{selecoesFiltradas.length}</span> de {selecoes.length} seleções
-                {busca && <span> | Busca: "{busca}"</span>}
-                {filtroConfederacao !== 'todas' && <span> | {filtroConfederacao}</span>}
-                {filtroTitulos !== 'todos' && <span> | {filtroTitulos} título{filtroTitulos !== '1' ? 's' : ''}</span>}
+            <div className="selecoes-contador">
+                <div className="selecoes-contador-content">
+                    <span className="contador-numero">{selecoesFiltradas.length}</span>
+                    <span className="contador-texto">de {selecoes.length} seleções</span>
+                    {busca && <span className="contador-filtro">| Busca: "{busca}"</span>}
+                    {filtroConfederacao !== 'todas' && <span className="contador-filtro">| {filtroConfederacao}</span>}
+                    {filtroTitulos !== 'todos' && <span className="contador-filtro">| {filtroTitulos} título{filtroTitulos !== '1' ? 's' : ''}</span>}
+                </div>
             </div>
 
             {carregando ? (
-                <div className="loading">Carregando seleções...</div>
+                <div className="selecoes-loading">
+                    <div className="selecoes-spinner"></div>
+                    <p>Carregando seleções...</p>
+                </div>
             ) : (
                 <div className="selecoes-lista">
                     {selecoesFiltradas.map(selecao => {
-                        const isItalia = selecao.nome === 'Itália';
+                        const espanha = isEspanha(selecao.nome);
+                        const italia = isItalia(selecao.nome);
                         return (
                             <div
                                 key={selecao.id}
-                                className={`selecao-item ${isItalia ? 'nao-classificada' : ''}`}
+                                className={`selecao-card ${espanha ? 'campea' : ''} ${italia ? 'nao-classificada' : ''}`}
                                 onClick={() => navigate(`/selecao/${selecao.id}`)}
                             >
-                                <img src={selecao.bandeiraUrl} alt={selecao.nome} className="selecao-bandeira" />
+                                {espanha && (
+                                    <div className="selecao-coroa">👑</div>
+                                )}
+                                <img
+                                    src={selecao.bandeiraUrl}
+                                    alt={selecao.nome}
+                                    className="selecao-bandeira"
+                                />
                                 <div className="selecao-info">
-                                    <h3>
-                                        {selecao.nome}
-                                        {isItalia && <span className="badge-nao-classificada">⚠️ Não classificada</span>}
-                                    </h3>
+                                    <div className="selecao-nome-wrap">
+                                        <h3 className="selecao-nome">
+                                            {selecao.nome}
+                                            {italia && <span className="selecao-badge-nao">⚠️ Não classificada</span>}
+                                        </h3>
+                                    </div>
                                     <div className="selecao-tags">
-                                        <span className="badge confederacao" style={{ backgroundColor: getCorConfederacao(selecao.confederacao) }}>{selecao.confederacao}</span>
-                                        {selecao.titulosMundiais > 0 && <span className="badge titulos">🏆 {selecao.titulosMundiais}</span>}
+                                        <span
+                                            className="selecao-tag confederacao"
+                                            style={{ backgroundColor: getCorConfederacao(selecao.confederacao) }}
+                                        >
+                                            {selecao.confederacao}
+                                        </span>
+                                        {selecao.titulosMundiais > 0 && (
+                                            <span className="selecao-tag titulos">
+                                                🏆 {selecao.titulosMundiais}
+                                            </span>
+                                        )}
+                                        {espanha && (
+                                            <span className="selecao-tag campea-tag">
+                                                ⭐ CAMPEÃ 2026
+                                            </span>
+                                        )}
                                     </div>
                                 </div>
                                 <div className="selecao-arrow">→</div>
@@ -142,12 +248,20 @@ export function Selecoes() {
             )}
 
             {!carregando && selecoesFiltradas.length === 0 && (
-                <div className="empty">
-                    <div>😢</div>
+                <div className="selecoes-empty">
+                    <div className="empty-icon">😢</div>
                     <h3>Nenhuma seleção encontrada</h3>
                     <p>Tente outro termo de busca</p>
                 </div>
             )}
+
+            <footer className="selecoes-footer">
+                <div className="selecoes-footer-content">
+                    <span>✦</span>
+                    <span>2026 • Copa do Mundo • 🇪🇸 Espanha Campeã</span>
+                    <span>✦</span>
+                </div>
+            </footer>
         </div>
     );
 }

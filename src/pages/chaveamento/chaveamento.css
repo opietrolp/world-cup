@@ -1,0 +1,581 @@
+:root {
+    --bg-primary: #0b0d17;
+    --bg-secondary: #12162a;
+    --bg-card: rgba(255, 255, 255, 0.02);
+    --bg-card-hover: rgba(255, 255, 255, 0.04);
+    --bg-nav: rgba(11, 13, 23, 0.92);
+    --bg-footer: rgba(11, 13, 23, 0.5);
+    --bg-btn: rgba(255, 255, 255, 0.03);
+    --bg-btn-hover: rgba(255, 255, 255, 0.06);
+    --bg-jogo: rgba(255, 255, 255, 0.02);
+    --bg-jogo-hover: rgba(255, 255, 255, 0.04);
+    --bg-fase: rgba(255, 255, 255, 0.01);
+
+    --text-primary: #e8eaf0;
+    --text-secondary: rgba(255, 255, 255, 0.7);
+    --text-muted: rgba(255, 255, 255, 0.35);
+    --text-label: rgba(255, 255, 255, 0.5);
+
+    --border-primary: rgba(255, 255, 255, 0.03);
+    --border-secondary: rgba(255, 255, 255, 0.06);
+    --border-card: rgba(255, 255, 255, 0.04);
+
+    --accent-primary: #00ffc8;
+    --accent-secondary: #00d4ff;
+    --accent-purple: #7b2ffc;
+    --accent-gold: #ffd700;
+    --accent-green: #00ff88;
+
+    --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+    --shadow-card-hover: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="light"] {
+    --bg-primary: #f5f7fa;
+    --bg-secondary: #ffffff;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f8f9fa;
+    --bg-nav: rgba(255, 255, 255, 0.92);
+    --bg-footer: #ffffff;
+    --bg-btn: #f0f2f5;
+    --bg-btn-hover: #e8ecf0;
+    --bg-jogo: #ffffff;
+    --bg-jogo-hover: #f8f9fa;
+    --bg-fase: #f8f9fa;
+
+    --text-primary: #2c3e50;
+    --text-secondary: #546e7a;
+    --text-muted: #78909c;
+    --text-label: #90a4ae;
+
+    --border-primary: rgba(0, 0, 0, 0.04);
+    --border-secondary: #e8ecf0;
+    --border-card: #e8ecf0;
+
+    --accent-primary: #3498db;
+    --accent-secondary: #1976d2;
+    --accent-purple: #7b1fa2;
+    --accent-gold: #f59e0b;
+    --accent-green: #10b981;
+
+    --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.02);
+    --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+#root {
+    height: 100%;
+    width: 100%;
+}
+
+.chaveamento-app {
+    min-height: 100vh;
+    min-height: 100dvh;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-primary);
+    background-image: radial-gradient(ellipse at 20% 50%, rgba(0, 255, 200, 0.03) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 50%, rgba(123, 47, 252, 0.03) 0%, transparent 60%);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: var(--text-primary);
+    transition: background 0.4s ease, color 0.4s ease;
+    overflow-x: hidden;
+}
+
+[data-theme="light"] .chaveamento-app {
+    background-image: radial-gradient(ellipse at 20% 50%, rgba(52, 152, 219, 0.04) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 50%, rgba(123, 31, 162, 0.04) 0%, transparent 60%);
+}
+
+.chaveamento-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    padding: 12px 24px;
+    width: 100%;
+    background: var(--bg-nav);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-primary);
+    transition: all 0.4s ease;
+    flex-shrink: 0;
+}
+
+.chaveamento-header-content {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chaveamento-btn-back {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: var(--bg-btn);
+    border: 1px solid var(--border-secondary);
+    border-radius: 100px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.chaveamento-btn-back:hover {
+    background: var(--bg-btn-hover);
+    transform: scale(1.02);
+}
+
+.btn-back-icon {
+    font-size: 16px;
+}
+
+.chaveamento-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+    transition: color 0.4s ease;
+}
+
+.chaveamento-title-icon {
+    font-size: 24px;
+}
+
+.chaveamento-theme-toggle {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-btn);
+    border: 1px solid var(--border-secondary);
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.chaveamento-theme-toggle:hover {
+    transform: scale(1.05);
+    border-color: var(--accent-primary);
+}
+
+.chaveamento-content {
+    flex: 1;
+    padding: 24px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.chaveamento-fase {
+    background: var(--bg-fase);
+    border: 1px solid var(--border-card);
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 32px;
+    transition: all 0.4s ease;
+    width: 100%;
+}
+
+.chaveamento-fase-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--border-secondary);
+    transition: border-color 0.4s ease;
+}
+
+.chaveamento-fase-header h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-primary);
+    transition: color 0.4s ease;
+}
+
+.chaveamento-fase-badge {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 16px;
+    background: var(--accent-gold);
+    color: #ffffff;
+    border-radius: 100px;
+}
+
+.chaveamento-jogos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 16px;
+    width: 100%;
+}
+
+.chaveamento-jogos.final {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.chaveamento-jogos.terceiro {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .chaveamento-jogos {
+        grid-template-columns: 1fr;
+    }
+}
+
+.chaveamento-jogo {
+    background: var(--bg-jogo);
+    border: 1px solid var(--border-card);
+    border-radius: 16px;
+    padding: 16px 20px;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow-card);
+    width: 100%;
+}
+
+.chaveamento-jogo:hover {
+    background: var(--bg-jogo-hover);
+    border-color: var(--border-card-hover);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card-hover);
+}
+
+.chaveamento-jogo.jogo-final {
+    border-color: var(--accent-gold);
+    border-width: 2px;
+}
+
+.chaveamento-jogo.jogo-campeao {
+    border-color: var(--accent-gold);
+    background: rgba(255, 215, 0, 0.05);
+}
+
+.chaveamento-jogo-times {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+}
+
+.chaveamento-time {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.chaveamento-time:last-child {
+    justify-content: flex-end;
+}
+
+.chaveamento-time.vencedor .chaveamento-nome {
+    color: var(--accent-green);
+    font-weight: 700;
+}
+
+.chaveamento-time.vencedor .chaveamento-placar {
+    color: var(--accent-green);
+    font-weight: 700;
+}
+
+.chaveamento-bandeira-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.chaveamento-bandeira-wrapper.vencedor {
+    border: 3px solid var(--accent-green);
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+}
+
+.chaveamento-bandeira {
+    width: 48px;
+    height: 32px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.chaveamento-nome {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    transition: color 0.4s ease;
+}
+
+.chaveamento-nome.vencedor {
+    color: var(--accent-green);
+    font-weight: 700;
+}
+
+.chaveamento-placar {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--text-primary);
+    min-width: 28px;
+    text-align: center;
+    transition: color 0.4s ease;
+}
+
+.chaveamento-placar.vencedor {
+    color: var(--accent-green);
+}
+
+.chaveamento-vs {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.chaveamento-campeao {
+    margin-top: 12px;
+    padding: 10px 16px;
+    background: linear-gradient(135deg, var(--accent-gold), #ff6b00);
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 16px;
+    color: #ffffff;
+    animation: pulseCampeao 2s ease-in-out infinite;
+}
+
+@keyframes pulseCampeao {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.02);
+    }
+}
+
+.chaveamento-terceiro {
+    margin-top: 12px;
+    padding: 10px 16px;
+    background: linear-gradient(135deg, #c0c0c0, #a0a0a0);
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.chaveamento-footer {
+    width: 100%;
+    padding: 14px 24px;
+    border-top: 1px solid var(--border-primary);
+    background: var(--bg-footer);
+    transition: all 0.4s ease;
+    flex-shrink: 0;
+    margin-top: auto;
+}
+
+.chaveamento-footer-content {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    font-size: 11px;
+    color: var(--text-muted);
+    transition: color 0.4s ease;
+}
+
+.chaveamento-footer-content span:first-child,
+.chaveamento-footer-content span:last-child {
+    color: var(--accent-primary);
+    transition: color 0.4s ease;
+}
+
+@media (max-width: 768px) {
+    .chaveamento-header {
+        padding: 10px 16px;
+    }
+
+    .chaveamento-btn-back {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .chaveamento-btn-back span:last-child {
+        display: none;
+    }
+
+    .chaveamento-title {
+        font-size: 16px;
+    }
+
+    .chaveamento-title-icon {
+        font-size: 18px;
+    }
+
+    .chaveamento-content {
+        padding: 16px;
+    }
+
+    .chaveamento-fase {
+        padding: 16px;
+        border-radius: 16px;
+    }
+
+    .chaveamento-fase-header h2 {
+        font-size: 18px;
+    }
+
+    .chaveamento-fase-badge {
+        font-size: 10px;
+        padding: 3px 12px;
+    }
+
+    .chaveamento-jogo {
+        padding: 14px 16px;
+    }
+
+    .chaveamento-bandeira {
+        width: 40px;
+        height: 28px;
+    }
+
+    .chaveamento-nome {
+        font-size: 13px;
+    }
+
+    .chaveamento-placar {
+        font-size: 16px;
+        min-width: 24px;
+    }
+
+    .chaveamento-vs {
+        font-size: 10px;
+    }
+
+    .chaveamento-campeao,
+    .chaveamento-terceiro {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .chaveamento-header {
+        padding: 8px 12px;
+    }
+
+    .chaveamento-title {
+        font-size: 14px;
+        gap: 6px;
+    }
+
+    .chaveamento-title-icon {
+        font-size: 16px;
+    }
+
+    .chaveamento-theme-toggle {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+    }
+
+    .chaveamento-content {
+        padding: 12px;
+    }
+
+    .chaveamento-fase {
+        padding: 12px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+    }
+
+    .chaveamento-fase-header h2 {
+        font-size: 16px;
+    }
+
+    .chaveamento-jogo {
+        padding: 10px 12px;
+        border-radius: 12px;
+    }
+
+    .chaveamento-time {
+        gap: 6px;
+    }
+
+    .chaveamento-bandeira {
+        width: 32px;
+        height: 22px;
+    }
+
+    .chaveamento-nome {
+        font-size: 11px;
+        max-width: 60px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .chaveamento-placar {
+        font-size: 14px;
+        min-width: 20px;
+    }
+
+    .chaveamento-vs {
+        font-size: 9px;
+    }
+
+    .chaveamento-campeao,
+    .chaveamento-terceiro {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    .chaveamento-jogos.final,
+    .chaveamento-jogos.terceiro {
+        max-width: 100%;
+    }
+
+    .chaveamento-bandeira-wrapper.vencedor {
+        border-width: 2px;
+    }
+}

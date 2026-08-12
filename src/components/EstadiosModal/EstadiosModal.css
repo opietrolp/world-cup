@@ -1,150 +1,547 @@
-.modal-overlay {
+/* ========================================
+   MODAL - BASE
+   ======================================== */
+.modal {
   position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(0, 0, 0, 0.8);
-  backdrop-filter: blur(8px);
+  inset: 0;
   z-index: 1000;
   display: flex;
   align-items: center;
   justify-content: center;
   opacity: 0;
-  transition: opacity 0.3s ease;
+  transition: opacity 0.4s ease;
+  padding: 20px;
+  width: 100%;
+  height: 100%;
 }
 
-.modal-overlay.visible {
+.modal.modal-open {
   opacity: 1;
 }
 
+/* ========================================
+   DARK THEME
+   ======================================== */
+.modal-dark {
+  background: rgba(11, 13, 23, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.modal-dark .modal-container {
+  background: linear-gradient(160deg, #12162a, #0b0d17);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  box-shadow: 0 50px 100px rgba(0, 0, 0, 0.6), 0 0 80px rgba(0, 255, 200, 0.02);
+}
+
+.modal-dark .modal-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.modal-dark .modal-header h2 {
+  color: #e8eaf0;
+}
+
+.modal-dark .modal-icon {
+  color: #00ffc8;
+}
+
+.modal-dark .modal-close {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.modal-dark .modal-close:hover {
+  background: rgba(255, 68, 68, 0.1);
+  border-color: rgba(255, 68, 68, 0.2);
+  color: #ff4444;
+}
+
+.modal-dark .estadio-card {
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.modal-dark .estadio-card:hover {
+  background: rgba(255, 255, 255, 0.02);
+  border-color: rgba(0, 255, 200, 0.08);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+.modal-dark .estadio-image-wrap {
+  background: #0b0d17;
+}
+
+.modal-dark .estadio-badge {
+  background: rgba(11, 13, 23, 0.8);
+  border: 1px solid rgba(0, 255, 200, 0.05);
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.modal-dark .estadio-badge span {
+  color: #00ffc8;
+}
+
+.modal-dark .estadio-name {
+  color: #e8eaf0;
+}
+
+.modal-dark .estadio-location {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.modal-dark .loc-icon {
+  color: #00ffc8;
+}
+
+.modal-dark .estadio-desc {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.modal-dark .estadio-fact {
+  background: rgba(123, 47, 252, 0.03);
+  border-left: 2px solid rgba(123, 47, 252, 0.15);
+}
+
+.modal-dark .fact-icon {
+  color: #7b2ffc;
+}
+
+.modal-dark .fact-text {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.modal-dark .modal-body::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.01);
+}
+
+.modal-dark .modal-body::-webkit-scrollbar-thumb {
+  background: rgba(0, 255, 200, 0.15);
+}
+
+.modal-dark .modal-body::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 255, 200, 0.3);
+}
+
+/* ========================================
+   LIGHT THEME
+   ======================================== */
+.modal-light {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.modal-light .modal-container {
+  background: #ffffff;
+  border: 1px solid #e8ecf0;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+}
+
+.modal-light .modal-header {
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.modal-light .modal-header h2 {
+  color: #2c3e50;
+}
+
+.modal-light .modal-icon {
+  color: #3498db;
+}
+
+.modal-light .modal-close {
+  background: #f5f7fa;
+  border: 1px solid #e8ecf0;
+  color: #78909c;
+}
+
+.modal-light .modal-close:hover {
+  background: #fef0f0;
+  border-color: #e74c3c;
+  color: #e74c3c;
+}
+
+.modal-light .estadio-card {
+  background: #ffffff;
+  border: 1px solid #e8ecf0;
+}
+
+.modal-light .estadio-card:hover {
+  border-color: #3498db;
+  box-shadow: 0 8px 24px rgba(52, 152, 219, 0.06);
+}
+
+.modal-light .estadio-image-wrap {
+  background: #f5f7fa;
+}
+
+.modal-light .estadio-badge {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #e8ecf0;
+  color: #546e7a;
+}
+
+.modal-light .estadio-badge span {
+  color: #1976d2;
+}
+
+.modal-light .estadio-name {
+  color: #2c3e50;
+}
+
+.modal-light .estadio-location {
+  color: #90a4ae;
+}
+
+.modal-light .loc-icon {
+  color: #3498db;
+}
+
+.modal-light .estadio-desc {
+  color: #78909c;
+}
+
+.modal-light .estadio-fact {
+  background: #f8f9fa;
+  border-left: 2px solid #7b1fa2;
+}
+
+.modal-light .fact-icon {
+  color: #7b1fa2;
+}
+
+.modal-light .fact-text {
+  color: #78909c;
+}
+
+.modal-light .modal-body::-webkit-scrollbar-track {
+  background: #f5f7fa;
+}
+
+.modal-light .modal-body::-webkit-scrollbar-thumb {
+  background: #d0d7dd;
+}
+
+.modal-light .modal-body::-webkit-scrollbar-thumb:hover {
+  background: #b0bec5;
+}
+
+/* ========================================
+   MODAL CONTAINER
+   ======================================== */
 .modal-container {
-  background: white;
   border-radius: 24px;
-  width: 90%;
-  max-width: 900px;
+  width: 100%;
+  max-width: 1100px;
   max-height: 90vh;
-  overflow: hidden;
   display: flex;
   flex-direction: column;
-  transform: scale(0.9);
-  transition: transform 0.3s ease;
+  transform: scale(0.95) translateY(20px);
+  transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-.modal-overlay.visible .modal-container {
-  transform: scale(1);
+.modal-open .modal-container {
+  transform: scale(1) translateY(0);
 }
 
+/* ========================================
+   MODAL HEADER
+   ======================================== */
 .modal-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 20px 24px;
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  color: white;
+  flex-shrink: 0;
+}
+
+.modal-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.modal-icon {
+  font-size: 18px;
 }
 
 .modal-header h2 {
   margin: 0;
-  font-size: 20px;
+  font-size: 18px;
+  font-weight: 600;
 }
 
 .modal-close {
-  background: none;
-  border: none;
-  color: white;
-  font-size: 28px;
-  cursor: pointer;
   width: 36px;
   height: 36px;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  transition: background 0.3s;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 
 .modal-close:hover {
-  background: rgba(255,255,255,0.2);
+  transform: rotate(90deg);
 }
 
-.modal-content {
-  padding: 20px;
+/* ========================================
+   MODAL BODY
+   ======================================== */
+.modal-body {
+  padding: 24px;
   overflow-y: auto;
   flex: 1;
 }
 
+.modal-body::-webkit-scrollbar {
+  width: 4px;
+}
+
+.modal-body::-webkit-scrollbar-track {
+  border-radius: 10px;
+}
+
+.modal-body::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+}
+
+/* ========================================
+   MODAL GRID
+   ======================================== */
+.modal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .modal-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================================
+   ESTADIO CARD
+   ======================================== */
 .estadio-card {
-  background: white;
-  border-radius: 20px;
-  margin-bottom: 24px;
+  border-radius: 16px;
   overflow: hidden;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-  transition: transform 0.3s;
+  transition: all 0.3s ease;
+  opacity: 0;
+  animation: cardSlide 0.5s ease forwards;
 }
 
-.estadio-card:hover {
-  transform: translateY(-5px);
+@keyframes cardSlide {
+  from {
+    opacity: 0;
+    transform: translateX(-16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 
-.estadio-img {
+/* Image Wrapper */
+.estadio-image-wrap {
+  position: relative;
+  height: 160px;
+  overflow: hidden;
+}
+
+.estadio-image {
   width: 100%;
-  height: 200px;
+  height: 100%;
   object-fit: cover;
+  transition: transform 0.4s ease;
 }
 
-.estadio-body {
-  padding: 20px;
+.estadio-card:hover .estadio-image {
+  transform: scale(1.03);
 }
 
-.estadio-body h3 {
-  font-size: 20px;
-  color: #1a2a4a;
-  margin-bottom: 8px;
+.estadio-badge {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  padding: 4px 14px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 100px;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
 }
 
-.estadio-local {
-  color: #667eea;
-  font-weight: 500;
-  margin-bottom: 12px;
+.estadio-badge span {
+  font-weight: 600;
 }
 
-.estadio-capacidade {
-  background: #f5f5f5;
-  padding: 8px 12px;
-  border-radius: 12px;
-  margin-bottom: 12px;
-  font-size: 14px;
+/* Info */
+.estadio-info {
+  padding: 16px 18px 18px;
 }
 
-.estadio-descricao {
+.estadio-name {
+  margin: 0 0 4px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.estadio-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.loc-icon {
+  font-size: 10px;
+}
+
+.estadio-desc {
+  font-size: 13px;
   line-height: 1.6;
-  color: #444;
-  margin-bottom: 12px;
+  margin: 0 0 12px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  line-clamp: 2;
+  overflow: hidden;
 }
 
-.estadio-curiosidade {
-  background: #fff8e1;
-  padding: 12px;
-  border-radius: 12px;
-  border-left: 4px solid #FFD700;
-  font-size: 14px;
+.estadio-fact {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
 }
 
+.fact-icon {
+  font-size: 12px;
+  margin-top: 1px;
+}
+
+.fact-text {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* ========================================
+   RESPONSIVE MODAL
+   ======================================== */
 @media (max-width: 768px) {
-  .modal-container {
-    width: 95%;
-  }
-  
-  .estadio-img {
-    height: 150px;
-  }
-  
-  .estadio-body {
+  .modal {
     padding: 16px;
   }
-  
-  .estadio-body h3 {
-    font-size: 18px;
+
+  .modal-container {
+    max-width: 100%;
+    border-radius: 20px;
   }
-}   
+
+  .modal-header {
+    padding: 16px 20px;
+  }
+
+  .modal-body {
+    padding: 20px;
+  }
+
+  .modal-grid {
+    gap: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .modal {
+    padding: 12px;
+  }
+
+  .modal-container {
+    max-height: 95vh;
+    border-radius: 16px;
+  }
+
+  .modal-header {
+    padding: 14px 16px;
+  }
+
+  .modal-header h2 {
+    font-size: 15px;
+  }
+
+  .modal-body {
+    padding: 14px;
+  }
+
+  .modal-grid {
+    gap: 12px;
+  }
+
+  .estadio-image-wrap {
+    height: 130px;
+  }
+
+  .estadio-name {
+    font-size: 15px;
+  }
+
+  .estadio-desc {
+    font-size: 12px;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+  }
+
+  .estadio-info {
+    padding: 14px 14px 16px;
+  }
+
+  .fact-text {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 360px) {
+  .modal {
+    padding: 8px;
+  }
+
+  .modal-container {
+    border-radius: 12px;
+  }
+
+  .modal-header {
+    padding: 10px 12px;
+  }
+
+  .modal-header h2 {
+    font-size: 13px;
+  }
+
+  .modal-body {
+    padding: 10px;
+  }
+
+  .estadio-image-wrap {
+    height: 110px;
+  }
+
+  .estadio-name {
+    font-size: 13px;
+  }
+
+  .estadio-badge {
+    font-size: 9px;
+    padding: 3px 10px;
+  }
+}

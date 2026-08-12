@@ -1,751 +1,1541 @@
-.multiplayer-container {
+:root {
+  --bg-primary: #0b0d17;
+  --bg-secondary: #12162a;
+  --bg-card: rgba(255, 255, 255, 0.02);
+  --bg-card-hover: rgba(255, 255, 255, 0.04);
+  --bg-nav: rgba(11, 13, 23, 0.92);
+  --bg-footer: rgba(11, 13, 23, 0.5);
+  --bg-btn: rgba(255, 255, 255, 0.03);
+  --bg-btn-hover: rgba(255, 255, 255, 0.06);
+  --bg-input: rgba(255, 255, 255, 0.03);
+  --bg-input-focus: rgba(255, 255, 255, 0.06);
+  --bg-item: rgba(255, 255, 255, 0.01);
+  --bg-item-hover: rgba(255, 255, 255, 0.03);
+  --bg-tab: rgba(255, 255, 255, 0.02);
+  --bg-tab-hover: rgba(255, 255, 255, 0.04);
+  --bg-tab-active: rgba(0, 255, 200, 0.05);
+  --bg-waiting: rgba(255, 255, 255, 0.02);
+  --bg-question: rgba(255, 255, 255, 0.02);
+  --bg-option: rgba(255, 255, 255, 0.02);
+  --bg-option-hover: rgba(255, 255, 255, 0.06);
+  --bg-response: rgba(255, 255, 255, 0.01);
+  --bg-share: rgba(255, 255, 255, 0.02);
+
+  --text-primary: #e8eaf0;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --text-muted: rgba(255, 255, 255, 0.35);
+  --text-label: rgba(255, 255, 255, 0.5);
+
+  --border-primary: rgba(255, 255, 255, 0.03);
+  --border-secondary: rgba(255, 255, 255, 0.06);
+  --border-card: rgba(255, 255, 255, 0.04);
+
+  --accent-primary: #00ffc8;
+  --accent-secondary: #00d4ff;
+  --accent-purple: #7b2ffc;
+  --accent-success: #10b981;
+  --accent-error: #ef4444;
+
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+  --shadow-card-hover: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --shadow-timer: 0 0 30px rgba(0, 255, 200, 0.1);
+}
+
+[data-theme="light"] {
+  --bg-primary: #f5f7fa;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8f9fa;
+  --bg-nav: rgba(255, 255, 255, 0.92);
+  --bg-footer: #ffffff;
+  --bg-btn: #f0f2f5;
+  --bg-btn-hover: #e8ecf0;
+  --bg-input: #f0f2f5;
+  --bg-input-focus: #e8ecf0;
+  --bg-item: #ffffff;
+  --bg-item-hover: #f8f9fa;
+  --bg-tab: #f0f2f5;
+  --bg-tab-hover: #e8ecf0;
+  --bg-tab-active: #e3f2fd;
+  --bg-waiting: #f8f9fa;
+  --bg-question: #ffffff;
+  --bg-option: #ffffff;
+  --bg-option-hover: #f8f9fa;
+  --bg-response: #ffffff;
+  --bg-share: #ffffff;
+
+  --text-primary: #2c3e50;
+  --text-secondary: #546e7a;
+  --text-muted: #78909c;
+  --text-label: #90a4ae;
+
+  --border-primary: rgba(0, 0, 0, 0.04);
+  --border-secondary: #e8ecf0;
+  --border-card: #e8ecf0;
+
+  --accent-primary: #3498db;
+  --accent-secondary: #1976d2;
+  --accent-purple: #7b1fa2;
+  --accent-success: #059669;
+  --accent-error: #dc2626;
+
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.02);
+  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.06);
+  --shadow-timer: 0 0 30px rgba(52, 152, 219, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+.multiplayer-app {
   min-height: 100vh;
-  background: white;
-  font-family: 'Poppins', 'Segoe UI', sans-serif;
-  color: black;
+  min-height: 100dvh;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-primary);
+  background-image: radial-gradient(ellipse at 20% 50%, rgba(0, 255, 200, 0.03) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 50%, rgba(123, 47, 252, 0.03) 0%, transparent 60%);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--text-primary);
+  transition: background 0.4s ease, color 0.4s ease;
+  overflow-x: hidden;
+}
+
+[data-theme="light"] .multiplayer-app {
+  background-image: radial-gradient(ellipse at 20% 50%, rgba(52, 152, 219, 0.04) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 50%, rgba(123, 31, 162, 0.04) 0%, transparent 60%);
 }
 
 .multiplayer-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  padding: 12px 24px;
+  width: 100%;
+  background: var(--bg-nav);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-primary);
+  transition: all 0.4s ease;
+  flex-shrink: 0;
+}
+
+.multiplayer-header-content {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 15px 30px;
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-}
-
-.multiplayer-header h1 {
-  color: white;
-  font-size: 24px;
-  font-weight: 700;
-  margin: 0;
-}
-
-.btn-back {
-  background: rgba(255, 255, 255, 0.2);
-  border: none;
-  color: white;
-  padding: 10px 20px;
-  border-radius: 50px;
-  cursor: pointer;
-  font-weight: 600;
-  transition: all 0.3s;
-}
-
-.btn-back:hover {
-  background: rgba(255, 255, 255, 0.3);
-  transform: scale(1.02);
-}
-
-.jogadores-count {
-  background: rgba(255, 255, 255, 0.2);
-  padding: 8px 16px;
-  border-radius: 50px;
-  color: white;
-  font-weight: 600;
-}
-
-.modos-container {
-  display: flex;
-  justify-content: center;
-  gap: 40px;
-  padding: 80px 20px;
-  max-width: 800px;
-  margin: 0 auto;
-}
-
-.card {
-  flex: 1;
-  background: white;
-  border-radius: 20px;
-  padding: 40px 30px;
-  text-align: center;
-  cursor: pointer;
-  transition: all 0.3s;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-  border: 1px solid #e0e0e0;
-}
-
-.card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
-}
-
-.card-icon {
-  font-size: 64px;
-  margin-bottom: 20px;
-}
-
-.card h3 {
-  font-size: 24px;
-  color: #1a2a4a;
-  margin-bottom: 10px;
-}
-
-.card p {
-  color: #666;
-}
-
-.card-arrow {
-  font-size: 28px;
-  color: #FFD700;
-  margin-top: 15px;
-}
-
-.sala-card {
-  max-width: 450px;
-  margin: 80px auto;
-  background: white;
-  border-radius: 20px;
-  padding: 40px;
-  text-align: center;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-  border: 1px solid #e0e0e0;
-}
-
-.sala-card h2 {
-  color: #1a2a4a;
-  margin-bottom: 20px;
-}
-
-.codigo-input {
-  width: 100%;
-  padding: 15px;
-  border: 2px solid #e0e0e0;
-  border-radius: 50px;
-  font-size: 18px;
-  text-align: center;
-  letter-spacing: 4px;
-  margin-bottom: 20px;
-  background: white;
-  color: #333;
-}
-
-.codigo-input:focus {
-  outline: none;
-  border-color: #667eea;
-}
-
-.tipo-pergunta-pre {
-  margin-bottom: 20px;
-  text-align: left;
-}
-
-.tipo-pergunta-pre label {
-  display: block;
-  margin-bottom: 8px;
-  font-weight: bold;
-  color: #333;
-}
-
-.tipo-pergunta {
-  display: flex;
+  flex-wrap: wrap;
   gap: 10px;
 }
 
-.tipo-btn {
-  flex: 1;
-  padding: 10px;
-  border: 1px solid #ddd;
-  background: white;
-  border-radius: 8px;
-  cursor: pointer;
-  color: #333;
-}
-
-.tipo-btn.active {
-  background: #667eea;
-  color: white;
-  border-color: #667eea;
-}
-
-.btn-primary {
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  border: none;
-  padding: 14px;
-  border-radius: 50px;
-  color: white;
-  font-size: 16px;
-  font-weight: 600;
-  cursor: pointer;
-  width: 100%;
-  margin-top: 10px;
-  transition: all 0.3s;
-}
-
-.btn-primary:hover {
-  transform: scale(1.02);
-}
-
-.btn-secondary {
-  background: #f0f0f0;
-  border: none;
-  padding: 12px;
-  border-radius: 50px;
-  color: #333;
-  font-size: 14px;
-  cursor: pointer;
-  width: 100%;
-  margin-top: 10px;
-}
-
-.sala-aguardando {
-  max-width: 600px;
-  margin: 40px auto;
-  background: white;
-  border-radius: 20px;
-  padding: 30px;
-  color: black;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-  border: 1px solid #e0e0e0;
-}
-
-.jogadores-lista h3 {
-  color: black;
-  margin-bottom: 15px;
-}
-.btn-expulsar {
-  background: #ef4444;
-  color: white;
-  border: none;
-  padding: 4px 10px;
-  border-radius: 20px;
-  cursor: pointer;
-  font-size: 11px;
-  font-weight: 600;
-  transition: all 0.3s;
-}
-
-.btn-expulsar:hover {
-  background: #dc2626;
-  transform: scale(1.02);
-}
-.jogador-item {
+.multiplayer-btn-back {
   display: flex;
   align-items: center;
-  gap: 15px;
-  padding: 10px 15px;
-  background: #f5f5f5;
-  border-radius: 10px;
-  margin-bottom: 8px;
-  color: #333;
-}
-
-.jogador-item span:first-child {
-  width: 30px;
-  font-weight: bold;
-  color: #FFD700;
-}
-
-.jogador-item span:nth-child(2) {
-  flex: 1;
-}
-
-.host-badge {
-  background: rgba(102, 126, 234, 0.1);
-  color: #667eea;
-  padding: 4px 10px;
-  border-radius: 20px;
-  font-size: 11px;
-}
-
-.escolher-perguntas {
-  margin-top: 20px;
-  padding: 20px;
-  background: #f8f9ff;
-  border-radius: 16px;
-}
-
-.config-perguntas {
-  display: flex;
-  gap: 10px;
-  margin: 15px 0;
-  flex-wrap: wrap;
-}
-
-.config-perguntas select {
-  flex: 1;
-  padding: 10px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  background: white;
-  color: #333;
-}
-
-.perguntas-custom {
-  max-height: 200px;
-  overflow-y: auto;
-  margin: 15px 0;
-}
-
-.pergunta-custom {
-  background: #f5f5f5;
-  padding: 10px;
-  border-radius: 8px;
-  margin-bottom: 10px;
-}
-
-.pergunta-custom input {
-  width: 100%;
-  padding: 8px;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  background: white;
-  color: #333;
-}
-
-.btn-adicionar {
-  background: #10b981;
-  color: white;
-  border: none;
-  padding: 10px;
-  border-radius: 8px;
+  gap: 8px;
+  padding: 8px 16px;
+  background: var(--bg-btn);
+  border: 1px solid var(--border-secondary);
+  border-radius: 100px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
   cursor: pointer;
-  width: 100%;
-  margin-top: 10px;
+  transition: all 0.3s ease;
+  font-family: inherit;
 }
 
-.btn-iniciar {
-  background: linear-gradient(135deg, #10b981, #059669);
-  border: none;
-  padding: 15px;
-  border-radius: 50px;
-  color: white;
-  font-size: 18px;
-  font-weight: 600;
-  cursor: pointer;
-  width: 100%;
-  margin-top: 20px;
-  transition: all 0.3s;
-}
-
-.btn-iniciar:hover:not(.disabled) {
+.multiplayer-btn-back:hover {
+  background: var(--bg-btn-hover);
   transform: scale(1.02);
 }
 
-.btn-iniciar.disabled {
+.btn-back-icon {
+  font-size: 16px;
+}
+
+.multiplayer-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+  transition: color 0.4s ease;
+}
+
+.multiplayer-title-icon {
+  font-size: 24px;
+}
+
+.multiplayer-header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.multiplayer-theme-toggle {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-btn);
+  border: 1px solid var(--border-secondary);
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.multiplayer-theme-toggle:hover {
+  transform: scale(1.05);
+  border-color: var(--accent-primary);
+}
+
+.multiplayer-player-count {
+  padding: 6px 14px;
+  background: var(--bg-btn);
+  border: 1px solid var(--border-secondary);
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: all 0.4s ease;
+}
+
+.multiplayer-btn-end {
+  padding: 6px 14px;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 100px;
+  color: #ef4444;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.multiplayer-btn-end:hover {
+  background: rgba(239, 68, 68, 0.2);
+}
+
+.multiplayer-modes {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 40px 24px;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .multiplayer-modes {
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 20px;
+  }
+}
+
+.multiplayer-mode-card {
+  flex: 1;
+  max-width: 350px;
+  width: 100%;
+  padding: 40px 30px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-card);
+}
+
+.multiplayer-mode-card:hover {
+  transform: translateY(-8px);
+  background: var(--bg-card-hover);
+  border-color: var(--border-card-hover);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.multiplayer-mode-icon {
+  font-size: 56px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.multiplayer-mode-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  transition: color 0.4s ease;
+}
+
+.multiplayer-mode-card p {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  transition: color 0.4s ease;
+}
+
+.multiplayer-mode-arrow {
+  font-size: 28px;
+  color: var(--accent-primary);
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.multiplayer-mode-card:hover .multiplayer-mode-arrow {
+  transform: translateX(8px);
+}
+
+.multiplayer-room {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  width: 100%;
+}
+
+.multiplayer-room h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+  transition: color 0.4s ease;
+}
+
+.multiplayer-room-code {
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.multiplayer-room-code strong {
+  color: var(--accent-primary);
+  font-size: 20px;
+}
+
+.multiplayer-room-config {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.multiplayer-room-config label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-label);
+  margin-bottom: 10px;
+  transition: color 0.4s ease;
+}
+
+.multiplayer-room-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.multiplayer-room-btn {
+  flex: 1;
+  padding: 10px;
+  background: var(--bg-btn);
+  border: 1px solid var(--border-secondary);
+  border-radius: 12px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.multiplayer-room-btn:hover {
+  background: var(--bg-btn-hover);
+}
+
+.multiplayer-room-btn.active {
+  background: var(--bg-tab-active);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+.multiplayer-room-input {
+  width: 100%;
+  padding: 14px 20px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-secondary);
+  border-radius: 14px;
+  font-size: 16px;
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+  font-family: inherit;
+  margin-bottom: 12px;
+}
+
+.multiplayer-room-input:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+  background: var(--bg-input-focus);
+}
+
+.multiplayer-waiting {
+  flex: 1;
+  padding: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.multiplayer-waiting-content {
+  background: var(--bg-waiting);
+  border: 1px solid var(--border-card);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+  transition: all 0.4s ease;
+}
+
+.multiplayer-players h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  transition: color 0.4s ease;
+}
+
+.multiplayer-players-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.multiplayer-player-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: var(--bg-item);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.multiplayer-player-item:hover {
+  background: var(--bg-item-hover);
+}
+
+.multiplayer-player-pos {
+  width: 30px;
+  font-weight: 700;
+  color: var(--accent-primary);
+  font-size: 14px;
+}
+
+.multiplayer-player-name {
+  flex: 1;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: color 0.4s ease;
+}
+
+.multiplayer-player-kick {
+  padding: 4px 10px;
+  background: rgba(239, 68, 68, 0.1);
+  border: none;
+  border-radius: 20px;
+  color: #ef4444;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.multiplayer-player-kick:hover {
+  background: rgba(239, 68, 68, 0.2);
+}
+
+.multiplayer-player-badge {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+  background: var(--bg-btn);
+  color: var(--text-secondary);
+}
+
+.multiplayer-player-badge.host {
+  background: rgba(255, 215, 0, 0.1);
+  color: #ffd700;
+}
+
+.multiplayer-host-controls {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-secondary);
+}
+
+.multiplayer-host-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.multiplayer-host-tab {
+  flex: 1;
+  padding: 10px;
+  background: var(--bg-tab);
+  border: 1px solid var(--border-secondary);
+  border-radius: 12px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.multiplayer-host-tab:hover {
+  background: var(--bg-tab-hover);
+}
+
+.multiplayer-host-tab.active {
+  background: var(--bg-tab-active);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+.multiplayer-host-config {
+  margin-bottom: 16px;
+}
+
+.multiplayer-host-config label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-label);
+  margin-bottom: 8px;
+  transition: color 0.4s ease;
+}
+
+.multiplayer-host-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.multiplayer-host-btn {
+  flex: 1;
+  padding: 8px;
+  background: var(--bg-btn);
+  border: 1px solid var(--border-secondary);
+  border-radius: 10px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.multiplayer-host-btn:hover {
+  background: var(--bg-btn-hover);
+}
+
+.multiplayer-host-btn.active {
+  background: var(--bg-tab-active);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+.multiplayer-host-config-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 600px) {
+  .multiplayer-host-config-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.multiplayer-host-config-grid select {
+  width: 100%;
+  padding: 8px 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-secondary);
+  border-radius: 10px;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.multiplayer-host-config-grid select:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+}
+
+.multiplayer-host-config-grid label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-label);
+  margin-bottom: 4px;
+}
+
+.multiplayer-host-custom {
+  max-height: 250px;
+  overflow-y: auto;
+  margin-bottom: 16px;
+  padding-right: 4px;
+}
+
+.multiplayer-host-custom::-webkit-scrollbar {
+  width: 4px;
+}
+
+.multiplayer-host-custom::-webkit-scrollbar-thumb {
+  background: var(--border-secondary);
+  border-radius: 10px;
+}
+
+.multiplayer-host-custom-item {
+  background: var(--bg-item);
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+
+.multiplayer-custom-input {
+  width: 100%;
+  padding: 8px 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-secondary);
+  border-radius: 8px;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-family: inherit;
+  margin-bottom: 6px;
+  transition: all 0.3s ease;
+}
+
+.multiplayer-custom-input:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+}
+
+.multiplayer-custom-input.small {
+  width: 100%;
+  margin-bottom: 4px;
+}
+
+.multiplayer-custom-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.multiplayer-custom-select {
+  flex: 1;
+  padding: 6px 10px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-secondary);
+  border-radius: 8px;
+  color: var(--text-primary);
+  font-size: 12px;
+  font-family: inherit;
+  min-width: 100px;
+}
+
+.multiplayer-custom-remove {
+  padding: 4px 10px;
+  background: rgba(239, 68, 68, 0.1);
+  border: none;
+  border-radius: 8px;
+  color: #ef4444;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.multiplayer-custom-remove:hover {
+  background: rgba(239, 68, 68, 0.2);
+}
+
+.multiplayer-custom-add {
+  width: 100%;
+  padding: 10px;
+  background: var(--bg-btn);
+  border: 1px solid var(--border-secondary);
+  border-radius: 10px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.multiplayer-custom-add:hover {
+  background: var(--bg-btn-hover);
+}
+
+.multiplayer-btn-start {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-purple));
+  border: none;
+  border-radius: 14px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  margin-top: 12px;
+}
+
+.multiplayer-btn-start:hover:not(.disabled) {
+  transform: scale(1.02);
+  box-shadow: 0 8px 24px rgba(0, 255, 200, 0.2);
+}
+
+.multiplayer-btn-start.disabled {
   opacity: 0.5;
   cursor: not-allowed;
 }
 
-.aguardando-host {
+.multiplayer-waiting-host {
   text-align: center;
-  padding: 40px;
+  padding: 40px 20px;
 }
 
-.aguardando-host h3 {
-  color: #1a2a4a;
+.multiplayer-waiting-host h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
   margin-bottom: 20px;
+  transition: color 0.4s ease;
 }
 
-.loader {
+.multiplayer-loader {
   width: 40px;
   height: 40px;
-  border: 3px solid #e0e0e0;
-  border-top-color: #667eea;
+  border: 2px solid var(--border-secondary);
+  border-top: 2px solid var(--accent-primary);
   border-radius: 50%;
-  animation: spin 1s linear infinite;
+  animation: spinMulti 0.8s linear infinite;
   margin: 0 auto;
 }
 
-@keyframes spin {
-  to { transform: rotate(360deg); }
+@keyframes spinMulti {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
-.compartilhar-card {
-  max-width: 500px;
-  margin: 20px auto;
-  background: white;
-  border-radius: 20px;
-  padding: 25px;
-  text-align: center;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-  border: 1px solid #e0e0e0;
+.multiplayer-share {
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border-secondary);
+  background: var(--bg-share);
+  transition: all 0.4s ease;
 }
 
-.compartilhar-opcoes {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-  flex-wrap: wrap;
-  margin: 20px 0;
-}
-
-.codigo-sala strong {
-  font-size: 28px;
-  background: #f0f0f0;
-  padding: 8px 16px;
-  border-radius: 10px;
-  letter-spacing: 3px;
-  color: #333;
-}
-
-.link-sala {
-  display: flex;
-  gap: 10px;
-}
-
-.link-sala input {
-  padding: 8px 12px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  width: 200px;
-  background: white;
-  color: #333;
-}
-
-.link-sala button {
-  background: #667eea;
-  color: white;
-  border: none;
-  padding: 8px 16px;
-  border-radius: 8px;
-  cursor: pointer;
-}
-
-.btn-fechar {
-  background: #e0e0e0;
-  border: none;
-  padding: 8px 20px;
-  border-radius: 8px;
-  cursor: pointer;
-  margin-top: 10px;
-}
-
-.jogo-area {
+.multiplayer-share-content {
   max-width: 900px;
-  margin: 30px auto;
-  padding: 20px;
+  margin: 0 auto;
 }
 
-.jogo-header {
+.multiplayer-share-content h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+  transition: color 0.4s ease;
+}
+
+.multiplayer-share-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.multiplayer-share-qr {
+  padding: 8px;
+  background: #ffffff;
+  border-radius: 12px;
+}
+
+.multiplayer-share-code {
+  text-align: center;
+}
+
+.multiplayer-share-label {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  color: var(--text-label);
+  letter-spacing: 1px;
+}
+
+.multiplayer-share-code strong {
+  font-size: 28px;
+  font-weight: 900;
+  color: var(--accent-primary);
+  letter-spacing: 3px;
+}
+
+.multiplayer-share-link {
+  display: flex;
+  flex: 1;
+  gap: 8px;
+  min-width: 200px;
+}
+
+.multiplayer-share-link input {
+  flex: 1;
+  padding: 8px 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-secondary);
+  border-radius: 8px;
+  color: var(--text-primary);
+  font-size: 12px;
+  font-family: inherit;
+}
+
+.multiplayer-share-link button {
+  padding: 8px 16px;
+  background: var(--bg-btn);
+  border: 1px solid var(--border-secondary);
+  border-radius: 8px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.multiplayer-share-link button:hover {
+  background: var(--bg-btn-hover);
+}
+
+.multiplayer-share-close {
+  padding: 6px 16px;
+  background: var(--bg-btn);
+  border: 1px solid var(--border-secondary);
+  border-radius: 8px;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.3s ease;
+  margin-top: 12px;
+}
+
+.multiplayer-next {
+  flex: 1;
+  padding: 24px;
+  max-width: 600px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.multiplayer-next-content {
+  width: 100%;
+  background: var(--bg-waiting);
+  border: 1px solid var(--border-card);
+  border-radius: 24px;
+  padding: 32px;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+  transition: all 0.4s ease;
+}
+
+.multiplayer-next-content h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  transition: color 0.4s ease;
+}
+
+.multiplayer-next-ranking h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-label);
+  margin-bottom: 12px;
+}
+
+.multiplayer-next-rank-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: var(--bg-item);
+  border-radius: 8px;
+  margin-bottom: 6px;
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+}
+
+.multiplayer-next-rank-item:hover {
+  background: var(--bg-item-hover);
+}
+
+.multiplayer-next-rank-item span:first-child {
+  font-weight: 700;
+  color: var(--accent-primary);
+}
+
+.multiplayer-next-rank-item span:last-child {
+  font-weight: 700;
+  color: var(--accent-primary);
+}
+
+.multiplayer-game {
+  flex: 1;
+  padding: 20px 24px 30px;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+}
+
+.multiplayer-game-content {
+  width: 100%;
+}
+
+.multiplayer-game-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 30px;
+  margin-bottom: 20px;
 }
 
-.pergunta-counter {
-  background: #e0e0e0;
-  padding: 8px 20px;
-  border-radius: 50px;
-  color: #333;
+.multiplayer-game-counter {
+  font-size: 14px;
   font-weight: 600;
+  color: var(--text-secondary);
+  padding: 6px 16px;
+  background: var(--bg-btn);
+  border-radius: 100px;
+  transition: all 0.4s ease;
 }
 
-.timer-circle {
-  width: 80px;
-  height: 80px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, #FFD700, #FFA500);
+.multiplayer-game-timer {
+  width: 64px;
+  height: 64px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 32px;
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-purple));
+  border-radius: 50%;
+  font-size: 26px;
   font-weight: 800;
-  color: #1a2a4a;
-  box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
-  transition: all 0.3s;
+  color: #ffffff;
+  box-shadow: var(--shadow-timer);
+  transition: all 0.4s ease;
 }
 
-.timer-circle.danger {
+.multiplayer-game-timer.danger {
   background: linear-gradient(135deg, #ef4444, #dc2626);
-  color: white;
-  animation: pulse 0.5s infinite;
+  animation: timerPulse 0.5s infinite;
 }
 
-@keyframes pulse {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.1); }
+@keyframes timerPulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.05);
+  }
 }
 
-.pergunta-card {
-  background: white;
-  border-radius: 30px;
-  padding: 50px;
-  margin-bottom: 30px;
+.multiplayer-game-question {
+  background: var(--bg-question);
+  border: 1px solid var(--border-card);
+  border-radius: 20px;
+  padding: 30px 24px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-card);
+  transition: all 0.4s ease;
   text-align: center;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-  border: 1px solid #e0e0e0;
 }
 
-.pergunta-grande {
-  font-size: 32px;
-  color: #1a2a4a;
+.multiplayer-game-question.host h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.5;
   margin: 0;
-  line-height: 1.4;
+  transition: color 0.4s ease;
 }
 
-.pergunta-card-jogador {
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  border-radius: 30px;
-  padding: 40px;
-  margin-bottom: 30px;
+.multiplayer-game-question.player {
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-purple));
+  color: #ffffff;
+}
+
+.multiplayer-game-question.player h2 {
+  color: #ffffff;
+}
+
+.multiplayer-game-look {
   text-align: center;
-  color: white;
+  padding: 30px;
+  background: var(--bg-question);
+  border: 1px solid var(--border-card);
+  border-radius: 20px;
+  margin-bottom: 20px;
+  transition: all 0.4s ease;
 }
 
-.pergunta-card-jogador h2 {
-  font-size: 28px;
-  margin-bottom: 10px;
+.multiplayer-game-look h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  transition: color 0.4s ease;
 }
 
-.pergunta-card-jogador p {
-  font-size: 16px;
-  opacity: 0.9;
+.multiplayer-game-look p {
+  color: var(--text-muted);
+  transition: color 0.4s ease;
 }
 
-.opcoes-grid {
+.multiplayer-game-look.host {
+  border-color: var(--accent-primary);
+}
+
+.multiplayer-game-options {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 20px;
-  margin-bottom: 30px;
+  gap: 12px;
+  margin-bottom: 16px;
 }
 
-.opcao-btn {
+@media (max-width: 600px) {
+  .multiplayer-game-options {
+    grid-template-columns: 1fr;
+  }
+}
+
+.multiplayer-game-option {
   display: flex;
   align-items: center;
-  gap: 20px;
-  border: none;
-  border-radius: 20px;
-  padding: 20px 25px;
+  gap: 14px;
+  padding: 14px 18px;
+  background: var(--bg-option);
+  border: 2px solid var(--border-secondary);
+  border-radius: 14px;
   cursor: pointer;
-  transition: all 0.2s;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  width: 100%;
   text-align: left;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
 }
 
-.opcao-btn:hover:not(:disabled) {
-  transform: scale(1.02);
-  filter: brightness(1.05);
+.multiplayer-game-option:hover:not(:disabled) {
+  border-color: var(--accent-primary);
+  background: var(--bg-option-hover);
+  transform: translateX(4px);
 }
 
-.opcao-btn:disabled {
-  opacity: 0.7;
+.multiplayer-game-option:disabled {
+  opacity: 0.6;
   cursor: not-allowed;
 }
 
-.opcao-btn:nth-child(1) { background: linear-gradient(135deg, #ef4444, #dc2626); }
-.opcao-btn:nth-child(2) { background: linear-gradient(135deg, #3b82f6, #2563eb); }
-.opcao-btn:nth-child(3) { background: linear-gradient(135deg, #f59e0b, #d97706); }
-.opcao-btn:nth-child(4) { background: linear-gradient(135deg, #10b981, #059669); }
-
-.opcao-letra {
-  width: 50px;
-  height: 50px;
-  background: rgba(255, 255, 255, 0.25);
-  border-radius: 15px;
+.multiplayer-game-option-letter {
+  width: 36px;
+  height: 36px;
   display: flex;
   align-items: center;
   justify-content: center;
+  background: var(--bg-btn);
+  border-radius: 10px;
   font-weight: 800;
-  font-size: 24px;
-  color: white;
-}
-
-.opcao-texto {
-  flex: 1;
-  font-size: 18px;
-  font-weight: 600;
-  color: white;
-}
-
-.feedback-jogador {
-  margin-top: 20px;
-  padding: 15px;
-  border-radius: 16px;
-  text-align: center;
-  font-weight: 600;
-  font-size: 18px;
-  animation: slideIn 0.3s ease;
-}
-
-.feedback-jogador.success {
-  background: #d1fae5;
-  color: #059669;
-}
-
-.feedback-jogador.error {
-  background: #fee2e2;
-  color: #dc2626;
-}
-
-@keyframes slideIn {
-  from { opacity: 0; transform: translateY(-20px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-.respostas-ao-vivo {
-  background: #f5f5f5;
-  border-radius: 20px;
-  padding: 20px;
-  margin-top: 20px;
-}
-
-.respostas-ao-vivo h3 {
-  color: #1a2a4a;
-  margin-bottom: 15px;
-}
-
-.resposta-item {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px 15px;
-  background: white;
-  border-radius: 12px;
-  margin-bottom: 8px;
-  color: #333;
-  border: 1px solid #e0e0e0;
-}
-
-.resposta-item.respondido {
-  background: #d1fae5;
-  border-left: 3px solid #10b981;
-}
-
-.resposta-item.aguardando {
-  background: #fff8e1;
-  border-left: 3px solid #f59e0b;
-}
-
-.proxima-card {
-  max-width: 600px;
-  margin: 40px auto;
-  background: white;
-  border-radius: 20px;
-  padding: 30px;
-  text-align: center;
-  color: #333;
-  border: 1px solid #e0e0e0;
-}
-
-.proxima-card h3 {
-  font-size: 24px;
-  margin-bottom: 20px;
-}
-
-.resultado-multiplayer {
-  max-width: 500px;
-  margin: 80px auto;
-  background: white;
-  border-radius: 30px;
-  padding: 40px;
-  text-align: center;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-  border: 1px solid #e0e0e0;
-}
-
-.trofeu {
-  font-size: 80px;
-  margin-bottom: 20px;
-}
-
-.resultado-multiplayer h2 {
-  font-size: 28px;
-  color: #1a2a4a;
-  margin-bottom: 20px;
-}
-
-.ranking-item {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 12px 15px;
-  border-bottom: 1px solid #eee;
-}
-
-.ranking-item.primeiro {
-  background: rgba(255, 215, 0, 0.15);
-  border-radius: 10px;
-  font-weight: bold;
-}
-
-.ranking-item span:first-child {
-  font-size: 24px;
-  width: 50px;
-}
-
-.ranking-item span:nth-child(2) {
-  flex: 1;
-}
-
-.ranking-item span:last-child {
-  font-weight: bold;
-  color: #667eea;
-}
-
-.error-card {
-  text-align: center;
-  padding: 80px 20px;
-  color: #333;
-}
-
-.error-card h2 {
-  margin-bottom: 15px;
-}
-
-.codigo-info {
-  margin-bottom: 20px;
   font-size: 16px;
-  color: #666;
+  color: var(--accent-primary);
+  flex-shrink: 0;
+  transition: all 0.4s ease;
 }
 
-.codigo-info strong {
-  font-size: 24px;
-  color: #667eea;
-  background: #f0f0f0;
-  padding: 5px 15px;
+.multiplayer-game-option-text {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: color 0.4s ease;
+}
+
+.multiplayer-game-feedback {
+  padding: 12px 18px;
+  border-radius: 14px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 16px;
+  animation: feedbackSlide 0.3s ease;
+  margin-bottom: 16px;
+}
+
+.multiplayer-game-feedback.success {
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  color: var(--accent-success);
+}
+
+.multiplayer-game-feedback.error {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  color: var(--accent-error);
+}
+
+.multiplayer-game-responses {
+  background: var(--bg-response);
+  border: 1px solid var(--border-card);
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  transition: all 0.4s ease;
+}
+
+.multiplayer-game-responses h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-label);
+  margin-bottom: 10px;
+}
+
+.multiplayer-game-response {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 12px;
+  border-radius: 8px;
+  margin-bottom: 4px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+}
+
+.multiplayer-game-response.done {
+  background: rgba(16, 185, 129, 0.05);
+  color: var(--accent-success);
+}
+
+.multiplayer-game-response.waiting {
+  color: var(--text-muted);
+}
+
+.multiplayer-game-ranking {
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-purple));
+  border-radius: 16px;
+  padding: 16px 20px;
+  color: #ffffff;
+}
+
+.multiplayer-game-ranking h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  opacity: 0.9;
+}
+
+.multiplayer-game-rank-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 8px;
+  margin-bottom: 4px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+.multiplayer-game-rank-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.multiplayer-game-rank-pos {
+  font-weight: 700;
+  font-size: 14px;
+  min-width: 32px;
+}
+
+.multiplayer-game-rank-name {
+  flex: 1;
+  font-weight: 500;
+}
+
+.multiplayer-game-rank-pts {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.multiplayer-result {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+  width: 100%;
+}
+
+.multiplayer-result-content {
+  max-width: 500px;
+  width: 100%;
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 28px;
+  padding: 40px 32px;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+  transition: all 0.4s ease;
+}
+
+.multiplayer-result-trophy {
+  font-size: 72px;
+  margin-bottom: 12px;
+  animation: resultBounce 1s ease;
+}
+
+@keyframes resultBounce {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.multiplayer-result-content h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  transition: color 0.4s ease;
+}
+
+.multiplayer-result-ranking {
+  margin-bottom: 24px;
+}
+
+.multiplayer-result-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-secondary);
+  transition: all 0.3s ease;
+}
+
+.multiplayer-result-item:last-child {
+  border-bottom: none;
+}
+
+.multiplayer-result-item.first {
+  background: rgba(255, 215, 0, 0.05);
   border-radius: 10px;
-  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.multiplayer-result-medal {
+  font-size: 24px;
+  min-width: 44px;
+}
+
+.multiplayer-result-name {
+  flex: 1;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: color 0.4s ease;
+}
+
+.multiplayer-result-pts {
+  font-weight: 700;
+  color: var(--accent-primary);
+  transition: color 0.4s ease;
+}
+
+.multiplayer-btn-primary {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-purple));
+  border: none;
+  border-radius: 14px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  margin-top: 8px;
+}
+
+.multiplayer-btn-primary:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 24px rgba(0, 255, 200, 0.2);
+}
+
+.multiplayer-btn-secondary {
+  width: 100%;
+  padding: 14px;
+  background: var(--bg-btn);
+  border: 1px solid var(--border-secondary);
+  border-radius: 14px;
+  color: var(--text-secondary);
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  margin-top: 8px;
+}
+
+.multiplayer-btn-secondary:hover {
+  background: var(--bg-btn-hover);
+}
+
+.multiplayer-error {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.multiplayer-error-icon {
+  font-size: 64px;
+}
+
+.multiplayer-error h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  transition: color 0.4s ease;
+}
+
+.multiplayer-error p {
+  color: var(--text-muted);
+  transition: color 0.4s ease;
 }
 
 @media (max-width: 768px) {
-  .modos-container {
-    flex-direction: column;
-    gap: 20px;
-    padding: 40px 20px;
-  }
-
-  .opcoes-grid {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-
-  .pergunta-grande {
-    font-size: 24px;
-  }
-
-  .pergunta-card-jogador h2 {
-    font-size: 20px;
-  }
-
-  .opcao-texto {
-    font-size: 14px;
-  }
-
-  .opcao-letra {
-    width: 40px;
-    height: 40px;
-    font-size: 20px;
-  }
-
-  .timer-circle {
-    width: 60px;
-    height: 60px;
-    font-size: 24px;
-  }
-
   .multiplayer-header {
-    padding: 12px 20px;
+    padding: 10px 16px;
   }
 
-  .multiplayer-header h1 {
+  .multiplayer-btn-back {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .multiplayer-btn-back span:last-child {
+    display: none;
+  }
+
+  .multiplayer-title {
+    font-size: 16px;
+  }
+
+  .multiplayer-title-icon {
     font-size: 18px;
   }
 
-  .config-perguntas {
+  .multiplayer-player-count {
+    font-size: 11px;
+    padding: 4px 10px;
+  }
+
+  .multiplayer-btn-end {
+    font-size: 10px;
+    padding: 4px 10px;
+  }
+
+  .multiplayer-waiting {
+    padding: 16px;
+  }
+
+  .multiplayer-waiting-content {
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .multiplayer-game {
+    padding: 16px;
+  }
+
+  .multiplayer-game-question.host h2 {
+    font-size: 20px;
+  }
+
+  .multiplayer-game-timer {
+    width: 54px;
+    height: 54px;
+    font-size: 22px;
+  }
+
+  .multiplayer-result-content {
+    padding: 30px 20px;
+    border-radius: 20px;
+  }
+
+  .multiplayer-result-trophy {
+    font-size: 56px;
+  }
+
+  .multiplayer-share-options {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .multiplayer-share-link {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .multiplayer-header {
+    padding: 8px 12px;
+  }
+
+  .multiplayer-title {
+    font-size: 14px;
+    gap: 6px;
+  }
+
+  .multiplayer-title-icon {
+    font-size: 16px;
+  }
+
+  .multiplayer-theme-toggle {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+  }
+
+  .multiplayer-player-count {
+    font-size: 10px;
+    padding: 3px 8px;
+  }
+
+  .multiplayer-mode-card {
+    padding: 28px 20px;
+  }
+
+  .multiplayer-mode-icon {
+    font-size: 44px;
+  }
+
+  .multiplayer-mode-card h3 {
+    font-size: 18px;
+  }
+
+  .multiplayer-room {
+    padding: 24px 16px;
+  }
+
+  .multiplayer-room h2 {
+    font-size: 22px;
+  }
+
+  .multiplayer-room-input {
+    font-size: 16px;
+    padding: 12px 16px;
+  }
+
+  .multiplayer-game-question.host h2 {
+    font-size: 17px;
+  }
+
+  .multiplayer-game-option {
+    padding: 10px 14px;
+    gap: 10px;
+  }
+
+  .multiplayer-game-option-letter {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+  }
+
+  .multiplayer-game-option-text {
+    font-size: 13px;
+  }
+
+  .multiplayer-game-timer {
+    width: 48px;
+    height: 48px;
+    font-size: 18px;
+  }
+
+  .multiplayer-game-counter {
+    font-size: 12px;
+    padding: 4px 12px;
+  }
+
+  .multiplayer-result-content {
+    padding: 24px 16px;
+  }
+
+  .multiplayer-result-trophy {
+    font-size: 48px;
+  }
+
+  .multiplayer-result-content h2 {
+    font-size: 22px;
+  }
+
+  .multiplayer-host-config-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .multiplayer-custom-actions {
     flex-direction: column;
   }
 }

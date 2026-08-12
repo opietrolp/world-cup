@@ -11,45 +11,49 @@ export interface Estadio {
 
 export const estadios: Estadio[] = [
   // ==================== ESTADOS UNIDOS ====================
+
   {
     id: 1,
     cidade: 'Nova York',
     pais: 'EUA',
     nome: 'MetLife Stadium',
     capacidade: 82500,
-    descricao: 'O MetLife Stadium é um colosso moderno localizado em East Rutherford, Nova Jersey, a poucos quilômetros de Manhattan. Inaugurado em 2010, custou US$ 1,6 bilhão e foi o estádio mais caro do mundo na época. É o único estádio que é casa de DOIS times da NFL: New York Giants e New York Jets. Para a Copa 2026, passará por reformas e receberá a grande final do torneio. Sua capacidade será expandida para 82.500 lugares. O estádio tem um design inovador com paredes de metal escuro que imitam a pedra local e uma fachada que se ilumina à noite.',
-    imagemUrl: 'https://placehold.co/800x400/1a2a4a/FFD700?text=MetLife+Stadium',
-    curiosidade: 'Será o palco da grande final da Copa 2026!'
+    descricao: 'Localizado em East Rutherford, Nova Jersey, o MetLife Stadium é um dos maiores estádios dos Estados Unidos. Inaugurado em 2010, é a casa do New York Giants e do New York Jets, da NFL. Durante a Copa do Mundo de 2026, será o palco da grande final do torneio.',
+    imagemUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/04/Metlife_stadium_%28Aerial_view%29.jpg',
+    curiosidade: 'Será o estádio da final da Copa do Mundo de 2026, a primeira final realizada em solo americano desde 1994.'
   },
+
   {
     id: 2,
     cidade: 'Los Angeles',
     pais: 'EUA',
     nome: 'SoFi Stadium',
     capacidade: 70240,
-    descricao: 'O SoFi Stadium é uma obra-prima da arquitetura moderna, inaugurado em 2020 com custo de US$ 5 bilhões (o estádio mais caro do mundo!). Localizado em Inglewood, Califórnia, possui um teto transparente semiaberto que cobre tanto o estádio quanto a praça adjacente. O destaque é seu telão duplo de 360 graus que flutua sobre o campo, com 70 mil pés quadrados e 80 milhões de LEDs. Além do futebol americano (Rams e Chargers), o estádio já sediou o Super Bowl LVI e shows do The Rolling Stones e Taylor Swift.',
-    imagemUrl: 'https://placehold.co/800x400/1a2a4a/FFD700?text=SoFi+Stadium',
-    curiosidade: 'O telão custou US$ 90 milhões!'
+    descricao: 'Inaugurado em 2020, o SoFi Stadium é considerado um dos estádios mais modernos do mundo. Localizado em Inglewood, na Califórnia, possui uma cobertura translúcida e um enorme telão suspenso em 360 graus. A arena receberá partidas da Copa do Mundo de 2026.',
+    imagemUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/b3/SoFi_Stadium_2023.jpg',
+    curiosidade: 'Com custo estimado em cerca de US$ 5 bilhões, está entre os estádios mais caros já construídos.'
   },
+
   {
     id: 3,
     cidade: 'Dallas',
     pais: 'EUA',
     nome: 'AT&T Stadium',
     capacidade: 80000,
-    descricao: 'Conhecido carinhosamente como "Jerry World" (em homenagem ao dono do Dallas Cowboys, Jerry Jones), este estádio é um monumento ao exagero americano. Inaugurado em 2009 com custo de US$ 1,3 bilhão, possui o maior telão do mundo - uma tela de 49 metros de largura por 22 metros de altura, suspensa a 27 metros do campo. O estádio tem portas de vidro retráteis que medem 37 metros de altura - altas o suficiente para um prédio de 5 andares passar por baixo! A capacidade chega a 100.000 pessoas para shows.',
-    imagemUrl: 'https://placehold.co/800x400/1a2a4a/FFD700?text=AT%26T+Stadium',
-    curiosidade: 'Possui o maior telão do mundo!'
+    descricao: 'Localizado em Arlington, no Texas, o AT&T Stadium é a casa do Dallas Cowboys desde 2009. A arena é conhecida por sua estrutura moderna e pelo enorme telão suspenso acima do gramado. Também receberá partidas da Copa do Mundo de 2026.',
+    imagemUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/11/Arlington_June_2020_4_%28AT%26T_Stadium%29.jpg',
+    curiosidade: 'Em grandes eventos, sua capacidade pode ultrapassar 100 mil espectadores.'
   },
+
   {
     id: 4,
     cidade: 'Miami',
     pais: 'EUA',
     nome: 'Hard Rock Stadium',
     capacidade: 65326,
-    descricao: 'Inaugurado em 1987 como Joe Robbie Stadium, este estádio passou por uma reforma monumental de US$ 500 milhões em 2015-2016. Hoje é um dos estádios mais bonitos da NFL, com sua icônica pérgola nas entradas e toldos que protegem os torcedores do sol da Flórida. Uma curiosidade única: o estádio tem piscinas dentro da área VIP! É casa do Miami Dolphins e já sediou 6 Super Bowls. O local também abriga o Miami Open de tênis, com quadras montadas dentro do estádio.',
-    imagemUrl: 'https://placehold.co/800x400/1a2a4a/FFD700?text=Hard+Rock+Stadium',
-    curiosidade: 'Tem piscinas para torcedores VIP!'
+    descricao: 'O Hard Rock Stadium está localizado em Miami Gardens, na Flórida, e é a casa do Miami Dolphins. Inaugurado em 1987, já recebeu grandes eventos esportivos e shows internacionais. A arena será uma das sedes da Copa do Mundo de 2026.',
+    imagemUrl: 'https://images.openai.com/static-rsc-4/lI0wt4HKY77owVf5ufiaED0auUOPhOxwFROSHPrqeRXO7MnSSk7lVLWpqkoTvM9HVekHu2dUxRez6QiT1cIIG_gwbIdcTCzaZzrg8CvyjKYVhvndLfppj-K3o9-QUacwhNgspN82wi7tccT0f9w92Sk3492Yvrd3H-xV-jUSyLxtyGINIQxau7czMfGMbpeK?purpose=fullsize',
+    curiosidade: 'Já recebeu seis edições do Super Bowl, uma das maiores marcas da NFL.'
   },
   {
     id: 5,
@@ -57,63 +61,131 @@ export const estadios: Estadio[] = [
     pais: 'EUA',
     nome: 'Mercedes-Benz Stadium',
     capacidade: 71000,
-    descricao: 'Inaugurado em 2017 com custo de US$ 1,6 bilhão, este estádio é famoso por seu teto retrátil inspirado na câmera fotográfica de uma arma. As oito pétalas se abrem em apenas 8 minutos! O estádio também possui um enorme anel de vídeo de 360 graus chamado "Halo Board", com 305 metros de circunferência. É um dos estádios mais sustentáveis do mundo, com certificação LEED Platinum. O design inclui um ângulo de inclinação íngreme nas arquibancadas, colocando os torcedores muito perto do campo.',
-    imagemUrl: 'https://placehold.co/800x400/1a2a4a/FFD700?text=Mercedes-Benz+Stadium',
-    curiosidade: 'O teto abre em apenas 8 minutos!'
+    descricao: 'Inaugurado em 2017, o Mercedes-Benz Stadium é um dos estádios mais modernos dos Estados Unidos. Sua arquitetura é marcada pelo teto retrátil em formato de pétalas e pelo enorme painel circular interno. A arena receberá partidas da Copa do Mundo de 2026.',
+    imagemUrl: 'https://images.openai.com/static-rsc-4/DNmOgshGdsHhnIJzPaFuryluNmZy4qEw6W0ynXojtHbBT2DjeP_W4qMqEkBvelzkQL6FnIX4pmAzuCpLAN_stkn64-42CIirv0fvpTke2Aky7kObFJlH3mxqtrhz3tqsyeyUgLWGcgtJBYWREC3UrKBqZ2MXBWGUn7OTv2UIfVhZke2p_AnbDpzMhiz30gBZ?purpose=fullsize',
+    curiosidade: 'O teto retrátil do estádio pode ser completamente aberto em cerca de oito minutos.'
   },
 
-  // ==================== CANADÁ ====================
   {
     id: 6,
+    cidade: 'Houston',
+    pais: 'EUA',
+    nome: 'NRG Stadium',
+    capacidade: 72220,
+    descricao: 'Localizado em Houston, no Texas, o NRG Stadium foi inaugurado em 2002. O estádio é conhecido por sua estrutura moderna e pelo teto retrátil, que permite a realização de eventos em diferentes condições climáticas. Será uma das sedes da Copa do Mundo de 2026.',
+    imagemUrl: 'https://project-images-2018.s3.amazonaws.com/_AUTOx1084_fit_center-center_none/1325272667-ReliantStadium4.jpg',
+    curiosidade: 'Foi o primeiro estádio da NFL a contar com um teto retrátil.'
+  },
+
+  {
+    id: 7,
+    cidade: 'Filadélfia',
+    pais: 'EUA',
+    nome: 'Lincoln Financial Field',
+    capacidade: 69596,
+    descricao: 'Desde 2003, o Lincoln Financial Field é a casa do Philadelphia Eagles. O estádio possui instalações modernas e está entre os principais centros esportivos da costa leste dos Estados Unidos. Também receberá partidas da Copa do Mundo de 2026.',
+    imagemUrl: 'https://images.openai.com/static-rsc-4/2bOZakI4L_uhLn1OQxX-Y-NNWxAYemrGVU15rfeqZOU2yIlRcIukh6-oVmnWDjjpfLYHTtEOBEGKD3u-z__iT6u8W--m1Sk4xX0InYcJadvIkfuAIKJOzjx-oW3hUnmEblAgKuyMd_Xss9T2JDVjrQausghXnRZ-ctLDQ7aSGOD5CinPpqK4uLbabX5YabNl?purpose=fullsize',
+    curiosidade: 'É conhecido pelos torcedores como "The Linc".'
+  },
+
+  {
+    id: 8,
+    cidade: 'Seattle',
+    pais: 'EUA',
+    nome: 'Lumen Field',
+    capacidade: 69000,
+    descricao: 'O Lumen Field está localizado em Seattle e foi inaugurado em 2002. O estádio é famoso pela atmosfera criada pela torcida e por sua excelente acústica. Será uma das sedes norte-americanas da Copa do Mundo de 2026.',
+    imagemUrl: 'https://images.openai.com/static-rsc-4/rNrGvgt6sjj1GjOATzeO0vTjJA25khDStyw1cww6LLjcS21kOUU1nR2KxRd064VeS3YRHHbgEdfDCCFupnjbHBy4CzkJ1pBxqzLTPtfhopTQnaZ6mRf2l-PJLnDHHoqCErH8hEDRvRtdChzDyjkWBjx3LTgw7jtty91Kizxc2SPRotUQZJbd54m2NQBrK1LH?purpose=fullsize',
+    curiosidade: 'A torcida do Seattle Seahawks já estabeleceu recordes de ruído em eventos esportivos.'
+  },
+  {
+    id: 9,
+    cidade: 'Santa Clara',
+    pais: 'EUA',
+    nome: "Levi's Stadium",
+    capacidade: 68500,
+    descricao: 'Localizado em Santa Clara, na Califórnia, o Levi\'s Stadium é a casa do San Francisco 49ers desde 2014. O estádio foi projetado com foco em sustentabilidade e tecnologia, sendo um dos mais modernos dos Estados Unidos. Em 2026, receberá partidas da Copa do Mundo.',
+    imagemUrl: 'https://upload.wikimedia.org/wikipedia/commons/a/a6/Levi%27s_Stadium_in_February_2016_prior_to_Super_Bowl_50_%2824398261729%29.jpg',
+    curiosidade: 'Foi o palco do Super Bowl 50, disputado em 2016.'
+  },
+
+  {
+    id: 10,
+    cidade: 'Kansas City',
+    pais: 'EUA',
+    nome: 'Arrowhead Stadium',
+    capacidade: 76416,
+    descricao: 'Inaugurado em 1972, o Arrowhead Stadium é um dos estádios mais tradicionais dos Estados Unidos. Ele é a casa do Kansas City Chiefs e é reconhecido pela atmosfera intensa criada pelos torcedores. A arena receberá partidas da Copa do Mundo de 2026.',
+    imagemUrl: 'https://images.openai.com/static-rsc-4/Ur0JVtGYwZ71XzzvurmR0ZqfTyp4VrwMVjJb4ZlWwPlW_54NgyJqsWdrxfceCvIheSv1SVZ3a1XvcqXUjPVO_ccH4Dk1dlNIpdTiW14teSqUGcwcpBffP2S9BdQp3qXUD2dQb22n60CCviAkREKkxelFr22Qvo6L_7uByNkmlaUaUBKjsfUtsVw5Wuud81pR?purpose=fullsize',
+    curiosidade: 'Já registrou um dos maiores níveis de ruído de torcida da história do esporte.'
+  },
+
+  {
+    id: 11,
+    cidade: 'Boston',
+    pais: 'EUA',
+    nome: 'Gillette Stadium',
+    capacidade: 65878,
+    descricao: 'Situado em Foxborough, próximo a Boston, o Gillette Stadium foi inaugurado em 2002. A arena é a casa do New England Patriots, da NFL, e do New England Revolution, da MLS. Também será uma das sedes da Copa do Mundo de 2026.',
+    imagemUrl: 'https://images.openai.com/static-rsc-4/X39gPRbfVqREva-s0mHmDfKplxiLvtl9HOxXkuTudL3RF1FxhqA_zUrM7HB1MS0Jg4sNL-LTia0sY4poDQgLOIyKRb-_PmXBa9kFvIvegRT0uIlX_VNc6duiTj8qSDfYKkwUcxPGfeTTCxQi1zgMigmPTXBiRM2u5Gpdbt9tOZJGuHlFSm5ZmWmviMCG5U0M?purpose=fullsize',
+    curiosidade: 'É um dos poucos estádios dos Estados Unidos que abriga equipes da NFL e da MLS.'
+  },
+
+  {
+    id: 12,
     cidade: 'Toronto',
     pais: 'Canadá',
     nome: 'BMO Field',
     capacidade: 30000,
-    descricao: 'Inaugurado em 2007, o BMO Field é o estádio mais antigo dos sediadores norte-americanos. Originalmente construído para o Toronto FC da MLS, passou por uma grande expansão de CAD$ 120 milhões entre 2014-2016, adicionando uma segunda arquibancada e teto sobre grande parte dos assentos. Para a Copa 2026, o estádio receberá uma expansão temporária para aumentar a capacidade. É conhecido por ter uma das torcidas mais apaixonadas da MLS - o setor sul é famoso pelos "Inkredible South Enders" que ficam em pé o jogo todo.',
-    imagemUrl: 'https://placehold.co/800x400/1a2a4a/FFD700?text=BMO+Field',
-    curiosidade: 'Palco da final da MLS Cup 2016 e 2017!'
+    descricao: 'Inaugurado em 2007, o BMO Field é o principal estádio de futebol de Toronto e a casa do Toronto FC. A arena foi construída originalmente para o futebol e receberá partidas da Copa do Mundo de 2026. Sua capacidade será ampliada temporariamente durante o torneio.',
+    imagemUrl: 'https://static2.gensler.com/uploads/image/65575/project_BMO_large_01_1475515240.jpg',
+    curiosidade: 'Recebeu as finais da MLS Cup em 2016 e 2017.'
   },
+
   {
-    id: 7,
+    id: 13,
     cidade: 'Vancouver',
     pais: 'Canadá',
     nome: 'BC Place Stadium',
     capacidade: 54500,
-    descricao: 'O BC Place é um ícone arquitetônico de Vancouver, inaugurado originalmente para a Expo 86. Seu teto inflável era o maior do mundo quando foi construído - uma membrana de teflon revestida de fibra de vidro sustentada por pressão de ar. Em 2010, o teto rasgou durante uma tempestade de neve (!), e o estádio passou por uma reforma de CAD$ 514 milhões, ganhando um teto retrátil operado por cabos - o maior do mundo. Foi palco das cerimônias de abertura e encerramento das Olimpíadas de Inverno de 2010.',
-    imagemUrl: 'https://placehold.co/800x400/1a2a4a/FFD700?text=BC+Place+Stadium',
-    curiosidade: 'Tem o maior telão do Canadá!'
+    descricao: 'Possui um dos maiores tetos retráteis do mundo.',
+    imagemUrl: 'https://images.openai.com/static-rsc-4/oROoIB2lf-jofJ7jsT0y-uceKbz7bFpxyejcp93swa7EMtCK7zFCtWJPSk-DDbH77SRq3ACDYb1zTzYMB07MQY_xPvGQQN8TdDP0BvxuB9oIjzQX87yTSR_wkxIabAUhOkLzXjTfA8ScmlysL1T_WcTSYWXAwQLmoR3IO2S2bUxDmJUGP6OnWmI8nZ0dO53V?purpose=fullsize',
+    curiosidade: 'Recebeu as Olimpíadas de Inverno de 2010.'
   },
 
   // ==================== MÉXICO ====================
+
   {
-    id: 8,
+    id: 14,
     cidade: 'Cidade do México',
     pais: 'México',
     nome: 'Estádio Azteca',
     capacidade: 87000,
-    descricao: 'O lendário Estádio Azteca é um monumento histórico do futebol mundial. Inaugurado em 1966, foi o primeiro estádio a sediar duas finais de Copa do Mundo (1970 e 1986) e em 2026 se tornará o primeiro a sediar TRÊS! Foi palco do "Jogo do Século" (Itália x Alemanha Ocidental, 4x3 na semifinal de 1970) e do gol de mão de Maradona em 1986. O estádio está construído sobre terreno vulcânico e tem uma rampa de acesso icônica. A altitude de 2.240 metros é um desafio para times visitantes. O Museu do Futebol dentro do estádio é imperdível.',
-    imagemUrl: 'https://placehold.co/800x400/1a2a4a/FFD700?text=Estadio+Azteca',
-    curiosidade: 'Palco do "Jogo do Século" em 1970!'
+    descricao: 'Um dos estádios mais históricos do futebol mundial.',
+    imagemUrl: 'https://images.openai.com/static-rsc-4/49SuSXMfGpTOgfH8nwnG7hZAoiixSCh0ujfaTCfBeIN67gqOYsuJCU8Q_CgbDbyWcAZkn6SWrrpzUy4buUSh89BFUq_1TeUPZD-w-WIrOvm6LA-8Jrp_hgAvwV5MbVM9UJ5mDBJW39RLQctciRiOOw1s7n7EkbhFOuGxHMFdueiRt5yGg-dR_dSJ7Re-JbES?purpose=fullsize',
+    curiosidade: 'Será o primeiro estádio a receber jogos de três Copas.'
   },
+
   {
-    id: 9,
+    id: 15,
     cidade: 'Monterrey',
     pais: 'México',
     nome: 'Estádio BBVA',
     capacidade: 53500,
-    descricao: 'Conhecido como "El Gigante de Acero" (O Gigante de Aço), o Estádio BBVA é uma obra-prima da arquitetura moderna mexicana. Inaugurado em 2015 com custo de US$ 200 milhões, sua estrutura é dominada por um enorme arco de aço de 160 metros de comprimento que sustenta o teto - inspirando seu apelido. O estádio tem uma fachada de vidro que se ilumina à noite com as cores do time local (azul e branco). Foi eleito o estádio mais bonito da América Latina por várias publicações. A acústica é famosa por amplificar o som da torcida.',
-    imagemUrl: 'https://placehold.co/800x400/1a2a4a/FFD700?text=Estadio+BBVA',
-    curiosidade: 'Eleito o estádio mais bonito da América Latina!'
+    descricao: 'Conhecido como El Gigante de Acero.',
+    imagemUrl: '',
+    curiosidade: 'É um dos estádios mais modernos da América Latina.'
   },
+
   {
-    id: 10,
+    id: 16,
     cidade: 'Guadalajara',
     pais: 'México',
     nome: 'Estádio Akron',
     capacidade: 46800,
-    descricao: 'O Estádio Akron (originalmente Estádio Omnilife) foi inaugurado em 2010 e é casa do Club Deportivo Guadalajara (Chivas). É um dos estádios mais tecnológicos e sustentáveis do México, com painéis solares que geram parte da energia consumida e um sistema de captação de água da chuva para irrigação. O design exterior lembra um vulcão - uma homenagem à paisagem de Guadalajara. O estádio tem uma curiosidade única: os vestiários dos visitantes foram propositalmente colocados ao lado da área mais barulhenta da torcida local para intimidar os adversários!',
-    imagemUrl: 'https://placehold.co/800x400/1a2a4a/FFD700?text=Estadio+Akron',
-    curiosidade: 'Vestiários dos visitantes ficam perto da torcida mais barulhenta!'
+    descricao: 'Casa do Club Deportivo Guadalajara.',
+    imagemUrl: 'https://images.openai.com/static-rsc-4/qhmzzVdmSst7PkCDmhUdDBig-Ytoa-3SYztk2ROG_-knle-l9QqeiODlIjXipuaTBL92zS9ppX-or_MACVvRaXYRhvXlsqtyINkU10gGPgM5EVsCW13oidvuNvjNuyWhQUiaFR-JiTrq4Pu8aPv2Qggu4c8NzClf3Wxh4odXC4DNY-NK3HNK47MQ2qK8ZXFV?purpose=fullsize',
+    curiosidade: 'Seu design externo lembra um vulcão.'
   }
 ];
 

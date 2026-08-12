@@ -15,7 +15,6 @@ export interface Selecao {
     grupo?: string | null;
 }
 
-// O JSON tem a estrutura { success, data }
 const selecoes: Selecao[] = (selecoesData as any).data || selecoesData;
 
 export function getTodasSelecoes(): Selecao[] {

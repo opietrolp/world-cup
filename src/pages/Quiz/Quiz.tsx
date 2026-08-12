@@ -16,7 +16,7 @@ export function Quiz() {
   const [acertos, setAcertos] = useState(0);
   const [erros, setErros] = useState(0);
   const [vidas, setVidas] = useState(3);
-  const [sequencia, setSequencia] = useState(0);  // 👈 ADICIONADO
+  const [sequencia, setSequencia] = useState(0);
   const [tempoRestante, setTempoRestante] = useState(15);
   const [respondeu, setRespondeu] = useState(false);
   const [feedback, setFeedback] = useState('');
@@ -24,11 +24,34 @@ export function Quiz() {
   const [jogoFinalizado, setJogoFinalizado] = useState(false);
   const [multiplicador, setMultiplicador] = useState(1);
   const [salvando, setSalvando] = useState(false);
+  const [isDark, setIsDark] = useState(() => {
+    const saved = localStorage.getItem('theme');
+    return saved ? saved === 'dark' : true;
+  });
+
+  useEffect(() => {
+    localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+  }, [isDark]);
+
+  const toggleTheme = () => {
+    setIsDark(!isDark);
+  };
 
   useEffect(() => {
     const saved = localStorage.getItem('nickname');
     if (saved) setNickname(saved);
   }, []);
+
+  const getTempoPorNivel = (nivel: string): number => {
+    const tempos: Record<string, number> = {
+      'facil': 10,
+      'medio': 15,
+      'dificil': 25,
+      'impossivel': 40
+    };
+    return tempos[nivel] || 15;
+  };
 
   const selecionarNivel = (nivel: string) => {
     const pontosPorNivel: Record<string, number> = {
@@ -45,7 +68,7 @@ export function Quiz() {
     setAcertos(0);
     setErros(0);
     setVidas(3);
-    setSequencia(0);  // 👈 RESETA SEQUÊNCIA
+    setSequencia(0);
     setRespondeu(false);
     carregarNovaPergunta(nivel);
   };
@@ -61,11 +84,17 @@ export function Quiz() {
       return;
     }
 
-    setPerguntaAtual(novaPergunta);
+    // Define o tempo baseado no nível
+    const tempo = getTempoPorNivel(nivelAtual);
+
+    setPerguntaAtual({
+      ...novaPergunta,
+      tempo: tempo
+    });
     setRespondeu(false);
     setFeedback('');
     setFeedbackTipo('');
-    setTempoRestante(novaPergunta.tempo);
+    setTempoRestante(tempo);
   };
 
   useEffect(() => {
@@ -97,7 +126,7 @@ export function Quiz() {
       const pontosGanhos = multiplicador;
       setPontuacao(prev => prev + pontosGanhos);
       setAcertos(prev => prev + 1);
-      setSequencia(prev => prev + 1);  // 👈 AUMENTA SEQUÊNCIA
+      setSequencia(prev => prev + 1);
       setFeedback(`✅ Correto! +${pontosGanhos} pontos`);
       setFeedbackTipo('success');
 
@@ -108,8 +137,7 @@ export function Quiz() {
       const novasVidas = vidas - 1;
       setVidas(novasVidas);
       setErros(prev => prev + 1);
-      setSequencia(0);  // 👈 RESETA SEQUÊNCIA QUANDO ERRA
-
+      setSequencia(0);
       const respostaCorreta = perguntaAtual.opcoes[perguntaAtual.respostaCorreta];
       setFeedback(`❌ Errado! A resposta certa era: ${respostaCorreta}. ${perguntaAtual.explicacao}`);
       setFeedbackTipo('error');
@@ -162,119 +190,171 @@ export function Quiz() {
     setFeedbackTipo('');
   };
 
+  const voltarHome = () => {
+    navigate('/');
+  };
+
   if (!nickname) {
     return (
-      <div className="quiz-container">
-        <div className="error-card">
-          <div className="error-icon">⚠️</div>
+      <div className={`quiz-app ${isDark ? 'theme-dark' : 'theme-light'}`}>
+        <div className="quiz-error">
+          <div className="quiz-error-icon">⚠️</div>
           <h2>Nickname não definido</h2>
           <p>Volte para a página inicial e digite seu nickname.</p>
-          <button className="btn-primary" onClick={() => navigate('/')}>Voltar</button>
+          <button className="quiz-btn-primary" onClick={voltarHome}>Voltar</button>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="quiz-container">
-      <div className="quiz-header">
-        <button className="btn-back" onClick={() => navigate('/')}>← Voltar</button>
-        <h1>🧠 Quiz Solo</h1>
-        <div className="nickname-badge">👤 {nickname}</div>
-      </div>
+    <div className={`quiz-app ${isDark ? 'theme-dark' : 'theme-light'}`}>
+      {/* Header */}
+      <header className="quiz-header">
+        <div className="quiz-header-content">
+          <button className="quiz-btn-back" onClick={voltarHome}>
+            <span className="btn-back-icon">←</span>
+            <span>Voltar</span>
+          </button>
+          <h1 className="quiz-title">
+            <span className="quiz-title-icon">🧠</span>
+            <span>Quiz Solo</span>
+          </h1>
+          <div className="quiz-header-right">
+            <button className="quiz-theme-toggle" onClick={toggleTheme}>
+              {isDark ? '☀️' : '🌙'}
+            </button>
+            <div className="quiz-user-badge">
+              <span className="quiz-user-icon">👤</span>
+              <span className="quiz-user-name">{nickname}</span>
+            </div>
+          </div>
+        </div>
+      </header>
 
+      {/* Seleção de níveis */}
       {!jogoIniciado && !jogoFinalizado && (
-        <div className="niveis-container">
-          <h2>Escolha seu nível</h2>
-          <div className="cards-grid">
-            <div className="nivel-card facil" onClick={() => selecionarNivel('facil')}>
-              <div className="nivel-icon">🌱</div>
-              <h3>Fácil</h3>
-              <p>Perguntas • 15s</p>
-              <span className="badge">+100 pts</span>
-            </div>
-            <div className="nivel-card medio" onClick={() => selecionarNivel('medio')}>
-              <div className="nivel-icon">⚡</div>
-              <h3>Médio</h3>
-              <p>Perguntas • 12s</p>
-              <span className="badge">+250 pts</span>
-            </div>
-            <div className="nivel-card dificil" onClick={() => selecionarNivel('dificil')}>
-              <div className="nivel-icon">🔥</div>
-              <h3>Difícil</h3>
-              <p>Perguntas • 10s</p>
-              <span className="badge">+500 pts</span>
-            </div>
-            <div className="nivel-card impossivel" onClick={() => selecionarNivel('impossivel')}>
-              <div className="nivel-icon">💀</div>
-              <h3>Impossível</h3>
-              <p>Perguntas • 8s</p>
-              <span className="badge">+1000 pts</span>
+        <div className="quiz-niveis">
+          <div className="quiz-niveis-content">
+            <h2 className="quiz-niveis-title">Escolha seu nível</h2>
+            <div className="quiz-niveis-grid">
+              <div className="quiz-nivel-card facil" onClick={() => selecionarNivel('facil')}>
+                <div className="quiz-nivel-icon">🌱</div>
+                <h3>Fácil</h3>
+                <p>10 segundos por pergunta</p>
+                <span className="quiz-nivel-badge">+100 pts</span>
+              </div>
+              <div className="quiz-nivel-card medio" onClick={() => selecionarNivel('medio')}>
+                <div className="quiz-nivel-icon">⚡</div>
+                <h3>Médio</h3>
+                <p>15 segundos por pergunta</p>
+                <span className="quiz-nivel-badge">+250 pts</span>
+              </div>
+              <div className="quiz-nivel-card dificil" onClick={() => selecionarNivel('dificil')}>
+                <div className="quiz-nivel-icon">🔥</div>
+                <h3>Difícil</h3>
+                <p>25 segundos por pergunta</p>
+                <span className="quiz-nivel-badge">+500 pts</span>
+              </div>
+              <div className="quiz-nivel-card impossivel" onClick={() => selecionarNivel('impossivel')}>
+                <div className="quiz-nivel-icon">💀</div>
+                <h3>Impossível</h3>
+                <p>40 segundos por pergunta</p>
+                <span className="quiz-nivel-badge">+1000 pts</span>
+              </div>
             </div>
           </div>
         </div>
       )}
 
+      {/* Jogo */}
       {jogoIniciado && perguntaAtual && (
         <div className="quiz-game">
-          <div className="status-bar">
-            <div className="vidas">
-              {[...Array(3)].map((_, i) => (
-                <span key={i} className={i < vidas ? 'vida ativa' : 'vida'}>❤️</span>
+          <div className="quiz-game-content">
+            {/* Status Bar */}
+            <div className="quiz-status">
+              <div className="quiz-vidas">
+                {[...Array(3)].map((_, i) => (
+                  <span key={i} className={i < vidas ? 'vida-ativa' : 'vida-inativa'}>❤️</span>
+                ))}
+              </div>
+              <div className="quiz-pontuacao">
+                <span className="quiz-pontuacao-icon">🏆</span>
+                <span className="quiz-pontuacao-valor">{pontuacao} pts</span>
+              </div>
+              <div className="quiz-sequencia">
+                {sequencia > 0 && (
+                  <span className="quiz-sequencia-text">🔥 {sequencia} acerto{sequencia !== 1 ? 's' : ''} seguido{sequencia !== 1 ? 's' : ''}</span>
+                )}
+              </div>
+            </div>
+
+            {/* Timer */}
+            <div className="quiz-timer">
+              <div className={`quiz-timer-circle ${tempoRestante <= 3 ? 'danger' : ''}`}>
+                <span>{tempoRestante}</span>
+              </div>
+            </div>
+
+            {/* Nível e Tempo */}
+            <div className="quiz-info-bar">
+              <span className="quiz-info-nivel">🎯 {nivelSelecionado}</span>
+              <span className="quiz-info-tempo">⏱️ {getTempoPorNivel(nivelSelecionado)}s</span>
+            </div>
+
+            {/* Categoria */}
+            <div className="quiz-categoria">
+              <span>{perguntaAtual.categoria}</span>
+            </div>
+
+            {/* Pergunta */}
+            <div className="quiz-pergunta">
+              <h2>{perguntaAtual.texto}</h2>
+            </div>
+
+            {/* Opções */}
+            <div className="quiz-opcoes">
+              {perguntaAtual.opcoes.map((opcao, idx) => (
+                <button
+                  key={idx}
+                  className={`quiz-opcao ${respondeu ? 'disabled' : ''}`}
+                  onClick={() => responder(idx)}
+                  disabled={respondeu}
+                >
+                  <span className="quiz-opcao-letra">{String.fromCharCode(65 + idx)}</span>
+                  <span className="quiz-opcao-texto">{opcao}</span>
+                </button>
               ))}
             </div>
-            <div className="pontuacao">🏆 {pontuacao} pts</div>
-            <div className="sequencia">
-              {sequencia > 0 && <span>🔥 {sequencia} acerto{sequencia !== 1 ? 's' : ''} seguido{sequencia !== 1 ? 's' : ''}</span>}
-            </div>
+
+            {/* Feedback */}
+            {feedback && (
+              <div className={`quiz-feedback ${feedbackTipo}`}>
+                {feedback}
+              </div>
+            )}
           </div>
-
-          <div className="timer">
-            <div className={`timer-circle ${tempoRestante <= 3 ? 'danger' : ''}`}>
-              <span>{tempoRestante}</span>
-            </div>
-          </div>
-
-          <div className="categoria-tag">{perguntaAtual.categoria}</div>
-
-          <div className="pergunta-card">
-            <h2>{perguntaAtual.texto}</h2>
-          </div>
-
-          <div className="opcoes-grid">
-            {perguntaAtual.opcoes.map((opcao, idx) => (
-              <button
-                key={idx}
-                className={`opcao-btn ${respondeu ? 'disabled' : ''}`}
-                onClick={() => responder(idx)}
-                disabled={respondeu}
-              >
-                <span className="opcao-letra">{String.fromCharCode(65 + idx)}</span>
-                <span className="opcao-texto">{opcao}</span>
-              </button>
-            ))}
-          </div>
-
-          {feedback && (
-            <div className={`feedback ${feedbackTipo}`}>
-              {feedback}
-            </div>
-          )}
         </div>
       )}
 
+      {/* Resultado */}
       {jogoFinalizado && (
-        <div className="resultado-container">
-          <div className="trofeu">🏆</div>
-          <h2>Quiz Finalizado!</h2>
-          <div className="resultado-stats">
-            <div className="resultado-pontos">{pontuacao} pontos</div>
-            <div className="resultado-acertos">✅ Acertos: {acertos}</div>
-            <div className="resultado-erros">❌ Erros: {erros}</div>
-            <div className="resultado-nivel">🎯 Nível: {nivelSelecionado}</div>
+        <div className="quiz-resultado">
+          <div className="quiz-resultado-content">
+            <div className="quiz-resultado-trofeu">🏆</div>
+            <h2>Quiz Finalizado!</h2>
+            <div className="quiz-resultado-stats">
+              <div className="quiz-resultado-pontos">{pontuacao} pontos</div>
+              <div className="quiz-resultado-acertos">✅ Acertos: {acertos}</div>
+              <div className="quiz-resultado-erros">❌ Erros: {erros}</div>
+              <div className="quiz-resultado-nivel">🎯 Nível: {nivelSelecionado}</div>
+              {sequencia > 0 && (
+                <div className="quiz-resultado-sequencia">🔥 Melhor sequência: {sequencia}</div>
+              )}
+            </div>
+            <button className="quiz-btn-primary" onClick={reiniciar}>Jogar Novamente</button>
+            <button className="quiz-btn-secondary" onClick={voltarHome}>Voltar ao Início</button>
           </div>
-          <button className="btn-primary" onClick={reiniciar}>Jogar Novamente</button>
-          <button className="btn-secondary" onClick={() => navigate('/')}>Voltar ao Início</button>
         </div>
       )}
     </div>

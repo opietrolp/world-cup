@@ -1,22 +1,7 @@
 [
     {
         "id": 1,
-        "texto": "Qual seleção tem mais títulos mundiais?",
-        "opcoes": [
-            "Alemanha",
-            "Itália",
-            "Argentina",
-            "Brasil"
-        ],
-        "respostaCorreta": 3,
-        "categoria": "⚽ Futebol",
-        "nivel": "facil",
-        "explicacao": "O Brasil tem 5 títulos mundiais (1958, 1962, 1970, 1994, 2002)!",
-        "tempo": 15
-    },
-    {
-        "id": 2,
-        "texto": "Quantas seleções participam da Copa do Mundo de 2026?",
+        "texto": "Quantas seleções participarão da Copa do Mundo de 2026, que será sediada por Estados Unidos, México e Canadá?",
         "opcoes": [
             "32",
             "36",
@@ -26,267 +11,147 @@
         "respostaCorreta": 2,
         "categoria": "📊 Matemática",
         "nivel": "facil",
-        "explicacao": "A partir de 2026, a Copa terá 48 seleções (antes eram 32).",
-        "tempo": 15
+        "explicacao": "A FIFA expandiu a Copa para 48 seleções a partir de 2026.",
+        "tempo": 20
+    },
+    {
+        "id": 2,
+        "texto": "O Brasil possui 5 títulos da Copa do Mundo, enquanto a Argentina possui 3. Quantos títulos o Brasil tem a mais que a Argentina?",
+        "opcoes": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "5 - 3 = 2. O Brasil tem 2 títulos a mais.",
+        "tempo": 10
     },
     {
         "id": 3,
-        "texto": "Quem é o maior artilheiro da história das Copas do Mundo?",
+        "texto": "Uma partida de futebol da Copa do Mundo tem dois tempos de 45 minutos cada. Quantos minutos totais de jogo são disputados sem contar os acréscimos?",
         "opcoes": [
-            "Pelé",
-            "Ronaldo",
-            "Miroslav Klose",
-            "Marta"
+            "80",
+            "85",
+            "90",
+            "95"
         ],
         "respostaCorreta": 2,
-        "categoria": "⚽ Futebol",
+        "categoria": "📊 Matemática",
         "nivel": "facil",
-        "explicacao": "Miroslav Klose tem 16 gols em Copas (2002-2014). Pelé tem 12, Ronaldo 15.",
-        "tempo": 15
+        "explicacao": "45 + 45 = 90 minutos.",
+        "tempo": 10
     },
     {
         "id": 4,
-        "texto": "Qual destes é um jogador brasileiro?",
+        "texto": "Na Copa de 2022, Neymar marcou 2 gols contra a Croácia e 1 gol contra a Coreia do Sul. Quantos gols Neymar marcou nesses dois jogos?",
         "opcoes": [
-            "Messi",
-            "Cristiano Ronaldo",
-            "Neymar",
-            "Mbappé"
+            "2",
+            "3",
+            "4",
+            "5"
         ],
-        "respostaCorreta": 2,
-        "categoria": "⚽ Futebol",
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
         "nivel": "facil",
-        "explicacao": "Neymar é brasileiro, os outros são argentino, português e francês.",
-        "tempo": 15
+        "explicacao": "2 + 1 = 3 gols.",
+        "tempo": 10
     },
     {
         "id": 5,
-        "texto": "Qual país sediará a Copa 2026 junto com EUA e México?",
+        "texto": "Em uma Copa do Mundo com 32 seleções, 16 são eliminadas na fase de grupos. Quantas seleções avançam para as oitavas de final?",
         "opcoes": [
-            "Brasil",
-            "Canadá",
-            "Argentina",
-            "Inglaterra"
+            "12",
+            "14",
+            "16",
+            "18"
         ],
-        "respostaCorreta": 1,
-        "categoria": "⚽ Futebol",
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
         "nivel": "facil",
-        "explicacao": "Canadá, Estados Unidos e México sediarão a Copa do Mundo de 2026.",
-        "tempo": 15
+        "explicacao": "32 - 16 = 16 seleções avançam.",
+        "tempo": 10
     },
     {
         "id": 6,
-        "texto": "Em uma Copa com 48 seleções divididas em 16 grupos de 3, quantas seleções passam para o mata-mata?",
+        "texto": "O Maracanã, palco da final de 2014, tem capacidade para 78.000 torcedores. Se 50.000 já estão no estádio, quantos lugares ainda estão vazios?",
         "opcoes": [
-            "16",
-            "24",
-            "32",
-            "48"
+            "26.000",
+            "27.000",
+            "28.000",
+            "29.000"
         ],
         "respostaCorreta": 2,
         "categoria": "📊 Matemática",
         "nivel": "facil",
-        "explicacao": "Os 2 primeiros de cada grupo avançam: 16 grupos × 2 = 32 seleções.",
-        "tempo": 15
+        "explicacao": "78.000 - 50.000 = 28.000 lugares vazios.",
+        "tempo": 12
     },
     {
         "id": 7,
-        "texto": "Qual seleção ganhou a Copa do Mundo de 2018?",
+        "texto": "Ronaldo Fenômeno marcou 15 gols em Copas do Mundo, enquanto Pelé marcou 12. Quantos gols Ronaldo fez a mais que o Rei do Futebol?",
         "opcoes": [
-            "França",
-            "Croácia",
-            "Bélgica",
-            "Inglaterra"
+            "2",
+            "3",
+            "4",
+            "5"
         ],
-        "respostaCorreta": 0,
-        "categoria": "⚽ Futebol",
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
         "nivel": "facil",
-        "explicacao": "A França venceu a Croácia na final de 2018 por 4x2.",
-        "tempo": 15
+        "explicacao": "15 - 12 = 3 gols a mais.",
+        "tempo": 10
     },
     {
         "id": 8,
-        "texto": "Quanto é 15% de 200?",
+        "texto": "Em uma partida de futebol, cada time coloca 11 jogadores em campo. Quantos jogadores estão em campo no total durante uma partida oficial?",
         "opcoes": [
             "20",
-            "25",
-            "30",
-            "35"
+            "21",
+            "22",
+            "23"
         ],
         "respostaCorreta": 2,
         "categoria": "📊 Matemática",
-        "nivel": "medio",
-        "explicacao": "15% de 200 = 30 (200 × 0,15)",
-        "tempo": 12
+        "nivel": "facil",
+        "explicacao": "11 + 11 = 22 jogadores.",
+        "tempo": 8
     },
     {
         "id": 9,
-        "texto": "Quem foi o artilheiro da Copa do Mundo de 2014?",
+        "texto": "Um ingresso para a final da Copa do Mundo custa R$ 200. Se um torcedor comprar 3 ingressos, quanto ele vai gastar?",
         "opcoes": [
-            "Messi",
-            "Müller",
-            "James Rodríguez",
-            "Neymar"
+            "R$ 400",
+            "R$ 500",
+            "R$ 600",
+            "R$ 700"
         ],
         "respostaCorreta": 2,
-        "categoria": "⚽ Futebol",
-        "nivel": "medio",
-        "explicacao": "James Rodríguez fez 6 gols na Copa de 2014.",
-        "tempo": 12
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "200 × 3 = R$ 600.",
+        "tempo": 10
     },
     {
         "id": 10,
-        "texto": "Qual é a raiz quadrada de 144?",
+        "texto": "Lionel Messi já ganhou 8 Bolas de Ouro e Cristiano Ronaldo ganhou 5. Quantas Bolas de Ouro os dois craques têm juntos?",
         "opcoes": [
-            "10",
             "11",
             "12",
-            "13"
+            "13",
+            "14"
         ],
         "respostaCorreta": 2,
         "categoria": "📊 Matemática",
-        "nivel": "medio",
-        "explicacao": "√144 = 12, pois 12 × 12 = 144.",
-        "tempo": 12
+        "nivel": "facil",
+        "explicacao": "8 + 5 = 13 Bolas de Ouro.",
+        "tempo": 10
     },
     {
         "id": 11,
-        "texto": "Qual seleção é conhecida como 'Laranja Mecânica'?",
-        "opcoes": [
-            "Espanha",
-            "Holanda",
-            "Portugal",
-            "Bélgica"
-        ],
-        "respostaCorreta": 1,
-        "categoria": "⚽ Futebol",
-        "nivel": "medio",
-        "explicacao": "A Holanda ficou conhecida pelo futebol ofensivo nos anos 70.",
-        "tempo": 12
-    },
-    {
-        "id": 12,
-        "texto": "Quantos minutos tem 2 horas e 30 minutos?",
-        "opcoes": [
-            "120",
-            "130",
-            "140",
-            "150"
-        ],
-        "respostaCorreta": 3,
-        "categoria": "📊 Matemática",
-        "nivel": "medio",
-        "explicacao": "2 horas = 120 minutos + 30 minutos = 150 minutos.",
-        "tempo": 12
-    },
-    {
-        "id": 13,
-        "texto": "Qual jogador tem mais Copas do Mundo disputadas?",
-        "opcoes": [
-            "Cafu",
-            "Messi",
-            "Maradona",
-            "Pelé"
-        ],
-        "respostaCorreta": 0,
-        "categoria": "⚽ Futebol",
-        "nivel": "dificil",
-        "explicacao": "Cafu disputou 4 Copas (1994,1998,2002,2006).",
-        "tempo": 10
-    },
-    {
-        "id": 14,
-        "texto": "Qual é a raiz quadrada de 1024?",
-        "opcoes": [
-            "30",
-            "31",
-            "32",
-            "33"
-        ],
-        "respostaCorreta": 2,
-        "categoria": "📊 Matemática",
-        "nivel": "dificil",
-        "explicacao": "32² = 1024.",
-        "tempo": 10
-    },
-    {
-        "id": 15,
-        "texto": "Quem foi o artilheiro da Copa de 1970?",
-        "opcoes": [
-            "Pelé",
-            "Jairzinho",
-            "Gerd Müller",
-            "Rivelino"
-        ],
-        "respostaCorreta": 2,
-        "categoria": "⚽ Futebol",
-        "nivel": "dificil",
-        "explicacao": "Gerd Müller fez 10 gols na Copa de 1970.",
-        "tempo": 10
-    },
-    {
-        "id": 16,
-        "texto": "Quanto é (8 + 4) × 3?",
-        "opcoes": [
-            "24",
-            "30",
-            "36",
-            "42"
-        ],
-        "respostaCorreta": 2,
-        "categoria": "📊 Matemática",
-        "nivel": "dificil",
-        "explicacao": "(8+4)=12, 12×3=36.",
-        "tempo": 10
-    },
-    {
-        "id": 17,
-        "texto": "Quem foi o capitão da França na final de 1998?",
-        "opcoes": [
-            "Zidane",
-            "Deschamps",
-            "Thuram",
-            "Blanc"
-        ],
-        "respostaCorreta": 1,
-        "categoria": "⚽ Futebol",
-        "nivel": "impossivel",
-        "explicacao": "Didier Deschamps foi capitão da França em 1998.",
-        "tempo": 8
-    },
-    {
-        "id": 18,
-        "texto": "Qual é 7! (fatorial de 7)?",
-        "opcoes": [
-            "5040",
-            "720",
-            "40320",
-            "362880"
-        ],
-        "respostaCorreta": 0,
-        "categoria": "📊 Matemática",
-        "nivel": "impossivel",
-        "explicacao": "7! = 7×6×5×4×3×2×1 = 5040.",
-        "tempo": 8
-    },
-    {
-        "id": 19,
-        "texto": "Qual foi o placar do Maracanazo (final de 1950)?",
-        "opcoes": [
-            "1x0",
-            "2x1",
-            "3x2",
-            "2x0"
-        ],
-        "respostaCorreta": 1,
-        "categoria": "⚽ Futebol",
-        "nivel": "impossivel",
-        "explicacao": "Uruguai 2 x 1 Brasil - uma das maiores zebras da história!",
-        "tempo": 8
-    },
-    {
-        "id": 20,
-        "texto": "Qual é a raiz cúbica de 512?",
+        "texto": "O Brasil conquistou a Copa do Mundo em 1994 nos Estados Unidos e em 2002 na Coreia/Japão. Quantos anos se passaram entre essas duas conquistas?",
         "opcoes": [
             "6",
             "7",
@@ -295,8 +160,4643 @@
         ],
         "respostaCorreta": 2,
         "categoria": "📊 Matemática",
-        "nivel": "impossivel",
-        "explicacao": "8³ = 8×8×8 = 512.",
+        "nivel": "facil",
+        "explicacao": "2002 - 1994 = 8 anos.",
+        "tempo": 12
+    },
+    {
+        "id": 12,
+        "texto": "Em um estádio com 60.000 torcedores durante a Copa, 30% estão torcendo para a seleção brasileira. Quantos torcedores estão apoiando o Brasil?",
+        "opcoes": [
+            "15.000",
+            "16.000",
+            "17.000",
+            "18.000"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "60.000 × 30% = 18.000 torcedores.",
+        "tempo": 12
+    },
+    {
+        "id": 13,
+        "texto": "O goleiro da seleção defendeu 2 pênaltis no jogo contra a Croácia e 2 pênaltis contra a Coreia do Sul. Quantos pênaltis ele defendeu no total nesses dois jogos?",
+        "opcoes": [
+            "3",
+            "4",
+            "5",
+            "6"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "2 + 2 = 4 pênaltis defendidos.",
+        "tempo": 10
+    },
+    {
+        "id": 14,
+        "texto": "Uma bola oficial da Copa do Mundo custa R$ 80. Se um time tem R$ 500 para comprar bolas de treino, quantas bolas ele pode comprar?",
+        "opcoes": [
+            "5",
+            "6",
+            "7",
+            "8"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "500 ÷ 80 = 6,25 → 6 bolas completas.",
+        "tempo": 12
+    },
+    {
+        "id": 15,
+        "texto": "A primeira Copa do Mundo foi realizada em 1930, no Uruguai. Quantos anos se passaram até a Copa de 2022, no Catar?",
+        "opcoes": [
+            "90",
+            "91",
+            "92",
+            "93"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "2022 - 1930 = 92 anos.",
+        "tempo": 15
+    },
+    {
+        "id": 16,
+        "texto": "Na final da Copa de 2022, a Argentina marcou 3 gols no primeiro tempo e 1 gol no segundo tempo. Quantos gols a Argentina marcou no total?",
+        "opcoes": [
+            "3",
+            "4",
+            "5",
+            "6"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "3 + 1 = 4 gols.",
         "tempo": 8
+    },
+    {
+        "id": 17,
+        "texto": "A Alemanha tem 4 títulos da Copa do Mundo, a Itália tem 4 e a Argentina tem 3. Quantos títulos esses três países têm somados?",
+        "opcoes": [
+            "10",
+            "11",
+            "12",
+            "13"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "4 + 4 + 3 = 11 títulos.",
+        "tempo": 10
+    },
+    {
+        "id": 18,
+        "texto": "Um jogador de futebol corre em média 10 quilômetros por partida na Copa. Se ele jogar 3 partidas, quantos quilômetros ele terá percorrido?",
+        "opcoes": [
+            "20 km",
+            "25 km",
+            "30 km",
+            "35 km"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "10 × 3 = 30 km.",
+        "tempo": 10
+    },
+    {
+        "id": 19,
+        "texto": "O intervalo de uma partida de futebol dura 15 minutos. Se um time joga 3 partidas, quantos minutos de intervalo ele terá no total?",
+        "opcoes": [
+            "35",
+            "40",
+            "45",
+            "50"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "15 × 3 = 45 minutos.",
+        "tempo": 10
+    },
+    {
+        "id": 20,
+        "texto": "Na seleção brasileira, 80% dos 20 jogadores convocados são destros. Quantos jogadores destros foram convocados?",
+        "opcoes": [
+            "14",
+            "15",
+            "16",
+            "17"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "20 × 80% = 16 jogadores.",
+        "tempo": 12
+    },
+    {
+        "id": 21,
+        "texto": "Na Copa do Mundo, cada grupo é formado por 4 seleções. Se são 8 grupos no total, quantas seleções participam da primeira fase?",
+        "opcoes": [
+            "28",
+            "30",
+            "32",
+            "34"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "4 × 8 = 32 seleções.",
+        "tempo": 10
+    },
+    {
+        "id": 22,
+        "texto": "A marca do pênalti fica a 11 metros do gol. Se a FIFA resolvesse aumentar essa distância em 2 metros, qual seria a nova distância?",
+        "opcoes": [
+            "12 m",
+            "13 m",
+            "14 m",
+            "15 m"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "11 + 2 = 13 metros.",
+        "tempo": 8
+    },
+    {
+        "id": 23,
+        "texto": "O Brasil jogou 7 partidas na Copa de 2002 e venceu todas, conquistando o penta. Se tivesse perdido 2 jogos, quantas vitórias teria?",
+        "opcoes": [
+            "3",
+            "4",
+            "5",
+            "6"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "7 - 2 = 5 vitórias.",
+        "tempo": 10
+    },
+    {
+        "id": 24,
+        "texto": "Uma camisa oficial da seleção brasileira custa R$ 350. Em uma promoção, ela tem 20% de desconto. Qual o valor do desconto em reais?",
+        "opcoes": [
+            "R$ 50",
+            "R$ 60",
+            "R$ 70",
+            "R$ 80"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "350 × 20% = R$ 70 de desconto.",
+        "tempo": 12
+    },
+    {
+        "id": 25,
+        "texto": "Zinédine Zidane marcou 1 gol na final de 1998 (França) e 2 gols na final de 2006 (Itália). Quantos gols Zidane marcou em finais de Copa?",
+        "opcoes": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "1 + 2 = 3 gols.",
+        "tempo": 10
+    },
+    {
+        "id": 26,
+        "texto": "A bola oficial da Copa tem 32 gomos (hexágonos e pentágonos). Se 20 gomos são brancos, quantos gomos são pretos?",
+        "opcoes": [
+            "10",
+            "11",
+            "12",
+            "13"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "32 - 20 = 12 gomos pretos.",
+        "tempo": 10
+    },
+    {
+        "id": 27,
+        "texto": "O Estádio do Maracanã tem 4 setores iguais, e cada setor tem capacidade para 12.000 torcedores. Qual a capacidade total do estádio?",
+        "opcoes": [
+            "44.000",
+            "46.000",
+            "48.000",
+            "50.000"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "12.000 × 4 = 48.000 lugares.",
+        "tempo": 10
+    },
+    {
+        "id": 28,
+        "texto": "Pelé disputou 4 Copas do Mundo: 1958, 1962, 1966 e 1970. Quantas Copas do Mundo Pelé jogou?",
+        "opcoes": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "Pelé disputou 4 Copas.",
+        "tempo": 8
+    },
+    {
+        "id": 29,
+        "texto": "Em um time de futebol, 5 jogadores têm mais de 30 anos. Isso representa 25% do elenco. Quantos jogadores tem o time completo?",
+        "opcoes": [
+            "18",
+            "19",
+            "20",
+            "21"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "5 ÷ 25% = 20 jogadores.",
+        "tempo": 12
+    },
+    {
+        "id": 30,
+        "texto": "A Copa do Mundo de 2026 terá 48 seleções. Se 16 seleções já estão classificadas, quantas vagas ainda estão em disputa?",
+        "opcoes": [
+            "30",
+            "31",
+            "32",
+            "33"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "48 - 16 = 32 vagas restantes.",
+        "tempo": 10
+    },
+    {
+        "id": 31,
+        "texto": "Marta é a maior artilheira da história das Copas Femininas, com 17 gols. Se ela marcou 8 gols em uma edição, quantos marcou nas outras edições?",
+        "opcoes": [
+            "7",
+            "8",
+            "9",
+            "10"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "17 - 8 = 9 gols.",
+        "tempo": 10
+    },
+    {
+        "id": 32,
+        "texto": "Um ingresso para a arquibancada do estádio custa R$ 100. Se um torcedor compra 4 ingressos e paga R$ 350, qual foi o desconto total que ele recebeu?",
+        "opcoes": [
+            "R$ 30",
+            "R$ 40",
+            "R$ 50",
+            "R$ 60"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "4 × 100 = 400 - 350 = R$ 50 de desconto.",
+        "tempo": 15
+    },
+    {
+        "id": 33,
+        "texto": "Em uma partida de Copa do Mundo, foram marcadas 22 faltas. Se 12 faltas foram cometidas pelo time A, quantas faltas o time B cometeu?",
+        "opcoes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "22 - 12 = 10 faltas.",
+        "tempo": 8
+    },
+    {
+        "id": 34,
+        "texto": "O árbitro deu 5 minutos de acréscimo no primeiro tempo e 6 minutos no segundo tempo. Quantos minutos de acréscimo houve no total?",
+        "opcoes": [
+            "9",
+            "10",
+            "11",
+            "12"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "5 + 6 = 11 minutos.",
+        "tempo": 8
+    },
+    {
+        "id": 35,
+        "texto": "A seleção brasileira convocou 26 jogadores para a Copa. Se 10 jogadores são atacantes, quantos jogadores atuam em outras posições?",
+        "opcoes": [
+            "14",
+            "15",
+            "16",
+            "17"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "26 - 10 = 16 jogadores.",
+        "tempo": 10
+    },
+    {
+        "id": 36,
+        "texto": "Um uniforme de goleiro da seleção custa R$ 250. Se o torcedor pagar à vista, ele ganha 10% de desconto. Qual o valor do desconto em reais?",
+        "opcoes": [
+            "R$ 20",
+            "R$ 25",
+            "R$ 30",
+            "R$ 35"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "250 × 10% = R$ 25 de desconto.",
+        "tempo": 10
+    },
+    {
+        "id": 37,
+        "texto": "O Mineirão, estádio da Copa de 2014, tem 62.000 lugares. Se 70% dos lugares estão ocupados, quantas pessoas estão assistindo ao jogo?",
+        "opcoes": [
+            "40.400",
+            "41.400",
+            "42.400",
+            "43.400"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "62.000 × 70% = 43.400 pessoas.",
+        "tempo": 12
+    },
+    {
+        "id": 38,
+        "texto": "Um jogador da seleção treina 3 horas por dia durante 5 dias na semana. Quantas horas ele treina por semana?",
+        "opcoes": [
+            "12",
+            "13",
+            "14",
+            "15"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "3 × 5 = 15 horas.",
+        "tempo": 10
+    },
+    {
+        "id": 39,
+        "texto": "Cada bola oficial da Copa pesa aproximadamente 430 gramas. Se uma academia comprar 4 bolas, qual será o peso total em quilogramas?",
+        "opcoes": [
+            "1,61 kg",
+            "1,71 kg",
+            "1,72 kg",
+            "1,82 kg"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "430 × 4 = 1720g = 1,72 kg.",
+        "tempo": 12
+    },
+    {
+        "id": 40,
+        "texto": "Na semifinal da Copa de 2014, a Alemanha venceu o Brasil por 7 a 1. Qual foi a diferença de gols nessa partida histórica?",
+        "opcoes": [
+            "4",
+            "5",
+            "6",
+            "7"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "7 - 1 = 6 gols de diferença.",
+        "tempo": 8
+    },
+    {
+        "id": 41,
+        "texto": "Cada time tem direito a 3 substituições durante uma partida da Copa. Em 4 partidas, quantas substituições um time pode fazer no total?",
+        "opcoes": [
+            "8",
+            "10",
+            "11",
+            "12"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "3 × 4 = 12 substituições.",
+        "tempo": 10
+    },
+    {
+        "id": 42,
+        "texto": "Um jogador de futebol ganha R$ 15.000 por mês. Quanto ele ganha em 6 meses de trabalho?",
+        "opcoes": [
+            "R$ 75.000",
+            "R$ 80.000",
+            "R$ 85.000",
+            "R$ 90.000"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "15.000 × 6 = R$ 90.000.",
+        "tempo": 10
+    },
+    {
+        "id": 43,
+        "texto": "A Copa do Mundo de 2022 teve 64 partidas. Se já foram jogadas 40 partidas, quantas partidas ainda restam para serem disputadas?",
+        "opcoes": [
+            "22",
+            "23",
+            "24",
+            "25"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "64 - 40 = 24 partidas.",
+        "tempo": 10
+    },
+    {
+        "id": 44,
+        "texto": "Em uma cobrança de pênalti na Copa, a bola pode atingir 100 km/h. Se o jogador chutar com o dobro da potência, qual seria a velocidade da bola?",
+        "opcoes": [
+            "150 km/h",
+            "200 km/h",
+            "250 km/h",
+            "300 km/h"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "100 × 2 = 200 km/h.",
+        "tempo": 8
+    },
+    {
+        "id": 45,
+        "texto": "O Estádio Nacional de Brasília tem 3 andares: no primeiro cabem 20.000, no segundo 18.000 e no terceiro 15.000 pessoas. Qual a capacidade total?",
+        "opcoes": [
+            "51.000",
+            "52.000",
+            "53.000",
+            "54.000"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "20.000 + 18.000 + 15.000 = 53.000 lugares.",
+        "tempo": 12
+    },
+    {
+        "id": 46,
+        "texto": "Um time de futebol tem 35% de aproveitamento em 20 jogos disputados na temporada. Quantas partidas esse time venceu?",
+        "opcoes": [
+            "5",
+            "6",
+            "7",
+            "8"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "20 × 35% = 7 vitórias.",
+        "tempo": 12
+    },
+    {
+        "id": 47,
+        "texto": "A taça da Copa do Mundo pesa 6,175 kg. Se a FIFA mandasse fazer 3 réplicas idênticas, qual seria o peso total das três taças?",
+        "opcoes": [
+            "16,525 kg",
+            "17,525 kg",
+            "18,525 kg",
+            "19,525 kg"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "6,175 × 3 = 18,525 kg.",
+        "tempo": 12
+    },
+    {
+        "id": 48,
+        "texto": "O campo de futebol oficial tem 105 metros de comprimento e 68 metros de largura. Qual é o perímetro total desse campo?",
+        "opcoes": [
+            "336 m",
+            "346 m",
+            "356 m",
+            "366 m"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "2 × (105 + 68) = 346 metros.",
+        "tempo": 15
+    },
+    {
+        "id": 49,
+        "texto": "Em um campeonato, 12 jogadores marcaram 1 gol cada e 5 jogadores marcaram 2 gols cada. Quantos gols foram marcados no total?",
+        "opcoes": [
+            "20",
+            "21",
+            "22",
+            "23"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "12×1 + 5×2 = 12+10 = 22 gols.",
+        "tempo": 12
+    },
+    {
+        "id": 50,
+        "texto": "A transmissão ao vivo de um jogo da Copa dura 2 horas e 15 minutos. Quantos minutos no total dura essa transmissão?",
+        "opcoes": [
+            "125",
+            "130",
+            "135",
+            "140"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "facil",
+        "explicacao": "2×60 + 15 = 120 + 15 = 135 minutos.",
+        "tempo": 10
+    },
+    {
+        "id": 301,
+        "texto": "Em uma Copa com 32 seleções divididas em 8 grupos de 4, cada time enfrenta os outros 3 uma vez. Quantas partidas são disputadas no total na fase de grupos?",
+        "opcoes": [
+            "44",
+            "46",
+            "48",
+            "50"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "Cada grupo: 4×3÷2 = 6 jogos. 8 grupos × 6 = 48 partidas.",
+        "tempo": 15
+    },
+    {
+        "id": 302,
+        "texto": "O Brasil conquistou 5 títulos mundiais e a Alemanha 4. Quantos por cento a mais o Brasil tem de títulos em relação à Alemanha?",
+        "opcoes": [
+            "15%",
+            "20%",
+            "25%",
+            "30%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "(5-4)÷4 = 25% a mais.",
+        "tempo": 15
+    },
+    {
+        "id": 303,
+        "texto": "Messi tem 8 Bolas de Ouro e Cristiano Ronaldo tem 5. Qual a diferença percentual entre eles em favor de Messi?",
+        "opcoes": [
+            "40%",
+            "50%",
+            "60%",
+            "70%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "(8-5)÷5 = 60%.",
+        "tempo": 15
+    },
+    {
+        "id": 304,
+        "texto": "Na final da Copa de 2022, a renda total foi de R$ 5.000.000. Se o ingresso médio custou R$ 250, quantos torcedores estavam presentes no estádio?",
+        "opcoes": [
+            "18.000",
+            "19.000",
+            "20.000",
+            "21.000"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "5.000.000 ÷ 250 = 20.000 torcedores.",
+        "tempo": 15
+    },
+    {
+        "id": 305,
+        "texto": "Ronaldo Fenômeno marcou 15 gols em Copas, mas Miroslav Klose detém o recorde com 16 gols. Qual a diferença percentual de Klose em relação a Ronaldo?",
+        "opcoes": [
+            "5,7%",
+            "6,7%",
+            "7,7%",
+            "8,7%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "(16-15)÷15 = 6,7%.",
+        "tempo": 20
+    },
+    {
+        "id": 306,
+        "texto": "Um jogador tem 80% de aproveitamento em cobranças de pênalti. Qual a probabilidade dele converter dois pênaltis consecutivos?",
+        "opcoes": [
+            "60%",
+            "64%",
+            "68%",
+            "72%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "0,80 × 0,80 = 0,64 = 64%.",
+        "tempo": 15
+    },
+    {
+        "id": 307,
+        "texto": "O Maracanã tem 60.000 lugares com 75% de ocupação. Desses ocupantes, 10% são crianças que pagam meia-entrada. Quantos pagam o valor inteiro?",
+        "opcoes": [
+            "38.500",
+            "39.500",
+            "40.500",
+            "41.500"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "60.000 × 75% = 45.000. 45.000 × 90% = 40.500.",
+        "tempo": 20
+    },
+    {
+        "id": 308,
+        "texto": "O gol de futebol tem 7,32 metros de largura por 2,44 metros de altura. Qual é a área da baliza (gol)?",
+        "opcoes": [
+            "15,8 m²",
+            "16,8 m²",
+            "17,8 m²",
+            "18,8 m²"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "7,32 × 2,44 = 17,86 m².",
+        "tempo": 15
+    },
+    {
+        "id": 309,
+        "texto": "Em um campeonato com 120 gols marcados, 25% foram de cabeça. Quantos gols foram marcados com a cabeça?",
+        "opcoes": [
+            "25",
+            "28",
+            "30",
+            "32"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "120 × 25% = 30 gols.",
+        "tempo": 12
+    },
+    {
+        "id": 310,
+        "texto": "A seleção brasileira convocou 26 jogadores com média de idade de 26 anos. Qual é a soma total das idades de todos os jogadores?",
+        "opcoes": [
+            "656",
+            "666",
+            "676",
+            "686"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "26 × 26 = 676 anos.",
+        "tempo": 15
+    },
+    {
+        "id": 311,
+        "texto": "Em uma temporada, um time venceu 60% dos 12 jogos em casa e 40% dos 8 jogos fora. Quantas vitórias o time conquistou no total?",
+        "opcoes": [
+            "9,2",
+            "10,2",
+            "11,2",
+            "12,2"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "(12×60%) + (8×40%) = 7,2 + 3,2 = 10,4 vitórias.",
+        "tempo": 20
+    },
+    {
+        "id": 312,
+        "texto": "O salário de um jogador aumentou 15% em 2023 e depois mais 10% em 2024. Qual foi o aumento acumulado nesses dois anos?",
+        "opcoes": [
+            "25,5%",
+            "26,5%",
+            "27,5%",
+            "28,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "1,15 × 1,10 = 1,265 → 26,5%.",
+        "tempo": 15
+    },
+    {
+        "id": 313,
+        "texto": "O Estádio do Morumbi tem 50.000 lugares. Na final do campeonato, havia 42.500 pessoas. Qual a taxa de ocupação do estádio?",
+        "opcoes": [
+            "83%",
+            "84%",
+            "85%",
+            "86%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "42.500 ÷ 50.000 = 85%.",
+        "tempo": 12
+    },
+    {
+        "id": 314,
+        "texto": "O travessão do gol está a 2,44 metros de altura. Um jogador de 1,85 metros quer encostar no travessão. Quantos centímetros faltam para ele alcançar?",
+        "opcoes": [
+            "55 cm",
+            "56 cm",
+            "58 cm",
+            "59 cm"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "2,44 - 1,85 = 0,59m = 59cm.",
+        "tempo": 12
+    },
+    {
+        "id": 315,
+        "texto": "Em um jogo de 90 minutos, o time A teve 55% de posse de bola. Quantos minutos ele ficou com a bola?",
+        "opcoes": [
+            "47,5",
+            "48,5",
+            "49,5",
+            "50,5"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "90 × 55% = 49,5 minutos.",
+        "tempo": 12
+    },
+    {
+        "id": 316,
+        "texto": "Um jogador corre 11 quilômetros por partida. Quantos metros por minuto ele corre, considerando uma partida de 90 minutos?",
+        "opcoes": [
+            "112",
+            "122",
+            "132",
+            "142"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "11.000 ÷ 90 = 122,2 m/min.",
+        "tempo": 15
+    },
+    {
+        "id": 317,
+        "texto": "O Brasil tem 5 títulos em 21 Copas disputadas. Qual a probabilidade de sortear uma Copa do Mundo e ser uma que o Brasil foi campeão?",
+        "opcoes": [
+            "23,8%",
+            "24,8%",
+            "25,8%",
+            "26,8%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "5 ÷ 21 = 23,8%.",
+        "tempo": 15
+    },
+    {
+        "id": 318,
+        "texto": "A Argentina tem 3 títulos e o Uruguai tem 2. A Argentina tem quantos por cento a mais de títulos que o Uruguai?",
+        "opcoes": [
+            "40%",
+            "45%",
+            "50%",
+            "55%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "(3-2)÷2 = 50%.",
+        "tempo": 15
+    },
+    {
+        "id": 319,
+        "texto": "O estádio tem 4 setores com 15.000, 12.000, 18.000 e 10.000 lugares. Qual a média de lugares por setor?",
+        "opcoes": [
+            "13.750",
+            "13.850",
+            "13.950",
+            "14.050"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "(15+12+18+10)÷4 = 13,75 mil.",
+        "tempo": 15
+    },
+    {
+        "id": 320,
+        "texto": "A altura do gol (2,44m) representa quantos por cento da altura de um jogador de 1,83m?",
+        "opcoes": [
+            "128%",
+            "130%",
+            "132%",
+            "133,3%"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "2,44 ÷ 1,83 = 133,3%.",
+        "tempo": 15
+    },
+    {
+        "id": 321,
+        "texto": "Em um jogo, a probabilidade de um time vencer é 0,6, de empatar é 0,3. Qual a probabilidade do time vencer ou empatar?",
+        "opcoes": [
+            "0,7",
+            "0,8",
+            "0,9",
+            "1,0"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "0,6 + 0,3 = 0,9.",
+        "tempo": 10
+    },
+    {
+        "id": 322,
+        "texto": "Em uma viagem para a Copa, a mala pesa 430g com a bola e 250g cada chuteira. Qual o peso total de 1 bola + 2 chuteiras?",
+        "opcoes": [
+            "830 g",
+            "850 g",
+            "880 g",
+            "930 g"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "430 + 2×250 = 930g.",
+        "tempo": 12
+    },
+    {
+        "id": 323,
+        "texto": "Um atacante marcou 20 gols em 35 jogos na temporada. Qual a sua média de gols por jogo?",
+        "opcoes": [
+            "0,55",
+            "0,57",
+            "0,59",
+            "0,61"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "20÷35 = 0,571.",
+        "tempo": 12
+    },
+    {
+        "id": 324,
+        "texto": "No estádio, 10 lanchonetes vendem 200 hot-dogs cada, a R$ 12 por unidade. Qual a receita total com hot-dogs por jogo?",
+        "opcoes": [
+            "R$ 20.000",
+            "R$ 22.000",
+            "R$ 24.000",
+            "R$ 26.000"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "10×200×12 = R$ 24.000.",
+        "tempo": 15
+    },
+    {
+        "id": 325,
+        "texto": "Um time teve 50% de aproveitamento em 30 jogos. Quantas vitórias ele conquistou?",
+        "opcoes": [
+            "10",
+            "12",
+            "13",
+            "15"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "30 × 50% = 15 vitórias.",
+        "tempo": 15
+    },
+    {
+        "id": 326,
+        "texto": "18 jogadores têm menos de 25 anos. Isso representa 60% do elenco. Quantos jogadores tem o time completo?",
+        "opcoes": [
+            "28",
+            "29",
+            "30",
+            "31"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "18 ÷ 60% = 30 jogadores.",
+        "tempo": 15
+    },
+    {
+        "id": 327,
+        "texto": "Em 20 jogos, um time sofreu 15 gols. Qual a média de gols sofridos por jogo?",
+        "opcoes": [
+            "0,65",
+            "0,70",
+            "0,75",
+            "0,80"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "15 ÷ 20 = 0,75.",
+        "tempo": 12
+    },
+    {
+        "id": 328,
+        "texto": "Um jogador correu 100 metros em 11 segundos. Qual a sua velocidade média em km/h?",
+        "opcoes": [
+            "31,7",
+            "32,7",
+            "33,7",
+            "34,7"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "100÷11 = 9,09 m/s × 3,6 = 32,7 km/h.",
+        "tempo": 15
+    },
+    {
+        "id": 329,
+        "texto": "Se o salário mínimo é R$ 1.300 e o ingresso para a Copa custa 20% do salário, qual o valor do ingresso?",
+        "opcoes": [
+            "R$ 240",
+            "R$ 250",
+            "R$ 260",
+            "R$ 270"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "1.300 × 20% = R$ 260.",
+        "tempo": 12
+    },
+    {
+        "id": 330,
+        "texto": "A chance de chover no dia da final é 30%. Se chover, a chance de atraso é 40%. Qual a probabilidade de haver atraso na final?",
+        "opcoes": [
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "30% × 40% = 12%.",
+        "tempo": 15
+    },
+    {
+        "id": 331,
+        "texto": "Um estádio com 40.000 lugares teve 85% de ocupação na final. Quantos lugares ficaram vazios?",
+        "opcoes": [
+            "4.000",
+            "5.000",
+            "6.000",
+            "7.000"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "40.000 × 15% = 6.000.",
+        "tempo": 12
+    },
+    {
+        "id": 332,
+        "texto": "Neymar tem 79 gols em 128 jogos pela seleção. Qual a média de gols por jogo do camisa 10?",
+        "opcoes": [
+            "0,59",
+            "0,60",
+            "0,61",
+            "0,62"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "79÷128 = 0,617.",
+        "tempo": 12
+    },
+    {
+        "id": 333,
+        "texto": "Em uma Copa, a média de gols por jogo é 1,5. Quantos gols são esperados em 10 jogos?",
+        "opcoes": [
+            "13",
+            "14",
+            "15",
+            "16"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "1,5 × 10 = 15 gols.",
+        "tempo": 10
+    },
+    {
+        "id": 334,
+        "texto": "O campo de futebol tem 68 metros de largura. Quantos passos de 0,8 metros são necessários para atravessar o campo?",
+        "opcoes": [
+            "80",
+            "82",
+            "85",
+            "88"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "68 ÷ 0,8 = 85 passos.",
+        "tempo": 12
+    },
+    {
+        "id": 335,
+        "texto": "Um jogador corre 12 km em 90 minutos de jogo. Qual a sua velocidade média em m/s?",
+        "opcoes": [
+            "2,0",
+            "2,2",
+            "2,4",
+            "2,6"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "12.000 ÷ 5.400 = 2,22 m/s.",
+        "tempo": 15
+    },
+    {
+        "id": 336,
+        "texto": "Em uma pesquisa, 35% dos torcedores compram camisa, 45% compram boné e 15% compram ambos. Quantos por cento compram pelo menos um item?",
+        "opcoes": [
+            "55%",
+            "60%",
+            "65%",
+            "70%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "35+45-15 = 65%.",
+        "tempo": 15
+    },
+    {
+        "id": 337,
+        "texto": "A renda de um jogo foi R$ 1.200.000 com ingresso médio de R$ 150. Quantas pessoas pagaram para assistir ao jogo?",
+        "opcoes": [
+            "7.000",
+            "8.000",
+            "9.000",
+            "10.000"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "1.200.000 ÷ 150 = 8.000.",
+        "tempo": 15
+    },
+    {
+        "id": 338,
+        "texto": "O campo tem 7.140 m² e a grama custa R$ 15 por m². Qual o custo total para gramar o campo todo?",
+        "opcoes": [
+            "R$ 97.100",
+            "R$ 107.100",
+            "R$ 117.100",
+            "R$ 127.100"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "7.140 × 15 = R$ 107.100.",
+        "tempo": 15
+    },
+    {
+        "id": 339,
+        "texto": "A Argentina tem 15 títulos da Copa América e o Brasil tem 9. A Argentina tem quantos por cento a mais de títulos?",
+        "opcoes": [
+            "55,5%",
+            "60,5%",
+            "65,5%",
+            "66,7%"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "(15-9)÷9 = 66,7%.",
+        "tempo": 15
+    },
+    {
+        "id": 340,
+        "texto": "Se a transmissão do jogo começa às 16h e dura 2h15, a que horas termina?",
+        "opcoes": [
+            "18h15",
+            "18h30",
+            "18h45",
+            "19h00"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "16:00 + 2:15 = 18:15.",
+        "tempo": 10
+    },
+    {
+        "id": 341,
+        "texto": "Em um estádio, a razão entre torcedores do time A e B é 3:2. Se há 30.000 torcedores do time A, quantos torcedores do time B?",
+        "opcoes": [
+            "18.000",
+            "19.000",
+            "20.000",
+            "21.000"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "30.000÷3 = 10.000 × 2 = 20.000.",
+        "tempo": 12
+    },
+    {
+        "id": 342,
+        "texto": "5 jogadores marcaram 40% dos 60 gols do time. Quantos gols esses jogadores marcaram?",
+        "opcoes": [
+            "20",
+            "22",
+            "24",
+            "26"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "60 × 40% = 24 gols.",
+        "tempo": 12
+    },
+    {
+        "id": 343,
+        "texto": "Um estádio tem 20.000 cadeiras, 15.000 arquibancadas e 5.000 camarotes. Qual o percentual de camarotes?",
+        "opcoes": [
+            "10,5%",
+            "11,5%",
+            "12,5%",
+            "13,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "5.000 ÷ 40.000 = 12,5%.",
+        "tempo": 12
+    },
+    {
+        "id": 344,
+        "texto": "Uma bola de futebol pesa 430g seca. Quando molhada, ela pesa 860g. Qual o aumento percentual do peso?",
+        "opcoes": [
+            "80%",
+            "90%",
+            "100%",
+            "110%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "(860-430)÷430 = 100%.",
+        "tempo": 10
+    },
+    {
+        "id": 345,
+        "texto": "Um técnico tem 63 anos e quer se aposentar aos 70. Quantos anos faltam para ele se aposentar?",
+        "opcoes": [
+            "5",
+            "6",
+            "7",
+            "8"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "70 - 63 = 7 anos.",
+        "tempo": 10
+    },
+    {
+        "id": 346,
+        "texto": "Em média, um gol é marcado a cada 5 minutos em uma partida. Quantos gols são esperados em 90 minutos?",
+        "opcoes": [
+            "16",
+            "17",
+            "18",
+            "19"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "90 ÷ 5 = 18 gols.",
+        "tempo": 12
+    },
+    {
+        "id": 347,
+        "texto": "30% dos 26 jogadores da seleção são canhotos. Quantos jogadores são destros?",
+        "opcoes": [
+            "16",
+            "17",
+            "18",
+            "19"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "26 × 70% = 18,2 → 18.",
+        "tempo": 12
+    },
+    {
+        "id": 348,
+        "texto": "A renda total da Copa 2014 foi R$ 3,5 bilhões. O Brasil recebeu 25% desse valor. Quanto o Brasil recebeu?",
+        "opcoes": [
+            "R$ 750 mi",
+            "R$ 850 mi",
+            "R$ 875 mi",
+            "R$ 900 mi"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "3,5 × 25% = R$ 875 milhões.",
+        "tempo": 15
+    },
+    {
+        "id": 349,
+        "texto": "12% dos ingressos são VIP. Se 4.800 ingressos VIP foram vendidos, quantos ingressos foram vendidos no total?",
+        "opcoes": [
+            "35.000",
+            "38.000",
+            "40.000",
+            "42.000"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "4.800 ÷ 12% = 40.000.",
+        "tempo": 12
+    },
+    {
+        "id": 350,
+        "texto": "Em uma partida de 90 minutos, o tempo efetivo de jogo é 55 minutos. Quanto tempo é perdido com interrupções?",
+        "opcoes": [
+            "30 min",
+            "32 min",
+            "35 min",
+            "38 min"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "medio",
+        "explicacao": "90 - 55 = 35 minutos.",
+        "tempo": 12
+    },
+    {
+        "id": 601,
+        "texto": "Em uma Copa com 32 seleções, qual é a probabilidade de um time específico ganhar o título, considerando que todos têm a mesma chance e a fase de grupos tem 48 jogos?",
+        "opcoes": [
+            "1/16",
+            "1/32",
+            "1/64",
+            "1/128"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "Cada uma das 32 seleções tem 1/32 de chance.",
+        "tempo": 15
+    },
+    {
+        "id": 602,
+        "texto": "A probabilidade de um pênalti ser convertido é 75%. Em uma disputa de 5 pênaltis, qual a chance de um time converter exatamente 4?",
+        "opcoes": [
+            "35,5%",
+            "39,5%",
+            "40,5%",
+            "42,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "C5,4 × 0,75⁴ × 0,25 = 5 × 0,3164 × 0,25 = 39,55%.",
+        "tempo": 25
+    },
+    {
+        "id": 603,
+        "texto": "O Brasil tem 5 títulos em 22 Copas (incluindo 2026). Qual a probabilidade de o Brasil ganhar a próxima Copa, mantendo essa média?",
+        "opcoes": [
+            "20%",
+            "22,7%",
+            "25%",
+            "27,3%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "5 ÷ 22 = 22,7%.",
+        "tempo": 15
+    },
+    {
+        "id": 604,
+        "texto": "Em uma disputa de pênaltis, cada time bate 5 cobranças. Se a chance de acerto é 70%, qual a probabilidade de um time acertar todas as 5?",
+        "opcoes": [
+            "14,7%",
+            "16,8%",
+            "18,9%",
+            "20,1%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "0,70⁵ = 0,16807 = 16,8%.",
+        "tempo": 20
+    },
+    {
+        "id": 605,
+        "texto": "Um jogador tem 40% de chance de marcar um gol em cada jogo. Em 5 jogos, qual a chance de marcar em pelo menos 3 jogos?",
+        "opcoes": [
+            "23,0%",
+            "26,2%",
+            "29,4%",
+            "32,6%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "Soma das probabilidades de 3,4,5 gols (distribuição binomial).",
+        "tempo": 30
+    },
+    {
+        "id": 606,
+        "texto": "A média de gols por jogo em uma Copa é 2,5. Qual a probabilidade de um jogo terminar 0-0 (distribuição de Poisson)?",
+        "opcoes": [
+            "6,5%",
+            "7,5%",
+            "8,2%",
+            "9,2%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "P(0) = e⁻²'⁵ = 0,082 = 8,2%.",
+        "tempo": 25
+    },
+    {
+        "id": 607,
+        "texto": "Em um grupo de 4 seleções, cada uma com a mesma probabilidade de vencer, qual a chance de uma seleção específica terminar em 1º lugar?",
+        "opcoes": [
+            "1/4",
+            "1/6",
+            "1/8",
+            "1/12"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "1 em 4 = 25%.",
+        "tempo": 15
+    },
+    {
+        "id": 608,
+        "texto": "Um time precisa de 6 pontos em 3 jogos para se classificar. Quantas combinações de resultados (V, E, D) lhe garantem a classificação?",
+        "opcoes": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "6 pontos = 2 vitórias (2V+0E). Combinações: VVE, VEV, EVV.",
+        "tempo": 25
+    },
+    {
+        "id": 609,
+        "texto": "A chance de um time ganhar um jogo é 0,6. Em 4 jogos, qual a chance de vencer exatamente 2 jogos?",
+        "opcoes": [
+            "30,5%",
+            "32,5%",
+            "34,5%",
+            "36,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "C4,2 × 0,6² × 0,4² = 6 × 0,36 × 0,16 = 34,56%.",
+        "tempo": 25
+    },
+    {
+        "id": 610,
+        "texto": "Em uma fase de grupos com 4 times, quantas combinações de classificação (1º e 2º lugares) são possíveis?",
+        "opcoes": [
+            "6",
+            "8",
+            "10",
+            "12"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "4 × 3 = 12 combinações.",
+        "tempo": 20
+    },
+    {
+        "id": 611,
+        "texto": "A probabilidade de um goleiro defender um pênalti é 0,3. Em 5 pênaltis, qual a chance de defender exatamente 3?",
+        "opcoes": [
+            "12,5%",
+            "13,2%",
+            "14,1%",
+            "15,2%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "C5,3 × 0,3³ × 0,7² = 10 × 0,027 × 0,49 = 13,23%.",
+        "tempo": 25
+    },
+    {
+        "id": 612,
+        "texto": "Em uma Copa de 48 seleções (2026), 16 grupos de 3, com os 2 melhores passando. Quantas seleções avançam?",
+        "opcoes": [
+            "16",
+            "24",
+            "32",
+            "48"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "16 grupos × 2 = 32 seleções.",
+        "tempo": 15
+    },
+    {
+        "id": 613,
+        "texto": "O campo tem 105m × 68m. Qual a área em metros quadrados?",
+        "opcoes": [
+            "6.800",
+            "7.000",
+            "7.140",
+            "7.280"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "105 × 68 = 7.140 m².",
+        "tempo": 15
+    },
+    {
+        "id": 614,
+        "texto": "A probabilidade de um time marcar um gol em uma finalização é 0,12. Se ele finaliza 15 vezes, quantos gols esperados?",
+        "opcoes": [
+            "1,5",
+            "1,6",
+            "1,7",
+            "1,8"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "15 × 0,12 = 1,8 gols.",
+        "tempo": 20
+    },
+    {
+        "id": 615,
+        "texto": "Em uma Copa, a probabilidade de um jogo terminar empatado é 0,25. Em 4 jogos, qual a chance de todos terminarem empatados?",
+        "opcoes": [
+            "0,39%",
+            "0,79%",
+            "1,19%",
+            "1,59%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "0,25⁴ = 0,0039 = 0,39%.",
+        "tempo": 20
+    },
+    {
+        "id": 616,
+        "texto": "O Brasil tem 5 títulos. Qual a probabilidade de vencer uma Copa, considerando que 50% dos títulos foram na América do Sul e 50% na Europa?",
+        "opcoes": [
+            "20%",
+            "25%",
+            "30%",
+            "35%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "5 títulos em 25 Copas = 20%.",
+        "tempo": 15
+    },
+    {
+        "id": 617,
+        "texto": "Um atacante tem 0,45 gols por jogo. Em 30 jogos, qual o total esperado de gols?",
+        "opcoes": [
+            "12,5",
+            "13,5",
+            "14,5",
+            "15,5"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "30 × 0,45 = 13,5 gols.",
+        "tempo": 15
+    },
+    {
+        "id": 618,
+        "texto": "A chance de um escanteio resultar em gol é 3%. Em 50 escanteios, qual o número esperado de gols?",
+        "opcoes": [
+            "1",
+            "1,5",
+            "2",
+            "2,5"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "50 × 3% = 1,5 gol.",
+        "tempo": 15
+    },
+    {
+        "id": 619,
+        "texto": "Em um campeonato com 20 times, cada um joga contra todos os outros duas vezes (ida e volta). Quantas partidas são disputadas?",
+        "opcoes": [
+            "380",
+            "400",
+            "420",
+            "440"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "20×19 = 380 partidas.",
+        "tempo": 20
+    },
+    {
+        "id": 620,
+        "texto": "A probabilidade de um time virar um jogo depois de estar perdendo é 0,15. Qual a chance de virar 2 jogos seguidos?",
+        "opcoes": [
+            "1,25%",
+            "2,25%",
+            "3,25%",
+            "4,25%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "dificil",
+        "explicacao": "0,15² = 0,0225 = 2,25%.",
+        "tempo": 20
+    },
+    {
+        "id": 901,
+        "texto": "Em uma Copa com 48 seleções (2026), 16 grupos de 3 seleções cada. Se cada seleção joga contra as outras 2 uma vez, quantas partidas são disputadas na fase de grupos?",
+        "opcoes": [
+            "24",
+            "36",
+            "48",
+            "64"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Cada grupo: 3 jogos (3×2÷2). 16 grupos × 3 = 48 jogos.",
+        "tempo": 15
+    },
+    {
+        "id": 902,
+        "texto": "A probabilidade de um jogador marcar um gol de falta é 5%. Em 10 faltas, qual a chance de marcar exatamente 2 gols?",
+        "opcoes": [
+            "7,5%",
+            "8,5%",
+            "9,5%",
+            "10,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C10,2 × 0,05² × 0,95⁸ = 45 × 0,0025 × 0,6634 = 7,46%.",
+        "tempo": 30
+    },
+    {
+        "id": 903,
+        "texto": "O Brasil tem 5 títulos em 22 Copas. Qual a probabilidade de vencer 3 das próximas 5 Copas?",
+        "opcoes": [
+            "0,5%",
+            "1,2%",
+            "2,3%",
+            "3,4%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C5,3 × 0,227³ × 0,773² = 10 × 0,0117 × 0,597 = 6,98%.",
+        "tempo": 35
+    },
+    {
+        "id": 904,
+        "texto": "Em uma fase de grupos com 4 times, cada um com a mesma chance de vencer, qual a probabilidade de um time específico passar em 1º lugar E outro time específico em 2º?",
+        "opcoes": [
+            "1/6",
+            "1/8",
+            "1/10",
+            "1/12"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1/4 × 1/3 = 1/12.",
+        "tempo": 25
+    },
+    {
+        "id": 905,
+        "texto": "A média de gols em uma Copa é 2,7. Qual a probabilidade de um jogo ter exatamente 4 gols (Poisson)?",
+        "opcoes": [
+            "12,5%",
+            "13,5%",
+            "14,5%",
+            "15,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(4) = e⁻²'⁷ × 2,7⁴ / 24 = 0,0672 × 53,14 / 24 = 14,86%.",
+        "tempo": 30
+    },
+    {
+        "id": 906,
+        "texto": "Em uma Copa de 32 seleções, quantas partidas são necessárias para decidir o campeão considerando a fase de grupos (48 jogos) + mata-mata?",
+        "opcoes": [
+            "48",
+            "56",
+            "64",
+            "72"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "48 (grupos) + 16 (oitavas) + 8 (quartas) + 4 (semis) + 2 (final+3º) = 78?",
+        "tempo": 30
+    },
+    {
+        "id": 907,
+        "texto": "A probabilidade de um time não sofrer gols é 0,3 por jogo. Em 3 jogos, qual a chance de não sofrer gols em todos?",
+        "opcoes": [
+            "2,7%",
+            "5,4%",
+            "8,1%",
+            "10,8%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,3³ = 0,027 = 2,7%.",
+        "tempo": 20
+    },
+    {
+        "id": 908,
+        "texto": "Em uma disputa de pênaltis com 5 cobranças cada, qual a probabilidade de empatar em 5 a 5, considerando 70% de acerto?",
+        "opcoes": [
+            "12,5%",
+            "14,8%",
+            "16,2%",
+            "18,4%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C5,5 × 0,7⁵ × 0,3⁰ = 16,8%.",
+        "tempo": 30
+    },
+    {
+        "id": 909,
+        "texto": "A chance de um time ganhar a Copa é 1/32. Qual a chance de ganhar 2 das próximas 3 Copas?",
+        "opcoes": [
+            "0,009%",
+            "0,029%",
+            "0,049%",
+            "0,069%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C3,2 × (1/32)² × (31/32)¹ = 3 × 0,000976 × 0,969 = 0,00284 = 0,284%.",
+        "tempo": 35
+    },
+    {
+        "id": 910,
+        "texto": "Em uma partida, a probabilidade de um jogador receber cartão amarelo é 0,15. Em 10 jogos, qual a chance de receber exatamente 2 cartões?",
+        "opcoes": [
+            "25,9%",
+            "27,9%",
+            "29,9%",
+            "31,9%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C10,2 × 0,15² × 0,85⁸ = 45 × 0,0225 × 0,2725 = 27,5%.",
+        "tempo": 30
+    },
+    {
+        "id": 911,
+        "texto": "Em uma Copa com 48 seleções, 16 grupos de 3, com os 2 melhores avançando. Quantas seleções são eliminadas na fase de grupos?",
+        "opcoes": [
+            "8",
+            "12",
+            "16",
+            "24"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "48 - 32 = 16 seleções.",
+        "tempo": 15
+    },
+    {
+        "id": 912,
+        "texto": "A probabilidade de um time marcar em um jogo é 0,75. Em 4 jogos, qual a chance de marcar em todos?",
+        "opcoes": [
+            "31,6%",
+            "32,6%",
+            "33,6%",
+            "34,6%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,75⁴ = 0,3164 = 31,64%.",
+        "tempo": 20
+    },
+    {
+        "id": 913,
+        "texto": "O salário de um jogador é R$ 2.000.000. Ele paga 27,5% de IR e 11% de INSS. Qual o total de impostos pagos?",
+        "opcoes": [
+            "R$ 630.000",
+            "R$ 650.000",
+            "R$ 700.000",
+            "R$ 770.000"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "2.000.000 × 38,5% = R$ 770.000.",
+        "tempo": 20
+    },
+    {
+        "id": 914,
+        "texto": "Em uma final, o time A tem 45% de chance de vencer nos 90 minutos, 30% na prorrogação e 25% nos pênaltis. Qual a chance total de vencer?",
+        "opcoes": [
+            "45%",
+            "55%",
+            "75%",
+            "100%"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "A soma é 100% (cenários excludentes).",
+        "tempo": 20
+    },
+    {
+        "id": 915,
+        "texto": "A probabilidade de um jogador fazer um hat-trick é 0,05. Em 100 jogos, qual o número esperado de hat-tricks?",
+        "opcoes": [
+            "3",
+            "4",
+            "5",
+            "6"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "100 × 0,05 = 5 hat-tricks.",
+        "tempo": 15
+    },
+    {
+        "id": 916,
+        "texto": "Em uma Copa de 32 seleções, cada seleção tem 26 jogadores. Qual o total de jogadores na Copa?",
+        "opcoes": [
+            "728",
+            "800",
+            "832",
+            "864"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "32 × 26 = 832.",
+        "tempo": 12
+    },
+    {
+        "id": 917,
+        "texto": "A probabilidade de um pênalti ser defendido é 25%. Em 4 pênaltis, qual a chance de defender 3 ou mais?",
+        "opcoes": [
+            "2,5%",
+            "3,5%",
+            "4,5%",
+            "5,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C4,3 × 0,25³ × 0,75 + C4,4 × 0,25⁴ = 0,0469 = 4,69%.",
+        "tempo": 30
+    },
+    {
+        "id": 918,
+        "texto": "Em uma Copa, a média de cartões por jogo é 4,5. Qual a probabilidade de um jogo ter exatamente 6 cartões (Poisson)?",
+        "opcoes": [
+            "12,8%",
+            "13,8%",
+            "14,8%",
+            "15,8%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(6) = e⁻⁴'⁵ × 4,5⁶ / 720 = 0,0111 × 8303,76 / 720 = 12,8%.",
+        "tempo": 30
+    },
+    {
+        "id": 919,
+        "texto": "Um jogador tem 80% de acerto em passes. Em 50 passes, qual a chance de errar exatamente 10 passes?",
+        "opcoes": [
+            "5,6%",
+            "6,6%",
+            "7,6%",
+            "8,6%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C50,10 × 0,8⁴⁰ × 0,2¹⁰ ≈ 5,6%.",
+        "tempo": 35
+    },
+    {
+        "id": 920,
+        "texto": "Em uma Copa com 64 jogos, qual a probabilidade de um time específico jogar a final, considerando que ele tem 60% de chance em cada jogo?",
+        "opcoes": [
+            "5,6%",
+            "7,6%",
+            "9,6%",
+            "11,6%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,6⁴ (oitavas a final) = 0,1296 = 12,96%.",
+        "tempo": 25
+    },
+    {
+        "id": 921,
+        "texto": "Em uma Copa com 48 seleções (2026), a fase de grupos tem 16 grupos de 3. Se cada seleção joga 2 jogos na fase de grupos, quantas partidas são disputadas no total nesta fase?",
+        "opcoes": [
+            "32",
+            "48",
+            "64",
+            "96"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Cada grupo: 3 jogos (3×2÷2). 16 grupos × 3 = 48 partidas.",
+        "tempo": 15
+    },
+    {
+        "id": 922,
+        "texto": "A probabilidade de um time vencer um jogo é 0,55. Em 3 jogos, qual a chance de vencer exatamente 2?",
+        "opcoes": [
+            "30,8%",
+            "32,8%",
+            "34,8%",
+            "36,8%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C3,2 × 0,55² × 0,45 = 3 × 0,3025 × 0,45 = 40,84%.",
+        "tempo": 25
+    },
+    {
+        "id": 923,
+        "texto": "O Brasil tem 5 títulos em 22 Copas. Qual a probabilidade de vencer exatamente 2 das próximas 4 Copas?",
+        "opcoes": [
+            "4,5%",
+            "6,5%",
+            "8,5%",
+            "10,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C4,2 × 0,227² × 0,773² = 6 × 0,0515 × 0,597 = 18,45%.",
+        "tempo": 35
+    },
+    {
+        "id": 924,
+        "texto": "Em uma partida, a probabilidade de um jogador receber cartão vermelho é 0,05. Em 20 jogos, qual a chance de receber exatamente 2 cartões vermelhos?",
+        "opcoes": [
+            "18,5%",
+            "20,5%",
+            "22,5%",
+            "24,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C20,2 × 0,05² × 0,95¹⁸ = 190 × 0,0025 × 0,397 = 18,86%.",
+        "tempo": 30
+    },
+    {
+        "id": 925,
+        "texto": "Em uma final de Copa, a probabilidade de vitória do time A é 60%. Qual a chance do time B vencer a final?",
+        "opcoes": [
+            "20%",
+            "30%",
+            "40%",
+            "50%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,60 = 0,40 = 40%.",
+        "tempo": 10
+    },
+    {
+        "id": 926,
+        "texto": "Em uma Copa, a média de faltas por jogo é 25. Qual a probabilidade de um jogo ter menos de 20 faltas (distribuição normal, desvio 5)?",
+        "opcoes": [
+            "12,5%",
+            "14,5%",
+            "15,9%",
+            "17,9%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Z = (20-25)÷5 = -1 → área = 15,87%.",
+        "tempo": 30
+    },
+    {
+        "id": 927,
+        "texto": "Um jogador tem 0,8 gols por jogo. Em 10 jogos, qual a chance de marcar mais de 8 gols?",
+        "opcoes": [
+            "3,2%",
+            "5,2%",
+            "7,2%",
+            "9,2%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Soma das probabilidades de 9 e 10 (Poisson).",
+        "tempo": 30
+    },
+    {
+        "id": 928,
+        "texto": "Em uma Copa com 64 jogos, a média de gols é 2,5. Qual a probabilidade de um jogo ter exatamente 5 gols?",
+        "opcoes": [
+            "6,5%",
+            "7,5%",
+            "8,5%",
+            "9,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(5) = e⁻²'⁵ × 2,5⁵ / 120 = 0,0821 × 97,66 / 120 = 6,68%.",
+        "tempo": 30
+    },
+    {
+        "id": 929,
+        "texto": "Em uma disputa de pênaltis com 5 cobranças, a chance de acerto é 80%. Qual a probabilidade de acertar 4 ou 5 pênaltis?",
+        "opcoes": [
+            "63,2%",
+            "65,2%",
+            "67,2%",
+            "69,2%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C5,4 × 0,8⁴ × 0,2 + C5,5 × 0,8⁵ = 40,96% + 32,77% = 73,73%.",
+        "tempo": 25
+    },
+    {
+        "id": 930,
+        "texto": "A probabilidade de um time marcar um gol em uma finalização é 0,10. Se ele finaliza 30 vezes, quantos gols esperados?",
+        "opcoes": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "30 × 0,10 = 3 gols.",
+        "tempo": 15
+    },
+    {
+        "id": 931,
+        "texto": "Em uma Copa de 32 seleções, quantos jogos são disputados no mata-mata (oitavas em diante) incluindo a final e a disputa de 3º lugar?",
+        "opcoes": [
+            "14",
+            "15",
+            "16",
+            "17"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "16+8+4+2+1 (final) +1 (3º) = 32?",
+        "tempo": 20
+    },
+    {
+        "id": 932,
+        "texto": "Em uma fase de grupos com 4 times, qual a probabilidade de um time específico passar em 1º lugar E outro específico em 2º, considerando que todos têm a mesma chance?",
+        "opcoes": [
+            "1/6",
+            "1/8",
+            "1/10",
+            "1/12"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1/4 × 1/3 = 1/12.",
+        "tempo": 25
+    },
+    {
+        "id": 933,
+        "texto": "A média de escanteios por jogo é 10. Qual a probabilidade de um jogo ter exatamente 12 escanteios (Poisson)?",
+        "opcoes": [
+            "8,8%",
+            "9,8%",
+            "10,8%",
+            "11,8%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(12) = e⁻¹⁰ × 10¹² / 479001600 ≈ 9,48%.",
+        "tempo": 30
+    },
+    {
+        "id": 934,
+        "texto": "Em uma Copa, a chance de um jogo terminar em empate é 25%. Em 8 jogos, qual a chance de exatamente 3 empates?",
+        "opcoes": [
+            "20,7%",
+            "22,7%",
+            "24,7%",
+            "26,7%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C8,3 × 0,25³ × 0,75⁵ = 56 × 0,0156 × 0,2373 = 20,7%.",
+        "tempo": 30
+    },
+    {
+        "id": 935,
+        "texto": "Um jogador tem 0,6 gols por jogo. Em 15 jogos, qual a chance de marcar 10 ou mais gols?",
+        "opcoes": [
+            "3,5%",
+            "5,5%",
+            "7,5%",
+            "9,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Soma das probabilidades de 10 a 15 (Poisson).",
+        "tempo": 35
+    },
+    {
+        "id": 936,
+        "texto": "Em uma Copa com 48 seleções, 16 grupos de 3. Quantas seleções se classificam para o mata-mata?",
+        "opcoes": [
+            "16",
+            "24",
+            "32",
+            "48"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "16 grupos × 2 = 32 seleções.",
+        "tempo": 15
+    },
+    {
+        "id": 937,
+        "texto": "A probabilidade de um goleiro defender 2 pênaltis seguidos é 9%. Qual a chance de defender um único pênalti?",
+        "opcoes": [
+            "20%",
+            "25%",
+            "30%",
+            "35%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Se p² = 0,09 → p = 0,30 = 30%.",
+        "tempo": 20
+    },
+    {
+        "id": 938,
+        "texto": "Em uma Copa, a média de gols por jogo é 3,0. Qual a probabilidade de um jogo ter 0 gols (Poisson)?",
+        "opcoes": [
+            "2,5%",
+            "4,98%",
+            "7,5%",
+            "9,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "e⁻³ = 0,0498 = 4,98%.",
+        "tempo": 20
+    },
+    {
+        "id": 939,
+        "texto": "A chance de um time ganhar um jogo é 0,7. Em 5 jogos, qual a chance de ganhar todos?",
+        "opcoes": [
+            "14,7%",
+            "16,8%",
+            "18,9%",
+            "20,1%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,7⁵ = 0,16807 = 16,8%.",
+        "tempo": 20
+    },
+    {
+        "id": 940,
+        "texto": "Em uma final, a probabilidade do time A vencer é 55% e do time B é 45%. Qual a chance de vitória do time A ou empate?",
+        "opcoes": [
+            "55%",
+            "60%",
+            "65%",
+            "70%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Não há empate em final (tem prorrogação/pênaltis).",
+        "tempo": 15
+    },
+    {
+        "id": 941,
+        "texto": "A probabilidade de um jogador marcar um gol é 0,25 por jogo. Em 8 jogos, qual a chance de marcar exatamente 2 gols?",
+        "opcoes": [
+            "28,5%",
+            "30,5%",
+            "32,5%",
+            "34,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C8,2 × 0,25² × 0,75⁶ = 28 × 0,0625 × 0,1780 = 31,1%.",
+        "tempo": 30
+    },
+    {
+        "id": 942,
+        "texto": "Em uma Copa com 32 seleções, cada seleção tem 26 jogadores. Qual a probabilidade de escolher um jogador aleatório e ele ser brasileiro?",
+        "opcoes": [
+            "3,1%",
+            "4,1%",
+            "5,1%",
+            "6,1%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "26 ÷ 832 = 3,125%.",
+        "tempo": 15
+    },
+    {
+        "id": 943,
+        "texto": "A probabilidade de um time fazer 3 gols em um jogo é 0,15 e 2 gols é 0,25. Qual a chance de fazer 2 ou 3 gols?",
+        "opcoes": [
+            "0,30",
+            "0,35",
+            "0,40",
+            "0,45"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,25 + 0,15 = 0,40.",
+        "tempo": 15
+    },
+    {
+        "id": 944,
+        "texto": "Em uma Copa, a chance de um time não perder um jogo é 0,8. Em 3 jogos, qual a chance de não perder nenhum?",
+        "opcoes": [
+            "51,2%",
+            "53,2%",
+            "55,2%",
+            "57,2%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,8³ = 0,512 = 51,2%.",
+        "tempo": 20
+    },
+    {
+        "id": 945,
+        "texto": "A média de gols sofridos de um goleiro é 1,8 por jogo. Em 10 jogos, quantos gols esperados?",
+        "opcoes": [
+            "16",
+            "17",
+            "18",
+            "19"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1,8 × 10 = 18 gols.",
+        "tempo": 15
+    },
+    {
+        "id": 946,
+        "texto": "Em uma Copa, a probabilidade de um jogo ter mais de 2,5 gols é 55%. Em 10 jogos, qual a chance de ter mais de 2,5 gols em exatamente 6?",
+        "opcoes": [
+            "20,5%",
+            "22,5%",
+            "24,5%",
+            "26,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C10,6 × 0,55⁶ × 0,45⁴ = 210 × 0,0277 × 0,0410 = 23,8%.",
+        "tempo": 30
+    },
+    {
+        "id": 947,
+        "texto": "Um jogador tem 0,5 gols por jogo. Em 20 jogos, qual o total esperado de gols?",
+        "opcoes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "20 × 0,5 = 10 gols.",
+        "tempo": 10
+    },
+    {
+        "id": 948,
+        "texto": "Em uma Copa de 48 seleções, quantas seleções são europeias se 40% das seleções são europeias?",
+        "opcoes": [
+            "16",
+            "18",
+            "19",
+            "20"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "48 × 40% = 19,2 → 19.",
+        "tempo": 15
+    },
+    {
+        "id": 949,
+        "texto": "A probabilidade de um time vencer em casa é 60% e fora é 40%. Em 12 jogos (6 em casa, 6 fora), quantas vitórias esperadas?",
+        "opcoes": [
+            "5,0",
+            "5,5",
+            "6,0",
+            "6,5"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "6×0,6 + 6×0,4 = 3,6 + 2,4 = 6,0.",
+        "tempo": 20
+    },
+    {
+        "id": 950,
+        "texto": "Em uma final, a chance de vitória nos pênaltis é 50%. Qual a chance de vencer uma disputa de pênaltis?",
+        "opcoes": [
+            "25%",
+            "50%",
+            "75%",
+            "100%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "50% de chance para cada time.",
+        "tempo": 10
+    },
+    {
+        "id": 951,
+        "texto": "A probabilidade de um jogador marcar um gol de pênalti é 75%. Em 6 pênaltis, qual a chance de marcar exatamente 5?",
+        "opcoes": [
+            "32,5%",
+            "34,5%",
+            "36,5%",
+            "38,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C6,5 × 0,75⁵ × 0,25 = 6 × 0,2373 × 0,25 = 35,6%.",
+        "tempo": 30
+    },
+    {
+        "id": 952,
+        "texto": "Em uma Copa, a média de gols por jogo é 2,3. Qual a probabilidade de um jogo terminar 1-1?",
+        "opcoes": [
+            "4,5%",
+            "5,5%",
+            "6,5%",
+            "7,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(1) × P(1) = 0,1003 × 0,1003 = 1,0%.",
+        "tempo": 35
+    },
+    {
+        "id": 953,
+        "texto": "A chance de um time fazer um gol nos primeiros 15 minutos é 0,2. Em 5 jogos, qual a chance de fazer gol nos primeiros 15 minutos em pelo menos 2 jogos?",
+        "opcoes": [
+            "26,3%",
+            "28,3%",
+            "30,3%",
+            "32,3%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - (0,8⁵ + 5×0,8⁴×0,2) = 26,27%.",
+        "tempo": 30
+    },
+    {
+        "id": 954,
+        "texto": "Em uma Copa de 32 seleções, qual a probabilidade de duas seleções específicas (ex: Brasil e Argentina) caírem no mesmo grupo?",
+        "opcoes": [
+            "1/7",
+            "1/8",
+            "3/31",
+            "1/4"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Probabilidade = 3/31 ≈ 9,68%.",
+        "tempo": 25
+    },
+    {
+        "id": 955,
+        "texto": "Um jogador tem 0,4 gols por jogo. Em 25 jogos, qual a chance de marcar 15 ou mais gols?",
+        "opcoes": [
+            "2,5%",
+            "3,5%",
+            "4,5%",
+            "5,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Soma das probabilidades de 15 a 25 (Poisson).",
+        "tempo": 35
+    },
+    {
+        "id": 956,
+        "texto": "Em uma Copa, a probabilidade de um jogo terminar 0-0 é 8%. Em 64 jogos, qual o número esperado de jogos 0-0?",
+        "opcoes": [
+            "3",
+            "4",
+            "5",
+            "6"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "64 × 8% = 5,12 → 5 jogos.",
+        "tempo": 15
+    },
+    {
+        "id": 957,
+        "texto": "A probabilidade de um time ganhar um jogo é 0,65. Em 4 jogos, qual a chance de ganhar todos?",
+        "opcoes": [
+            "15,8%",
+            "16,8%",
+            "17,8%",
+            "18,8%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,65⁴ = 0,1785 = 17,85%.",
+        "tempo": 20
+    },
+    {
+        "id": 958,
+        "texto": "Em uma final, a probabilidade do time A vencer é 55%. Qual a chance do time B vencer?",
+        "opcoes": [
+            "35%",
+            "40%",
+            "45%",
+            "50%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,55 = 0,45 = 45%.",
+        "tempo": 10
+    },
+    {
+        "id": 959,
+        "texto": "A média de faltas por jogo é 30. Qual a probabilidade de um jogo ter mais de 35 faltas (distribuição normal, desvio 5)?",
+        "opcoes": [
+            "12,5%",
+            "14,5%",
+            "15,9%",
+            "17,9%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Z = (35-30)÷5 = 1 → área = 15,87%.",
+        "tempo": 30
+    },
+    {
+        "id": 960,
+        "texto": "Em uma Copa, a chance de um jogo terminar empatado é 25%. Em 4 jogos, qual a chance de exatamente 1 empate?",
+        "opcoes": [
+            "38,2%",
+            "40,2%",
+            "42,2%",
+            "44,2%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C4,1 × 0,25 × 0,75³ = 4 × 0,25 × 0,4219 = 42,19%.",
+        "tempo": 25
+    },
+    {
+        "id": 961,
+        "texto": "O Brasil tem 5 títulos em 22 Copas. Qual a probabilidade de vencer a próxima Copa?",
+        "opcoes": [
+            "20%",
+            "22,7%",
+            "25%",
+            "27,3%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "5 ÷ 22 = 22,7%.",
+        "tempo": 15
+    },
+    {
+        "id": 962,
+        "texto": "Em uma disputa de pênaltis, a chance de marcar é 80%. Qual a probabilidade de marcar todos os 5 pênaltis?",
+        "opcoes": [
+            "29,8%",
+            "31,8%",
+            "32,8%",
+            "33,8%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,8⁵ = 0,32768 = 32,77%.",
+        "tempo": 20
+    },
+    {
+        "id": 963,
+        "texto": "A probabilidade de um jogador receber cartão amarelo é 0,20 por jogo. Em 10 jogos, qual a chance de receber exatamente 3 cartões?",
+        "opcoes": [
+            "20,1%",
+            "22,1%",
+            "24,1%",
+            "26,1%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C10,3 × 0,2³ × 0,8⁷ = 120 × 0,008 × 0,2097 = 20,13%.",
+        "tempo": 30
+    },
+    {
+        "id": 964,
+        "texto": "Em uma Copa, a média de gols por jogo é 2,8. Qual a probabilidade de um jogo ter 6 gols (Poisson)?",
+        "opcoes": [
+            "4,5%",
+            "5,5%",
+            "6,5%",
+            "7,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(6) = e⁻²'⁸ × 2,8⁶ / 720 = 0,0608 × 481,9 / 720 = 4,07%.",
+        "tempo": 30
+    },
+    {
+        "id": 965,
+        "texto": "Um time tem 40% de chance de ganhar um jogo. Em 3 jogos, qual a chance de ganhar pelo menos 2?",
+        "opcoes": [
+            "30,4%",
+            "32,4%",
+            "34,4%",
+            "36,4%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C3,2 × 0,4² × 0,6 + C3,3 × 0,4³ = 28,8% + 6,4% = 35,2%.",
+        "tempo": 25
+    },
+    {
+        "id": 966,
+        "texto": "Em uma Copa de 32 seleções, qual a probabilidade de uma seleção específica ganhar o título, considerando que todas têm a mesma chance?",
+        "opcoes": [
+            "1/16",
+            "1/32",
+            "1/64",
+            "1/128"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 em 32 = 1/32.",
+        "tempo": 10
+    },
+    {
+        "id": 967,
+        "texto": "A probabilidade de um time marcar um gol em uma finalização é 0,12. Em 20 finalizações, qual o total esperado de gols?",
+        "opcoes": [
+            "2,0",
+            "2,2",
+            "2,4",
+            "2,6"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "20 × 0,12 = 2,4 gols.",
+        "tempo": 15
+    },
+    {
+        "id": 968,
+        "texto": "Em uma final, a chance de vitória do time A é 60%. Se o time A não vencer, qual a chance de vitória do time B?",
+        "opcoes": [
+            "20%",
+            "30%",
+            "40%",
+            "50%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,60 = 0,40 = 40%.",
+        "tempo": 10
+    },
+    {
+        "id": 969,
+        "texto": "A média de escanteios por jogo é 8. Qual a probabilidade de um jogo ter exatamente 10 escanteios (Poisson)?",
+        "opcoes": [
+            "8,5%",
+            "9,5%",
+            "10,5%",
+            "11,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(10) = e⁻⁸ × 8¹⁰ / 3628800 = 0,000335 × 1073741824 / 3628800 = 9,91%.",
+        "tempo": 30
+    },
+    {
+        "id": 970,
+        "texto": "Em uma Copa, a probabilidade de um jogo ter mais de 3,5 gols é 40%. Em 10 jogos, qual a chance de ter mais de 3,5 gols em exatamente 4 jogos?",
+        "opcoes": [
+            "20,5%",
+            "22,5%",
+            "24,5%",
+            "26,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C10,4 × 0,4⁴ × 0,6⁶ = 210 × 0,0256 × 0,0467 = 25,1%.",
+        "tempo": 30
+    },
+    {
+        "id": 971,
+        "texto": "Um jogador tem 0,7 gols por jogo. Em 15 jogos, qual a chance de marcar 15 ou mais gols?",
+        "opcoes": [
+            "2,5%",
+            "3,5%",
+            "4,5%",
+            "5,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Soma das probabilidades de 15 (Poisson).",
+        "tempo": 35
+    },
+    {
+        "id": 972,
+        "texto": "Em uma Copa de 48 seleções, 60% são europeias. Quantas seleções não são europeias?",
+        "opcoes": [
+            "16",
+            "17",
+            "18",
+            "19"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "48 × 40% = 19,2 → 19.",
+        "tempo": 15
+    },
+    {
+        "id": 973,
+        "texto": "A chance de um time vencer um jogo é 0,55. Em 4 jogos, qual a chance de vencer exatamente 3?",
+        "opcoes": [
+            "28,5%",
+            "30,5%",
+            "32,5%",
+            "34,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C4,3 × 0,55³ × 0,45 = 4 × 0,1664 × 0,45 = 29,95%.",
+        "tempo": 25
+    },
+    {
+        "id": 974,
+        "texto": "Em uma final de Copa, a probabilidade do time A vencer é 58%. Qual a chance do time B vencer?",
+        "opcoes": [
+            "32%",
+            "38%",
+            "42%",
+            "48%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,58 = 0,42 = 42%.",
+        "tempo": 10
+    },
+    {
+        "id": 975,
+        "texto": "A média de faltas por jogo é 28. Qual a probabilidade de um jogo ter menos de 25 faltas (distribuição normal, desvio 4)?",
+        "opcoes": [
+            "18,5%",
+            "20,5%",
+            "22,5%",
+            "24,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Z = (25-28)÷4 = -0,75 → área = 22,66%.",
+        "tempo": 30
+    },
+    {
+        "id": 976,
+        "texto": "Em uma Copa, a chance de um jogo terminar 0-0 é 5%. Em 64 jogos, qual o número esperado de jogos 0-0?",
+        "opcoes": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "64 × 5% = 3,2 → 3 jogos.",
+        "tempo": 15
+    },
+    {
+        "id": 977,
+        "texto": "A probabilidade de um time ganhar um jogo é 0,75. Em 3 jogos, qual a chance de ganhar todos?",
+        "opcoes": [
+            "37,5%",
+            "40,5%",
+            "42,2%",
+            "44,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,75³ = 0,4219 = 42,19%.",
+        "tempo": 15
+    },
+    {
+        "id": 978,
+        "texto": "Em uma disputa de pênaltis, a chance de marcar é 85%. Qual a probabilidade de marcar todos os 5 pênaltis?",
+        "opcoes": [
+            "42,5%",
+            "44,4%",
+            "46,4%",
+            "48,4%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,85⁵ = 0,4437 = 44,37%.",
+        "tempo": 20
+    },
+    {
+        "id": 979,
+        "texto": "A probabilidade de um jogador receber cartão amarelo é 0,25 por jogo. Em 8 jogos, qual a chance de receber exatamente 2 cartões?",
+        "opcoes": [
+            "27,5%",
+            "29,5%",
+            "31,5%",
+            "33,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C8,2 × 0,25² × 0,75⁶ = 28 × 0,0625 × 0,1780 = 31,15%.",
+        "tempo": 30
+    },
+    {
+        "id": 980,
+        "texto": "Em uma Copa, a média de gols por jogo é 2,2. Qual a probabilidade de um jogo ter 4 gols (Poisson)?",
+        "opcoes": [
+            "10,5%",
+            "11,5%",
+            "12,5%",
+            "13,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(4) = e⁻²'² × 2,2⁴ / 24 = 0,1108 × 23,43 / 24 = 10,82%.",
+        "tempo": 30
+    },
+    {
+        "id": 981,
+        "texto": "Um time tem 35% de chance de ganhar um jogo. Em 6 jogos, qual a chance de ganhar exatamente 2?",
+        "opcoes": [
+            "28,5%",
+            "30,5%",
+            "32,5%",
+            "34,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C6,2 × 0,35² × 0,65⁴ = 15 × 0,1225 × 0,1785 = 32,8%.",
+        "tempo": 25
+    },
+    {
+        "id": 982,
+        "texto": "Em uma Copa de 32 seleções, qual a probabilidade de duas seleções específicas se enfrentarem na final?",
+        "opcoes": [
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Probabilidade ≈ 1/16.",
+        "tempo": 25
+    },
+    {
+        "id": 983,
+        "texto": "A probabilidade de um time marcar um gol em uma finalização é 0,08. Em 25 finalizações, qual o total esperado de gols?",
+        "opcoes": [
+            "1,5",
+            "1,8",
+            "2,0",
+            "2,2"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "25 × 0,08 = 2,0 gols.",
+        "tempo": 15
+    },
+    {
+        "id": 984,
+        "texto": "Em uma final, a chance de vitória do time A é 65%. Se o time A não vencer, qual a chance de vitória do time B?",
+        "opcoes": [
+            "25%",
+            "30%",
+            "35%",
+            "40%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,65 = 0,35 = 35%.",
+        "tempo": 10
+    },
+    {
+        "id": 985,
+        "texto": "A média de escanteios por jogo é 9. Qual a probabilidade de um jogo ter exatamente 11 escanteios (Poisson)?",
+        "opcoes": [
+            "6,5%",
+            "7,5%",
+            "8,5%",
+            "9,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(11) = e⁻⁹ × 9¹¹ / 39916800 = 8,5%.",
+        "tempo": 30
+    },
+    {
+        "id": 986,
+        "texto": "Em uma Copa, a probabilidade de um jogo ter mais de 2,5 gols é 60%. Em 8 jogos, qual a chance de ter mais de 2,5 gols em exatamente 5 jogos?",
+        "opcoes": [
+            "27,5%",
+            "29,5%",
+            "31,5%",
+            "33,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C8,5 × 0,6⁵ × 0,4³ = 56 × 0,0778 × 0,064 = 27,9%.",
+        "tempo": 30
+    },
+    {
+        "id": 987,
+        "texto": "Um jogador tem 0,65 gols por jogo. Em 20 jogos, qual a chance de marcar 20 ou mais gols?",
+        "opcoes": [
+            "1,5%",
+            "2,5%",
+            "3,5%",
+            "4,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Soma das probabilidades de 20 (Poisson).",
+        "tempo": 35
+    },
+    {
+        "id": 988,
+        "texto": "Em uma Copa de 48 seleções, 25% são sul-americanas. Quantas seleções sul-americanas participam?",
+        "opcoes": [
+            "10",
+            "11",
+            "12",
+            "13"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "48 × 25% = 12.",
+        "tempo": 12
+    },
+    {
+        "id": 989,
+        "texto": "A chance de um time vencer um jogo é 0,60. Em 5 jogos, qual a chance de vencer exatamente 4?",
+        "opcoes": [
+            "25,5%",
+            "26,5%",
+            "27,5%",
+            "28,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C5,4 × 0,6⁴ × 0,4 = 5 × 0,1296 × 0,4 = 25,92%.",
+        "tempo": 25
+    },
+    {
+        "id": 990,
+        "texto": "Em uma final de Copa, a probabilidade do time A vencer é 52%. Qual a chance do time B vencer?",
+        "opcoes": [
+            "38%",
+            "42%",
+            "48%",
+            "52%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,52 = 0,48 = 48%.",
+        "tempo": 10
+    },
+    {
+        "id": 991,
+        "texto": "A média de faltas por jogo é 32. Qual a probabilidade de um jogo ter mais de 38 faltas (distribuição normal, desvio 5)?",
+        "opcoes": [
+            "10,5%",
+            "11,5%",
+            "12,5%",
+            "13,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Z = (38-32)÷5 = 1,2 → área = 11,51%.",
+        "tempo": 30
+    },
+    {
+        "id": 992,
+        "texto": "Em uma Copa, a chance de um jogo terminar 0-0 é 6%. Em 64 jogos, qual o número esperado de jogos 0-0?",
+        "opcoes": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "64 × 6% = 3,84 → 4 jogos.",
+        "tempo": 15
+    },
+    {
+        "id": 993,
+        "texto": "A probabilidade de um time ganhar um jogo é 0,80. Em 3 jogos, qual a chance de ganhar todos?",
+        "opcoes": [
+            "48,0%",
+            "50,0%",
+            "51,2%",
+            "53,2%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,8³ = 0,512 = 51,2%.",
+        "tempo": 15
+    },
+    {
+        "id": 994,
+        "texto": "Em uma disputa de pênaltis, a chance de marcar é 90%. Qual a probabilidade de marcar todos os 5 pênaltis?",
+        "opcoes": [
+            "55,5%",
+            "57,5%",
+            "59,0%",
+            "61,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,9⁵ = 0,59049 = 59,05%.",
+        "tempo": 20
+    },
+    {
+        "id": 995,
+        "texto": "A probabilidade de um jogador receber cartão amarelo é 0,30 por jogo. Em 10 jogos, qual a chance de receber exatamente 4 cartões?",
+        "opcoes": [
+            "18,5%",
+            "19,5%",
+            "20,1%",
+            "21,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C10,4 × 0,3⁴ × 0,7⁶ = 210 × 0,0081 × 0,1176 = 20,0%.",
+        "tempo": 30
+    },
+    {
+        "id": 996,
+        "texto": "Em uma Copa, a média de gols por jogo é 3,5. Qual a probabilidade de um jogo ter 5 gols (Poisson)?",
+        "opcoes": [
+            "12,5%",
+            "13,5%",
+            "14,5%",
+            "15,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(5) = e⁻³'⁵ × 3,5⁵ / 120 = 0,0302 × 525,2 / 120 = 13,2%.",
+        "tempo": 30
+    },
+    {
+        "id": 997,
+        "texto": "Um time tem 45% de chance de ganhar um jogo. Em 6 jogos, qual a chance de ganhar exatamente 3?",
+        "opcoes": [
+            "30,5%",
+            "31,5%",
+            "32,5%",
+            "33,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C6,3 × 0,45³ × 0,55³ = 20 × 0,0911 × 0,1664 = 30,3%.",
+        "tempo": 25
+    },
+    {
+        "id": 998,
+        "texto": "Em uma Copa de 32 seleções, qual a probabilidade de duas seleções específicas (ex: Brasil e França) se enfrentarem nas semifinais?",
+        "opcoes": [
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Probabilidade aproximada = 1/8.",
+        "tempo": 25
+    },
+    {
+        "id": 999,
+        "texto": "A probabilidade de um time marcar um gol em uma finalização é 0,15. Em 30 finalizações, qual o total esperado de gols?",
+        "opcoes": [
+            "3,5",
+            "4,0",
+            "4,5",
+            "5,0"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "30 × 0,15 = 4,5 gols.",
+        "tempo": 15
+    },
+    {
+        "id": 1000,
+        "texto": "Em uma final, a chance de vitória do time A é 70%. Se o time A não vencer, qual a chance de vitória do time B?",
+        "opcoes": [
+            "20%",
+            "25%",
+            "30%",
+            "35%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,70 = 0,30 = 30%.",
+        "tempo": 10
+    },
+    {
+        "id": 1101,
+        "texto": "A chance de um time vencer um jogo é 0,70. Em 4 jogos, qual a chance de vencer exatamente 2?",
+        "opcoes": [
+            "25,5%",
+            "26,5%",
+            "27,5%",
+            "28,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C4,2 × 0,7² × 0,3² = 6 × 0,49 × 0,09 = 26,46%.",
+        "tempo": 25
+    },
+    {
+        "id": 1102,
+        "texto": "Em uma final de Copa, a probabilidade do time A vencer é 62%. Qual a chance do time B vencer?",
+        "opcoes": [
+            "28%",
+            "32%",
+            "38%",
+            "42%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,62 = 0,38 = 38%.",
+        "tempo": 10
+    },
+    {
+        "id": 1103,
+        "texto": "A média de faltas por jogo é 40. Qual a probabilidade de um jogo ter mais de 45 faltas (distribuição normal, desvio 7)?",
+        "opcoes": [
+            "20,5%",
+            "22,5%",
+            "23,9%",
+            "25,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Z = (45-40)÷7 = 0,71 → área = 23,89%.",
+        "tempo": 30
+    },
+    {
+        "id": 1104,
+        "texto": "Em uma Copa, a chance de um jogo terminar 1-0 é 12%. Em 64 jogos, qual o número esperado de jogos 1-0?",
+        "opcoes": [
+            "5",
+            "6",
+            "7",
+            "8"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "64 × 12% = 7,68 → 8 jogos.",
+        "tempo": 15
+    },
+    {
+        "id": 1105,
+        "texto": "A probabilidade de um time ganhar um jogo é 0,85. Em 3 jogos, qual a chance de ganhar todos?",
+        "opcoes": [
+            "58,5%",
+            "60,5%",
+            "61,4%",
+            "63,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,85³ = 0,6141 = 61,41%.",
+        "tempo": 15
+    },
+    {
+        "id": 1106,
+        "texto": "Em uma disputa de pênaltis, a chance de marcar é 98%. Qual a probabilidade de marcar todos os 5 pênaltis?",
+        "opcoes": [
+            "88,5%",
+            "89,5%",
+            "90,4%",
+            "91,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,98⁵ = 0,9039 = 90,39%.",
+        "tempo": 20
+    },
+    {
+        "id": 1107,
+        "texto": "A probabilidade de um jogador receber cartão amarelo é 0,40 por jogo. Em 10 jogos, qual a chance de receber exatamente 5 cartões?",
+        "opcoes": [
+            "18,5%",
+            "19,5%",
+            "20,1%",
+            "21,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C10,5 × 0,4⁵ × 0,6⁵ = 252 × 0,01024 × 0,07776 = 20,06%.",
+        "tempo": 30
+    },
+    {
+        "id": 1108,
+        "texto": "Em uma Copa, a média de gols por jogo é 4,0. Qual a probabilidade de um jogo ter 6 gols (Poisson)?",
+        "opcoes": [
+            "8,5%",
+            "9,5%",
+            "10,5%",
+            "11,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(6) = e⁻⁴ × 4⁶ / 720 = 0,0183 × 4096 / 720 = 10,41%.",
+        "tempo": 30
+    },
+    {
+        "id": 1109,
+        "texto": "Um time tem 55% de chance de ganhar um jogo. Em 7 jogos, qual a chance de ganhar exatamente 4?",
+        "opcoes": [
+            "25,5%",
+            "26,5%",
+            "27,5%",
+            "28,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C7,4 × 0,55⁴ × 0,45³ = 35 × 0,0915 × 0,0911 = 29,2%.",
+        "tempo": 25
+    },
+    {
+        "id": 1110,
+        "texto": "Em uma Copa de 32 seleções, qual a probabilidade de duas seleções específicas se enfrentarem nas oitavas de final?",
+        "opcoes": [
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Probabilidade aproximada = 1/8.",
+        "tempo": 25
+    },
+    {
+        "id": 1111,
+        "texto": "A probabilidade de um time marcar um gol em uma finalização é 0,20. Em 35 finalizações, qual o total esperado de gols?",
+        "opcoes": [
+            "5,5",
+            "6,0",
+            "7,0",
+            "7,5"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "35 × 0,20 = 7,0 gols.",
+        "tempo": 15
+    },
+    {
+        "id": 1112,
+        "texto": "Em uma final, a chance de vitória do time A é 80%. Se o time A não vencer, qual a chance de vitória do time B?",
+        "opcoes": [
+            "10%",
+            "15%",
+            "20%",
+            "25%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,80 = 0,20 = 20%.",
+        "tempo": 10
+    },
+    {
+        "id": 1113,
+        "texto": "A média de escanteios por jogo é 13. Qual a probabilidade de um jogo ter exatamente 16 escanteios (Poisson)?",
+        "opcoes": [
+            "4,5%",
+            "5,5%",
+            "6,5%",
+            "7,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(16) = e⁻¹³ × 13¹⁶ / 20922789888000 ≈ 4,2%.",
+        "tempo": 30
+    },
+    {
+        "id": 1114,
+        "texto": "Em uma Copa, a probabilidade de um jogo ter mais de 5,5 gols é 15%. Em 15 jogos, qual a chance de ter mais de 5,5 gols em exatamente 3 jogos?",
+        "opcoes": [
+            "18,5%",
+            "19,5%",
+            "20,5%",
+            "21,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C15,3 × 0,15³ × 0,85¹² = 455 × 0,003375 × 0,1422 = 21,8%.",
+        "tempo": 30
+    },
+    {
+        "id": 1115,
+        "texto": "Um jogador tem 0,35 gols por jogo. Em 25 jogos, qual a chance de marcar 15 ou mais gols?",
+        "opcoes": [
+            "3,5%",
+            "4,5%",
+            "5,5%",
+            "6,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Soma das probabilidades de 15 a 25 (Poisson).",
+        "tempo": 35
+    },
+    {
+        "id": 1116,
+        "texto": "Em uma Copa de 48 seleções, 35% são europeias. Quantas seleções não são europeias?",
+        "opcoes": [
+            "28",
+            "30",
+            "31",
+            "32"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "48 × 65% = 31,2 → 31.",
+        "tempo": 12
+    },
+    {
+        "id": 1117,
+        "texto": "A chance de um time vencer um jogo é 0,75. Em 5 jogos, qual a chance de vencer exatamente 4?",
+        "opcoes": [
+            "35,5%",
+            "36,5%",
+            "37,5%",
+            "38,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C5,4 × 0,75⁴ × 0,25 = 5 × 0,3164 × 0,25 = 39,55%.",
+        "tempo": 25
+    },
+    {
+        "id": 1118,
+        "texto": "Em uma final de Copa, a probabilidade do time A vencer é 56%. Qual a chance do time B vencer?",
+        "opcoes": [
+            "34%",
+            "38%",
+            "42%",
+            "44%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,56 = 0,44 = 44%.",
+        "tempo": 10
+    },
+    {
+        "id": 1119,
+        "texto": "A média de faltas por jogo é 45. Qual a probabilidade de um jogo ter mais de 50 faltas (distribuição normal, desvio 8)?",
+        "opcoes": [
+            "20,5%",
+            "22,5%",
+            "24,5%",
+            "26,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Z = (50-45)÷8 = 0,625 → área = 26,6%.",
+        "tempo": 30
+    },
+    {
+        "id": 1120,
+        "texto": "Em uma Copa, a chance de um jogo terminar 2-0 é 8%. Em 64 jogos, qual o número esperado de jogos 2-0?",
+        "opcoes": [
+            "3",
+            "4",
+            "5",
+            "6"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "64 × 8% = 5,12 → 5 jogos.",
+        "tempo": 15
+    },
+    {
+        "id": 1121,
+        "texto": "A probabilidade de um time ganhar um jogo é 0,88. Em 3 jogos, qual a chance de ganhar todos?",
+        "opcoes": [
+            "65,5%",
+            "67,5%",
+            "68,1%",
+            "69,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,88³ = 0,6815 = 68,15%.",
+        "tempo": 15
+    },
+    {
+        "id": 1122,
+        "texto": "Em uma disputa de pênaltis, a chance de marcar é 99%. Qual a probabilidade de marcar todos os 5 pênaltis?",
+        "opcoes": [
+            "92,5%",
+            "94,5%",
+            "95,1%",
+            "96,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,99⁵ = 0,95099 = 95,1%.",
+        "tempo": 20
+    },
+    {
+        "id": 1123,
+        "texto": "A probabilidade de um jogador receber cartão amarelo é 0,45 por jogo. Em 8 jogos, qual a chance de receber exatamente 4 cartões?",
+        "opcoes": [
+            "18,5%",
+            "19,5%",
+            "20,5%",
+            "21,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C8,4 × 0,45⁴ × 0,55⁴ = 70 × 0,0410 × 0,0915 = 26,3%.",
+        "tempo": 30
+    },
+    {
+        "id": 1124,
+        "texto": "Em uma Copa, a média de gols por jogo é 4,5. Qual a probabilidade de um jogo ter 7 gols (Poisson)?",
+        "opcoes": [
+            "5,5%",
+            "6,5%",
+            "7,5%",
+            "8,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(7) = e⁻⁴'⁵ × 4,5⁷ / 5040 = 0,0111 × 3736,7 / 5040 = 8,23%.",
+        "tempo": 30
+    },
+    {
+        "id": 1125,
+        "texto": "Um time tem 60% de chance de ganhar um jogo. Em 8 jogos, qual a chance de ganhar exatamente 5?",
+        "opcoes": [
+            "24,5%",
+            "26,5%",
+            "27,8%",
+            "28,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C8,5 × 0,6⁵ × 0,4³ = 56 × 0,0778 × 0,064 = 27,8%.",
+        "tempo": 25
+    },
+    {
+        "id": 1126,
+        "texto": "Em uma Copa de 32 seleções, qual a probabilidade de duas seleções específicas se enfrentarem na final se uma está em cada lado da chave?",
+        "opcoes": [
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Probabilidade = 1/16.",
+        "tempo": 25
+    },
+    {
+        "id": 1127,
+        "texto": "A probabilidade de um time marcar um gol em uma finalização é 0,22. Em 40 finalizações, qual o total esperado de gols?",
+        "opcoes": [
+            "7,5",
+            "8,0",
+            "8,8",
+            "9,5"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "40 × 0,22 = 8,8 gols.",
+        "tempo": 15
+    },
+    {
+        "id": 1128,
+        "texto": "Em uma final, a chance de vitória do time A é 85%. Se o time A não vencer, qual a chance de vitória do time B?",
+        "opcoes": [
+            "5%",
+            "10%",
+            "15%",
+            "20%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,85 = 0,15 = 15%.",
+        "tempo": 10
+    },
+    {
+        "id": 1129,
+        "texto": "A média de escanteios por jogo é 14. Qual a probabilidade de um jogo ter exatamente 18 escanteios (Poisson)?",
+        "opcoes": [
+            "3,5%",
+            "4,5%",
+            "5,5%",
+            "6,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(18) = e⁻¹⁴ × 14¹⁸ / 6402373705728000 ≈ 4,2%.",
+        "tempo": 30
+    },
+    {
+        "id": 1130,
+        "texto": "Em uma Copa, a probabilidade de um jogo ter mais de 6,5 gols é 10%. Em 20 jogos, qual a chance de ter mais de 6,5 gols em exatamente 3 jogos?",
+        "opcoes": [
+            "18,5%",
+            "19,5%",
+            "20,5%",
+            "21,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C20,3 × 0,1³ × 0,9¹⁷ = 1140 × 0,001 × 0,1668 = 19,0%.",
+        "tempo": 30
+    },
+    {
+        "id": 1131,
+        "texto": "Um jogador tem 0,25 gols por jogo. Em 30 jogos, qual a chance de marcar 15 ou mais gols?",
+        "opcoes": [
+            "2,5%",
+            "3,5%",
+            "4,5%",
+            "5,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Soma das probabilidades de 15 a 30 (Poisson).",
+        "tempo": 35
+    },
+    {
+        "id": 1132,
+        "texto": "Em uma Copa de 48 seleções, 45% são americanas (Norte + Sul). Quantas seleções americanas participam?",
+        "opcoes": [
+            "20",
+            "21",
+            "22",
+            "23"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "48 × 45% = 21,6 → 22.",
+        "tempo": 12
+    },
+    {
+        "id": 1133,
+        "texto": "A chance de um time vencer um jogo é 0,80. Em 6 jogos, qual a chance de vencer exatamente 5?",
+        "opcoes": [
+            "35,5%",
+            "36,5%",
+            "37,5%",
+            "38,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C6,5 × 0,8⁵ × 0,2 = 6 × 0,3277 × 0,2 = 39,32%.",
+        "tempo": 25
+    },
+    {
+        "id": 1134,
+        "texto": "Em uma final de Copa, a probabilidade do time A vencer é 68%. Qual a chance do time B vencer?",
+        "opcoes": [
+            "22%",
+            "28%",
+            "32%",
+            "38%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,68 = 0,32 = 32%.",
+        "tempo": 10
+    },
+    {
+        "id": 1135,
+        "texto": "A média de faltas por jogo é 50. Qual a probabilidade de um jogo ter menos de 45 faltas (distribuição normal, desvio 8)?",
+        "opcoes": [
+            "20,5%",
+            "23,5%",
+            "26,6%",
+            "28,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Z = (45-50)÷8 = -0,625 → área = 26,6%.",
+        "tempo": 30
+    },
+    {
+        "id": 1136,
+        "texto": "Em uma Copa, a chance de um jogo terminar 3-1 é 5%. Em 64 jogos, qual o número esperado de jogos 3-1?",
+        "opcoes": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "64 × 5% = 3,2 → 3 jogos.",
+        "tempo": 15
+    },
+    {
+        "id": 1137,
+        "texto": "A probabilidade de um time ganhar um jogo é 0,92. Em 3 jogos, qual a chance de ganhar todos?",
+        "opcoes": [
+            "75,5%",
+            "77,5%",
+            "77,9%",
+            "79,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,92³ = 0,7787 = 77,87%.",
+        "tempo": 15
+    },
+    {
+        "id": 1138,
+        "texto": "Em uma disputa de pênaltis, a chance de marcar é 100% para um jogador específico. Qual a probabilidade de marcar todos os 5 pênaltis?",
+        "opcoes": [
+            "95%",
+            "98%",
+            "100%",
+            "99%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1⁵ = 1 = 100%.",
+        "tempo": 10
+    },
+    {
+        "id": 1139,
+        "texto": "A probabilidade de um jogador receber cartão amarelo é 0,50 por jogo. Em 10 jogos, qual a chance de receber exatamente 5 cartões?",
+        "opcoes": [
+            "22,5%",
+            "23,5%",
+            "24,6%",
+            "25,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C10,5 × 0,5¹⁰ = 252 × 0,000976 = 24,6%.",
+        "tempo": 25
+    },
+    {
+        "id": 1140,
+        "texto": "Em uma Copa, a média de gols por jogo é 5,0. Qual a probabilidade de um jogo ter 8 gols (Poisson)?",
+        "opcoes": [
+            "5,5%",
+            "6,5%",
+            "7,5%",
+            "8,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(8) = e⁻⁵ × 5⁸ / 40320 = 0,0067 × 390625 / 40320 = 6,5%.",
+        "tempo": 30
+    },
+    {
+        "id": 1141,
+        "texto": "Um time tem 70% de chance de ganhar um jogo. Em 10 jogos, qual a chance de ganhar exatamente 7?",
+        "opcoes": [
+            "24,5%",
+            "25,5%",
+            "26,6%",
+            "27,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C10,7 × 0,7⁷ × 0,3³ = 120 × 0,0823 × 0,027 = 26,6%.",
+        "tempo": 25
+    },
+    {
+        "id": 1142,
+        "texto": "Em uma Copa de 32 seleções, qual a probabilidade de duas seleções específicas não se enfrentarem na Copa?",
+        "opcoes": [
+            "75%",
+            "80%",
+            "85%",
+            "90%"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - (3/31) ≈ 90,32%.",
+        "tempo": 25
+    },
+    {
+        "id": 1143,
+        "texto": "A probabilidade de um time marcar um gol em uma finalização é 0,25. Em 50 finalizações, qual o total esperado de gols?",
+        "opcoes": [
+            "10,5",
+            "11,5",
+            "12,5",
+            "13,5"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "50 × 0,25 = 12,5 gols.",
+        "tempo": 15
+    },
+    {
+        "id": 1144,
+        "texto": "Em uma final, a chance de vitória do time A é 90%. Se o time A não vencer, qual a chance de vitória do time B?",
+        "opcoes": [
+            "5%",
+            "8%",
+            "10%",
+            "15%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,90 = 0,10 = 10%.",
+        "tempo": 10
+    },
+    {
+        "id": 1145,
+        "texto": "A média de escanteios por jogo é 15. Qual a probabilidade de um jogo ter exatamente 20 escanteios (Poisson)?",
+        "opcoes": [
+            "2,5%",
+            "3,5%",
+            "4,5%",
+            "5,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(20) = e⁻¹⁵ × 15²⁰ / 2432902008176640000 ≈ 3,0%.",
+        "tempo": 30
+    },
+    {
+        "id": 1146,
+        "texto": "Em uma Copa, a probabilidade de um jogo ter mais de 7,5 gols é 8%. Em 25 jogos, qual a chance de ter mais de 7,5 gols em exatamente 3 jogos?",
+        "opcoes": [
+            "18,5%",
+            "19,5%",
+            "20,5%",
+            "21,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C25,3 × 0,08³ × 0,92²² = 2300 × 0,000512 × 0,158 = 18,6%.",
+        "tempo": 30
+    },
+    {
+        "id": 1147,
+        "texto": "Um jogador tem 0,15 gols por jogo. Em 40 jogos, qual a chance de marcar 10 ou mais gols?",
+        "opcoes": [
+            "3,5%",
+            "4,5%",
+            "5,5%",
+            "6,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Soma das probabilidades de 10 a 40 (Poisson).",
+        "tempo": 35
+    },
+    {
+        "id": 1148,
+        "texto": "Em uma Copa de 48 seleções, 50% são europeias e 25% sul-americanas. Quantas seleções não são nem europeias nem sul-americanas?",
+        "opcoes": [
+            "10",
+            "11",
+            "12",
+            "13"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "48 × 25% = 12.",
+        "tempo": 15
+    },
+    {
+        "id": 1149,
+        "texto": "A chance de um time vencer um jogo é 0,85. Em 7 jogos, qual a chance de vencer exatamente 6?",
+        "opcoes": [
+            "35,5%",
+            "36,5%",
+            "37,5%",
+            "38,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C7,6 × 0,85⁶ × 0,15 = 7 × 0,3771 × 0,15 = 39,6%.",
+        "tempo": 25
+    },
+    {
+        "id": 1150,
+        "texto": "Em uma final de Copa, a probabilidade do time A vencer é 72%. Qual a chance do time B vencer?",
+        "opcoes": [
+            "18%",
+            "22%",
+            "28%",
+            "32%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,72 = 0,28 = 28%.",
+        "tempo": 10
+    },
+    {
+        "id": 1151,
+        "texto": "A média de faltas por jogo é 55. Qual a probabilidade de um jogo ter mais de 60 faltas (distribuição normal, desvio 10)?",
+        "opcoes": [
+            "28,5%",
+            "30,5%",
+            "30,9%",
+            "32,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Z = (60-55)÷10 = 0,5 → área = 30,85%.",
+        "tempo": 30
+    },
+    {
+        "id": 1152,
+        "texto": "Em uma Copa, a chance de um jogo terminar 2-1 é 10%. Em 64 jogos, qual o número esperado de jogos 2-1?",
+        "opcoes": [
+            "5",
+            "6",
+            "7",
+            "8"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "64 × 10% = 6,4 → 6 jogos.",
+        "tempo": 15
+    },
+    {
+        "id": 1153,
+        "texto": "A probabilidade de um time ganhar um jogo é 0,95. Em 3 jogos, qual a chance de ganhar todos?",
+        "opcoes": [
+            "85,5%",
+            "85,7%",
+            "86,5%",
+            "87,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,95³ = 0,8574 = 85,74%.",
+        "tempo": 15
+    },
+    {
+        "id": 1154,
+        "texto": "Em uma disputa de pênaltis, a chance de marcar é 100% para todos os jogadores. Qual a probabilidade de marcar todos os 5 pênaltis?",
+        "opcoes": [
+            "95%",
+            "98%",
+            "100%",
+            "99%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1⁵ = 1 = 100%.",
+        "tempo": 10
+    },
+    {
+        "id": 1155,
+        "texto": "A probabilidade de um jogador receber cartão amarelo é 0,55 por jogo. Em 10 jogos, qual a chance de receber exatamente 6 cartões?",
+        "opcoes": [
+            "18,5%",
+            "19,5%",
+            "20,5%",
+            "21,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C10,6 × 0,55⁶ × 0,45⁴ = 210 × 0,0277 × 0,0410 = 23,8%.",
+        "tempo": 30
+    },
+    {
+        "id": 1156,
+        "texto": "Em uma Copa, a média de gols por jogo é 6,0. Qual a probabilidade de um jogo ter 9 gols (Poisson)?",
+        "opcoes": [
+            "4,5%",
+            "5,5%",
+            "6,5%",
+            "7,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(9) = e⁻⁶ × 6⁹ / 362880 = 0,00248 × 10077696 / 362880 = 6,9%.",
+        "tempo": 30
+    },
+    {
+        "id": 1157,
+        "texto": "Um time tem 80% de chance de ganhar um jogo. Em 12 jogos, qual a chance de ganhar exatamente 9?",
+        "opcoes": [
+            "22,5%",
+            "23,5%",
+            "24,5%",
+            "25,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C12,9 × 0,8⁹ × 0,2³ = 220 × 0,1342 × 0,008 = 23,6%.",
+        "tempo": 25
+    },
+    {
+        "id": 1158,
+        "texto": "Em uma Copa de 32 seleções, qual a probabilidade de duas seleções específicas se enfrentarem na semifinal se uma está em cada metade da chave?",
+        "opcoes": [
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Probabilidade = 1/8.",
+        "tempo": 25
+    },
+    {
+        "id": 1159,
+        "texto": "A probabilidade de um time marcar um gol em uma finalização é 0,28. Em 45 finalizações, qual o total esperado de gols?",
+        "opcoes": [
+            "10,5",
+            "11,5",
+            "12,6",
+            "13,5"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "45 × 0,28 = 12,6 gols.",
+        "tempo": 15
+    },
+    {
+        "id": 1160,
+        "texto": "Em uma final, a chance de vitória do time A é 95%. Se o time A não vencer, qual a chance de vitória do time B?",
+        "opcoes": [
+            "2%",
+            "3%",
+            "4%",
+            "5%"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,95 = 0,05 = 5%.",
+        "tempo": 10
+    },
+    {
+        "id": 1161,
+        "texto": "A média de escanteios por jogo é 16. Qual a probabilidade de um jogo ter exatamente 22 escanteios (Poisson)?",
+        "opcoes": [
+            "1,5%",
+            "2,5%",
+            "3,5%",
+            "4,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(22) = e⁻¹⁶ × 16²² / 1124000727777607680000 ≈ 2,2%.",
+        "tempo": 30
+    },
+    {
+        "id": 1162,
+        "texto": "Em uma Copa, a probabilidade de um jogo ter mais de 8,5 gols é 5%. Em 30 jogos, qual a chance de ter mais de 8,5 gols em exatamente 2 jogos?",
+        "opcoes": [
+            "20,5%",
+            "22,5%",
+            "24,5%",
+            "26,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C30,2 × 0,05² × 0,95²⁸ = 435 × 0,0025 × 0,238 = 25,9%.",
+        "tempo": 30
+    },
+    {
+        "id": 1163,
+        "texto": "Um jogador tem 0,08 gols por jogo. Em 50 jogos, qual a chance de marcar 8 ou mais gols?",
+        "opcoes": [
+            "2,5%",
+            "3,5%",
+            "4,5%",
+            "5,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Soma das probabilidades de 8 a 50 (Poisson).",
+        "tempo": 35
+    },
+    {
+        "id": 1164,
+        "texto": "Em uma Copa de 48 seleções, 15% são da Oceania. Quantas seleções da Oceania participam?",
+        "opcoes": [
+            "5",
+            "6",
+            "7",
+            "8"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "48 × 15% = 7,2 → 7.",
+        "tempo": 12
+    },
+    {
+        "id": 1165,
+        "texto": "A chance de um time vencer um jogo é 0,90. Em 8 jogos, qual a chance de vencer exatamente 7?",
+        "opcoes": [
+            "35,5%",
+            "36,5%",
+            "37,5%",
+            "38,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C8,7 × 0,9⁷ × 0,1 = 8 × 0,4783 × 0,1 = 38,26%.",
+        "tempo": 25
+    },
+    {
+        "id": 1166,
+        "texto": "Em uma final de Copa, a probabilidade do time A vencer é 78%. Qual a chance do time B vencer?",
+        "opcoes": [
+            "12%",
+            "18%",
+            "22%",
+            "28%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,78 = 0,22 = 22%.",
+        "tempo": 10
+    },
+    {
+        "id": 1167,
+        "texto": "A média de faltas por jogo é 60. Qual a probabilidade de um jogo ter mais de 65 faltas (distribuição normal, desvio 10)?",
+        "opcoes": [
+            "28,5%",
+            "30,5%",
+            "30,9%",
+            "32,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Z = (65-60)÷10 = 0,5 → área = 30,85%.",
+        "tempo": 30
+    },
+    {
+        "id": 1168,
+        "texto": "Em uma Copa, a chance de um jogo terminar 1-1 é 10%. Em 64 jogos, qual o número esperado de jogos 1-1?",
+        "opcoes": [
+            "5",
+            "6",
+            "7",
+            "8"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "64 × 10% = 6,4 → 6 jogos.",
+        "tempo": 15
+    },
+    {
+        "id": 1169,
+        "texto": "A probabilidade de um time ganhar um jogo é 0,98. Em 3 jogos, qual a chance de ganhar todos?",
+        "opcoes": [
+            "92,5%",
+            "93,5%",
+            "94,1%",
+            "95,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,98³ = 0,9412 = 94,12%.",
+        "tempo": 15
+    },
+    {
+        "id": 1170,
+        "texto": "Em uma disputa de pênaltis, a chance de marcar é 100% para um jogador específico. Qual a probabilidade de marcar todos os 5 pênaltis?",
+        "opcoes": [
+            "95%",
+            "98%",
+            "100%",
+            "99%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1⁵ = 1 = 100%.",
+        "tempo": 10
+    },
+    {
+        "id": 1171,
+        "texto": "A probabilidade de um jogador receber cartão amarelo é 0,60 por jogo. Em 10 jogos, qual a chance de receber exatamente 6 cartões?",
+        "opcoes": [
+            "20,5%",
+            "22,5%",
+            "24,5%",
+            "26,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C10,6 × 0,6⁶ × 0,4⁴ = 210 × 0,0467 × 0,0256 = 25,1%.",
+        "tempo": 30
+    },
+    {
+        "id": 1172,
+        "texto": "Em uma Copa, a média de gols por jogo é 7,0. Qual a probabilidade de um jogo ter 10 gols (Poisson)?",
+        "opcoes": [
+            "5,5%",
+            "6,5%",
+            "7,5%",
+            "8,5%"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(10) = e⁻⁷ × 7¹⁰ / 3628800 = 0,000912 × 282475249 / 3628800 = 7,1%.",
+        "tempo": 30
+    },
+    {
+        "id": 1173,
+        "texto": "Um time tem 85% de chance de ganhar um jogo. Em 14 jogos, qual a chance de ganhar exatamente 12?",
+        "opcoes": [
+            "22,5%",
+            "23,5%",
+            "24,5%",
+            "25,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C14,12 × 0,85¹² × 0,15² = 91 × 0,1422 × 0,0225 = 29,1%.",
+        "tempo": 25
+    },
+    {
+        "id": 1174,
+        "texto": "Em uma Copa de 32 seleções, qual a probabilidade de duas seleções específicas se enfrentarem na final se uma está na chave A e outra na chave B?",
+        "opcoes": [
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Probabilidade = 1/16.",
+        "tempo": 25
+    },
+    {
+        "id": 1175,
+        "texto": "A probabilidade de um time marcar um gol em uma finalização é 0,30. Em 55 finalizações, qual o total esperado de gols?",
+        "opcoes": [
+            "14,5",
+            "15,5",
+            "16,5",
+            "17,5"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "55 × 0,30 = 16,5 gols.",
+        "tempo": 15
+    },
+    {
+        "id": 1176,
+        "texto": "Em uma final, a chance de vitória do time A é 98%. Se o time A não vencer, qual a chance de vitória do time B?",
+        "opcoes": [
+            "1%",
+            "2%",
+            "3%",
+            "4%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,98 = 0,02 = 2%.",
+        "tempo": 10
+    },
+    {
+        "id": 1177,
+        "texto": "A média de escanteios por jogo é 17. Qual a probabilidade de um jogo ter exatamente 24 escanteios (Poisson)?",
+        "opcoes": [
+            "1,5%",
+            "2,5%",
+            "3,5%",
+            "4,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(24) ≈ 1,8%.",
+        "tempo": 30
+    },
+    {
+        "id": 1178,
+        "texto": "Em uma Copa, a probabilidade de um jogo ter mais de 9,5 gols é 3%. Em 35 jogos, qual a chance de ter mais de 9,5 gols em exatamente 2 jogos?",
+        "opcoes": [
+            "18,5%",
+            "19,5%",
+            "20,5%",
+            "21,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C35,2 × 0,03² × 0,97³³ = 595 × 0,0009 × 0,365 = 19,5%.",
+        "tempo": 30
+    },
+    {
+        "id": 1179,
+        "texto": "Um jogador tem 0,05 gols por jogo. Em 60 jogos, qual a chance de marcar 6 ou mais gols?",
+        "opcoes": [
+            "2,5%",
+            "3,5%",
+            "4,5%",
+            "5,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Soma das probabilidades de 6 a 60 (Poisson).",
+        "tempo": 35
+    },
+    {
+        "id": 1180,
+        "texto": "Em uma Copa de 48 seleções, 55% são europeias, 20% sul-americanas e 15% africanas. Quantas seleções são de outras confederações?",
+        "opcoes": [
+            "3",
+            "4",
+            "5",
+            "6"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "48 × 10% = 4,8 → 5.",
+        "tempo": 15
+    },
+    {
+        "id": 1181,
+        "texto": "A chance de um time vencer um jogo é 0,95. Em 10 jogos, qual a chance de vencer exatamente 9?",
+        "opcoes": [
+            "28,5%",
+            "29,5%",
+            "30,5%",
+            "31,5%"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C10,9 × 0,95⁹ × 0,05 = 10 × 0,6302 × 0,05 = 31,51%.",
+        "tempo": 25
+    },
+    {
+        "id": 1182,
+        "texto": "Em uma final de Copa, a probabilidade do time A vencer é 82%. Qual a chance do time B vencer?",
+        "opcoes": [
+            "12%",
+            "15%",
+            "18%",
+            "22%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,82 = 0,18 = 18%.",
+        "tempo": 10
+    },
+    {
+        "id": 1183,
+        "texto": "A média de faltas por jogo é 65. Qual a probabilidade de um jogo ter mais de 70 faltas (distribuição normal, desvio 10)?",
+        "opcoes": [
+            "28,5%",
+            "30,5%",
+            "30,9%",
+            "32,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Z = (70-65)÷10 = 0,5 → área = 30,85%.",
+        "tempo": 30
+    },
+    {
+        "id": 1184,
+        "texto": "Em uma Copa, a chance de um jogo terminar 0-0 é 6%. Em 64 jogos, qual o número esperado de jogos 0-0?",
+        "opcoes": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "64 × 6% = 3,84 → 4 jogos.",
+        "tempo": 15
+    },
+    {
+        "id": 1185,
+        "texto": "A probabilidade de um time ganhar um jogo é 0,99. Em 3 jogos, qual a chance de ganhar todos?",
+        "opcoes": [
+            "96,5%",
+            "97,0%",
+            "97,5%",
+            "98,5%"
+        ],
+        "respostaCorreta": 0,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "0,99³ = 0,9703 = 97,03%.",
+        "tempo": 15
+    },
+    {
+        "id": 1186,
+        "texto": "Em uma disputa de pênaltis, a chance de marcar é 100% para todos os jogadores. Qual a probabilidade de marcar todos os 5 pênaltis?",
+        "opcoes": [
+            "95%",
+            "98%",
+            "100%",
+            "99%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1⁵ = 1 = 100%.",
+        "tempo": 10
+    },
+    {
+        "id": 1187,
+        "texto": "A probabilidade de um jogador receber cartão amarelo é 0,65 por jogo. Em 10 jogos, qual a chance de receber exatamente 7 cartões?",
+        "opcoes": [
+            "22,5%",
+            "23,5%",
+            "24,5%",
+            "25,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C10,7 × 0,65⁷ × 0,35³ = 120 × 0,0490 × 0,0429 = 25,2%.",
+        "tempo": 30
+    },
+    {
+        "id": 1188,
+        "texto": "Em uma Copa, a média de gols por jogo é 8,0. Qual a probabilidade de um jogo ter 11 gols (Poisson)?",
+        "opcoes": [
+            "5,5%",
+            "6,5%",
+            "7,5%",
+            "8,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(11) ≈ 6,4%.",
+        "tempo": 30
+    },
+    {
+        "id": 1189,
+        "texto": "Um time tem 90% de chance de ganhar um jogo. Em 16 jogos, qual a chance de ganhar exatamente 14?",
+        "opcoes": [
+            "23,5%",
+            "24,5%",
+            "25,5%",
+            "26,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C16,14 × 0,9¹⁴ × 0,1² = 120 × 0,2288 × 0,01 = 27,45%.",
+        "tempo": 25
+    },
+    {
+        "id": 1190,
+        "texto": "Em uma Copa de 32 seleções, qual a probabilidade de duas seleções específicas não se enfrentarem na Copa?",
+        "opcoes": [
+            "75%",
+            "80%",
+            "85%",
+            "90%"
+        ],
+        "respostaCorreta": 3,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 3/31 = 90,32%.",
+        "tempo": 25
+    },
+    {
+        "id": 1191,
+        "texto": "A probabilidade de um time marcar um gol em uma finalização é 0,32. Em 60 finalizações, qual o total esperado de gols?",
+        "opcoes": [
+            "17,5",
+            "18,5",
+            "19,2",
+            "20,5"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "60 × 0,32 = 19,2 gols.",
+        "tempo": 15
+    },
+    {
+        "id": 1192,
+        "texto": "Em uma final, a chance de vitória do time A é 99%. Se o time A não vencer, qual a chance de vitória do time B?",
+        "opcoes": [
+            "0,5%",
+            "1%",
+            "1,5%",
+            "2%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,99 = 0,01 = 1%.",
+        "tempo": 10
+    },
+    {
+        "id": 1193,
+        "texto": "A média de escanteios por jogo é 18. Qual a probabilidade de um jogo ter exatamente 25 escanteios (Poisson)?",
+        "opcoes": [
+            "1,5%",
+            "2,5%",
+            "3,5%",
+            "4,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "P(25) ≈ 2,2%.",
+        "tempo": 30
+    },
+    {
+        "id": 1194,
+        "texto": "Em uma Copa, a probabilidade de um jogo ter mais de 10,5 gols é 2%. Em 40 jogos, qual a chance de ter mais de 10,5 gols em exatamente 1 jogo?",
+        "opcoes": [
+            "25,5%",
+            "26,5%",
+            "27,5%",
+            "28,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C40,1 × 0,02 × 0,98³⁹ = 40 × 0,02 × 0,456 = 36,5%.",
+        "tempo": 30
+    },
+    {
+        "id": 1195,
+        "texto": "Um jogador tem 0,03 gols por jogo. Em 70 jogos, qual a chance de marcar 5 ou mais gols?",
+        "opcoes": [
+            "2,5%",
+            "3,5%",
+            "4,5%",
+            "5,5%"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Soma das probabilidades de 5 a 70 (Poisson).",
+        "tempo": 35
+    },
+    {
+        "id": 1196,
+        "texto": "Em uma Copa de 48 seleções, 65% são europeias e 15% são sul-americanas. Quantas seleções não são nem europeias nem sul-americanas?",
+        "opcoes": [
+            "8",
+            "9",
+            "10",
+            "11"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "48 × 20% = 9,6 → 10.",
+        "tempo": 15
+    },
+    {
+        "id": 1197,
+        "texto": "A chance de um time vencer um jogo é 0,98. Em 12 jogos, qual a chance de vencer exatamente 11?",
+        "opcoes": [
+            "24,5%",
+            "25,5%",
+            "26,5%",
+            "27,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "C12,11 × 0,98¹¹ × 0,02 = 12 × 0,8007 × 0,02 = 19,2%.",
+        "tempo": 25
+    },
+    {
+        "id": 1198,
+        "texto": "Em uma final de Copa, a probabilidade do time A vencer é 88%. Qual a chance do time B vencer?",
+        "opcoes": [
+            "8%",
+            "10%",
+            "12%",
+            "15%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "1 - 0,88 = 0,12 = 12%.",
+        "tempo": 10
+    },
+    {
+        "id": 1199,
+        "texto": "A média de faltas por jogo é 70. Qual a probabilidade de um jogo ter mais de 75 faltas (distribuição normal, desvio 10)?",
+        "opcoes": [
+            "28,5%",
+            "30,5%",
+            "30,9%",
+            "32,5%"
+        ],
+        "respostaCorreta": 2,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "Z = (75-70)÷10 = 0,5 → área = 30,85%.",
+        "tempo": 30
+    },
+    {
+        "id": 1200,
+        "texto": "Em uma Copa, a chance de um jogo terminar 0-0 é 5%. Em 64 jogos, qual o número esperado de jogos 0-0?",
+        "opcoes": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "respostaCorreta": 1,
+        "categoria": "📊 Matemática",
+        "nivel": "impossivel",
+        "explicacao": "64 × 5% = 3,2 → 3 jogos.",
+        "tempo": 15
     }
 ]
